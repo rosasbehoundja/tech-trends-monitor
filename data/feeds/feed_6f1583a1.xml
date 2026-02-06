@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+	<channel>
+		<title>Artificial Intelligence News -- ScienceDaily</title>
+		<link>https://www.sciencedaily.com/news/computers_math/artificial_intelligence/</link>
+		<description>Artificial Intelligence News. Everything on AI including futuristic robots with artificial intelligence, computer models of human intelligence and more.</description>
+		<language>en-us</language>
+		<pubDate>Fri, 06 Feb 2026 03:36:32 EST</pubDate>
+		<lastBuildDate>Fri, 06 Feb 2026 03:36:32 EST</lastBuildDate>
+		<ttl>60</ttl>
+		<image>
+			<title>Artificial Intelligence News -- ScienceDaily</title>
+			<url>https://www.sciencedaily.com/images/scidaily-logo-rss.png</url>
+			<link>https://www.sciencedaily.com/news/computers_math/artificial_intelligence/</link>
+			<description>For more science news, visit ScienceDaily.</description>
+		</image>
+		<atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml" type="application/rss+xml" />
+		<item>
+			<title>A tiny light trap could unlock million qubit quantum computers</title>
+			<link>https://www.sciencedaily.com/releases/2026/02/260201223737.htm</link>
+			<description>A new light-based breakthrough could help quantum computers finally scale up. Stanford researchers created miniature optical cavities that efficiently collect light from individual atoms, allowing many qubits to be read at once. The team has already demonstrated working arrays with dozens and even hundreds of cavities. The approach could eventually support massive quantum networks with millions of qubits.</description>
+			<pubDate>Mon, 02 Feb 2026 00:01:14 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/02/260201223737.htm</guid>
+		</item>
+		<item>
+			<title>“Existential risk” – Why scientists are racing to define consciousness</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260131084626.htm</link>
+			<description>Scientists warn that rapid advances in AI and neurotechnology are outpacing our understanding of consciousness, creating serious ethical risks. New research argues that developing scientific tests for awareness could transform medicine, animal welfare, law, and AI development. But identifying consciousness in machines, brain organoids, or patients could also force society to rethink responsibility, rights, and moral boundaries. The question of what it means to be conscious has never been more urgent—or more unsettling.</description>
+			<pubDate>Sun, 01 Feb 2026 08:49:46 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260131084626.htm</guid>
+		</item>
+		<item>
+			<title>NASA’s Perseverance rover completes the first AI-planned drive on Mars</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260131084555.htm</link>
+			<description>NASA’s Perseverance rover has just made history by driving across Mars using routes planned by artificial intelligence instead of human operators. A vision-capable AI analyzed the same images and terrain data normally used by rover planners, identified hazards like rocks and sand ripples, and charted a safe path across the Martian surface. After extensive testing in a virtual replica of the rover, Perseverance successfully followed the AI-generated routes, traveling hundreds of feet autonomously.</description>
+			<pubDate>Sat, 31 Jan 2026 08:45:55 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260131084555.htm</guid>
+		</item>
+		<item>
+			<title>Scientists found a way to cool quantum computers using noise</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260129080418.htm</link>
+			<description>Quantum computers need extreme cold to work, but the very systems that keep them cold also create noise that can destroy fragile quantum information. Scientists in Sweden have now flipped that problem on its head by building a tiny quantum refrigerator that actually uses noise to drive cooling instead of fighting it. By carefully steering heat at unimaginably small scales, the device can act as a refrigerator, heat engine, or energy amplifier inside quantum circuits.</description>
+			<pubDate>Thu, 29 Jan 2026 08:42:30 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260129080418.htm</guid>
+		</item>
+		<item>
+			<title>AI that talks to itself learns faster and smarter</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260127112130.htm</link>
+			<description>AI may learn better when it’s allowed to talk to itself. Researchers showed that internal “mumbling,” combined with short-term memory, helps AI adapt to new tasks, switch goals, and handle complex challenges more easily. This approach boosts learning efficiency while using far less training data. It could pave the way for more flexible, human-like AI systems.</description>
+			<pubDate>Wed, 28 Jan 2026 03:47:06 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260127112130.htm</guid>
+		</item>
+		<item>
+			<title>Researchers tested AI against 100,000 humans on creativity</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260125083356.htm</link>
+			<description>A massive new study comparing more than 100,000 people with today’s most advanced AI systems delivers a surprising result: generative AI can now beat the average human on certain creativity tests. Models like GPT-4 showed strong performance on tasks designed to measure original thinking and idea generation, sometimes outperforming typical human responses. But there’s a clear ceiling. The most creative humans — especially the top 10% — still leave AI well behind, particularly on richer creative work like poetry and storytelling.</description>
+			<pubDate>Sun, 25 Jan 2026 09:50:27 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260125083356.htm</guid>
+		</item>
+		<item>
+			<title>Unbreakable? Researchers warn quantum computers have serious security flaws</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260120000330.htm</link>
+			<description>Quantum computers could revolutionize everything from drug discovery to business analytics—but their incredible power also makes them surprisingly vulnerable. New research from Penn State warns that today’s quantum machines are not just futuristic tools, but potential gold mines for hackers. The study reveals that weaknesses can exist not only in software, but deep within the physical hardware itself, where valuable algorithms and sensitive data may be exposed.</description>
+			<pubDate>Tue, 20 Jan 2026 09:03:36 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260120000330.htm</guid>
+		</item>
+		<item>
+			<title>The human brain may work more like AI than anyone expected</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260120000308.htm</link>
+			<description>Scientists have discovered that the human brain understands spoken language in a way that closely resembles how advanced AI language models work. By tracking brain activity as people listened to a long podcast, researchers found that meaning unfolds step by step—much like the layered processing inside systems such as GPT-style models.</description>
+			<pubDate>Wed, 21 Jan 2026 01:49:52 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260120000308.htm</guid>
+		</item>
+		<item>
+			<title>The breakthrough that makes robot faces feel less creepy</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260116035308.htm</link>
+			<description>Humans pay enormous attention to lips during conversation, and robots have struggled badly to keep up. A new robot developed at Columbia Engineering learned realistic lip movements by watching its own reflection and studying human videos online. This allowed it to speak and sing with synchronized facial motion, without being explicitly programmed. Researchers believe this breakthrough could help robots finally cross the uncanny valley.</description>
+			<pubDate>Fri, 16 Jan 2026 10:28:30 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260116035308.htm</guid>
+		</item>
+		<item>
+			<title>This AI spots dangerous blood cells doctors often miss</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260112214317.htm</link>
+			<description>A generative AI system can now analyze blood cells with greater accuracy and confidence than human experts, detecting subtle signs of diseases like leukemia. It not only spots rare abnormalities but also recognizes its own uncertainty, making it a powerful support tool for clinicians.</description>
+			<pubDate>Tue, 13 Jan 2026 08:50:24 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260112214317.htm</guid>
+		</item>
+		<item>
+			<title>Stanford’s AI spots hidden disease warnings that show up while you sleep</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260109023114.htm</link>
+			<description>Stanford researchers have developed an AI that can predict future disease risk using data from just one night of sleep. The system analyzes detailed physiological signals, looking for hidden patterns across the brain, heart, and breathing. It successfully forecast risks for conditions like cancer, dementia, and heart disease. The results suggest sleep contains early health warnings doctors have largely overlooked.</description>
+			<pubDate>Fri, 09 Jan 2026 02:39:02 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260109023114.htm</guid>
+		</item>
+		<item>
+			<title>Scientists create robots smaller than a grain of salt that can think</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260105165815.htm</link>
+			<description>Researchers have created microscopic robots so small they’re barely visible, yet smart enough to sense, decide, and move completely on their own. Powered by light and equipped with tiny computers, the robots swim by manipulating electric fields rather than using moving parts. They can detect temperature changes, follow programmed paths, and even work together in groups. The breakthrough marks the first truly autonomous robots at this microscopic scale.</description>
+			<pubDate>Tue, 06 Jan 2026 07:33:12 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260105165815.htm</guid>
+		</item>
+		<item>
+			<title>Less than a trillionth of a second: Ultrafast UV light could transform communications and imaging</title>
+			<link>https://www.sciencedaily.com/releases/2026/01/260101160849.htm</link>
+			<description>Researchers have built a new platform that produces ultrashort UV-C laser pulses and detects them at room temperature using atom-thin materials. The light flashes last just femtoseconds and can be used to send encoded messages through open space. The system relies on efficient laser generation and highly responsive sensors that scale well for manufacturing. Together, these advances could accelerate the development of next-generation photonic technologies.</description>
+			<pubDate>Wed, 07 Jan 2026 21:08:42 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/01/260101160849.htm</guid>
+		</item>
+		<item>
+			<title>AI may not need massive training data after all</title>
+			<link>https://www.sciencedaily.com/releases/2025/12/251228074457.htm</link>
+			<description>New research shows that AI doesn’t need endless training data to start acting more like a human brain. When researchers redesigned AI systems to better resemble biological brains, some models produced brain-like activity without any training at all. This challenges today’s data-hungry approach to AI development. The work suggests smarter design could dramatically speed up learning while slashing costs and energy use.</description>
+			<pubDate>Sun, 04 Jan 2026 19:08:41 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/12/251228074457.htm</guid>
+		</item>
+		<item>
+			<title>This tiny chip could change the future of quantum computing</title>
+			<link>https://www.sciencedaily.com/releases/2025/12/251226045341.htm</link>
+			<description>A new microchip-sized device could dramatically accelerate the future of quantum computing. It controls laser frequencies with extreme precision while using far less power than today’s bulky systems. Crucially, it’s made with standard chip manufacturing, meaning it can be mass-produced instead of custom-built. This opens the door to quantum machines far larger and more powerful than anything possible today.</description>
+			<pubDate>Fri, 26 Dec 2025 10:38:10 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/12/251226045341.htm</guid>
+		</item>
+		<item>
+			<title>This AI finds simple rules where humans see only chaos</title>
+			<link>https://www.sciencedaily.com/releases/2025/12/251221091237.htm</link>
+			<description>A new AI developed at Duke University can uncover simple, readable rules behind extremely complex systems. It studies how systems evolve over time and reduces thousands of variables into compact equations that still capture real behavior. The method works across physics, engineering, climate science, and biology. Researchers say it could help scientists understand systems where traditional equations are missing or too complicated to write down.</description>
+			<pubDate>Mon, 22 Dec 2025 01:04:50 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/12/251221091237.htm</guid>
+		</item>
+		<item>
+			<title>What if AI becomes conscious and we never know</title>
+			<link>https://www.sciencedaily.com/releases/2025/12/251221043223.htm</link>
+			<description>A philosopher at the University of Cambridge says there’s no reliable way to know whether AI is conscious—and that may remain true for the foreseeable future. According to Dr. Tom McClelland, consciousness alone isn’t the ethical tipping point anyway; sentience, the capacity to feel good or bad, is what truly matters. He argues that claims of conscious AI are often more marketing than science, and that believing in machine minds too easily could cause real harm. The safest stance for now, he says, is honest uncertainty.</description>
+			<pubDate>Wed, 31 Dec 2025 21:23:42 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/12/251221043223.htm</guid>
+		</item>
+		<item>
+			<title>A new tool is revealing the invisible networks inside cancer</title>
+			<link>https://www.sciencedaily.com/releases/2025/12/251221043216.htm</link>
+			<description>Spanish researchers have created a powerful new open-source tool that helps uncover the hidden genetic networks driving cancer. Called RNACOREX, the software can analyze thousands of molecular interactions at once, revealing how genes communicate inside tumors and how those signals relate to patient survival. Tested across 13 different cancer types using international data, the tool matches the predictive power of advanced AI systems—while offering something rare in modern analytics: clear, interpretable explanations that help scientists understand why tumors behave the way they do.</description>
+			<pubDate>Sun, 21 Dec 2025 07:29:28 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/12/251221043216.htm</guid>
+		</item>
+		<item>
+			<title>Scientists reveal a tiny brain chip that streams thoughts in real time</title>
+			<link>https://www.sciencedaily.com/releases/2025/12/251209234139.htm</link>
+			<description>BISC is an ultra-thin neural implant that creates a high-bandwidth wireless link between the brain and computers. Its tiny single-chip design packs tens of thousands of electrodes and supports advanced AI models for decoding movement, perception, and intent. Initial clinical work shows it can be inserted through a small opening in the skull and remain stable while capturing detailed neural activity. The technology could reshape treatments for epilepsy, paralysis, and blindness.</description>
+			<pubDate>Tue, 09 Dec 2025 23:54:39 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/12/251209234139.htm</guid>
+		</item>
+		<item>
+			<title>This tiny implant sends secret messages to the brain</title>
+			<link>https://www.sciencedaily.com/releases/2025/12/251208052515.htm</link>
+			<description>Researchers have built a fully implantable device that sends light-based messages directly to the brain. Mice learned to interpret these artificial patterns as meaningful signals, even without touch, sight, or sound. The system uses up to 64 micro-LEDs to create complex neural patterns that resemble natural sensory activity. It could pave the way for next-generation prosthetics and new therapies.</description>
+			<pubDate>Mon, 08 Dec 2025 05:25:15 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/12/251208052515.htm</guid>
+		</item>
+		<item>
+			<title>Scientists uncover the brain’s hidden learning blocks</title>
+			<link>https://www.sciencedaily.com/releases/2025/11/251128050509.htm</link>
+			<description>Princeton researchers found that the brain excels at learning because it reuses modular “cognitive blocks” across many tasks. Monkeys switching between visual categorization challenges revealed that the prefrontal cortex assembles these blocks like Legos to create new behaviors. This flexibility explains why humans learn quickly while AI models often forget old skills. The insights may help build better AI and new clinical treatments for impaired cognitive adaptability.</description>
+			<pubDate>Fri, 28 Nov 2025 09:09:38 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/11/251128050509.htm</guid>
+		</item>
+		<item>
+			<title>Physicists reveal a new quantum state where electrons run wild</title>
+			<link>https://www.sciencedaily.com/releases/2025/11/251116105625.htm</link>
+			<description>Electrons can freeze into strange geometric crystals and then melt back into liquid-like motion under the right quantum conditions. Researchers identified how to tune these transitions and even discovered a bizarre “pinball” state where some electrons stay locked in place while others dart around freely. Their simulations help explain how these phases form and how they might be harnessed for advanced quantum technologies.</description>
+			<pubDate>Sun, 16 Nov 2025 10:56:25 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/11/251116105625.htm</guid>
+		</item>
+		<item>
+			<title>A single beam of light runs AI with supercomputer power</title>
+			<link>https://www.sciencedaily.com/releases/2025/11/251115095923.htm</link>
+			<description>Aalto University researchers have developed a method to execute AI tensor operations using just one pass of light. By encoding data directly into light waves, they enable calculations to occur naturally and simultaneously. The approach works passively, without electronics, and could soon be integrated into photonic chips. If adopted, it promises dramatically faster and more energy-efficient AI systems.</description>
+			<pubDate>Sun, 16 Nov 2025 02:00:12 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/11/251115095923.htm</guid>
+		</item>
+		<item>
+			<title>New prediction breakthrough delivers results shockingly close to reality</title>
+			<link>https://www.sciencedaily.com/releases/2025/11/251112111023.htm</link>
+			<description>Researchers have created a prediction method that comes startlingly close to real-world results. It works by aiming for strong alignment with actual values rather than simply reducing mistakes. Tests on medical and health data showed it often outperforms classic approaches. The discovery could reshape how scientists make reliable forecasts.</description>
+			<pubDate>Fri, 14 Nov 2025 02:09:08 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/11/251112111023.htm</guid>
+		</item>
+		<item>
+			<title>Artificial neurons that behave like real brain cells</title>
+			<link>https://www.sciencedaily.com/releases/2025/11/251105050723.htm</link>
+			<description>USC researchers built artificial neurons that replicate real brain processes using ion-based diffusive memristors. These devices emulate how neurons use chemicals to transmit and process signals, offering massive energy and size advantages. The technology may enable brain-like, hardware-based learning systems. It could transform AI into something closer to natural intelligence.</description>
+			<pubDate>Wed, 05 Nov 2025 10:34:51 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/11/251105050723.htm</guid>
+		</item>
+		<item>
+			<title>Too much screen time may be hurting kids’ hearts</title>
+			<link>https://www.sciencedaily.com/releases/2025/11/251101000418.htm</link>
+			<description>More screen time among children and teens is linked to higher risks of heart and metabolic problems, particularly when combined with insufficient sleep. Danish researchers discovered a measurable rise in cardiometabolic risk scores and a metabolic “fingerprint” in frequent screen users. Experts say better sleep and balanced daily routines can help offset these effects and safeguard lifelong health.</description>
+			<pubDate>Sat, 01 Nov 2025 08:01:56 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/11/251101000418.htm</guid>
+		</item>
+		<item>
+			<title>Breakthrough optical processor lets AI compute at the speed of light</title>
+			<link>https://www.sciencedaily.com/releases/2025/10/251027224833.htm</link>
+			<description>Researchers at Tsinghua University developed the Optical Feature Extraction Engine (OFE2), an optical engine that processes data at 12.5 GHz using light rather than electricity. Its integrated diffraction and data preparation modules enable unprecedented speed and efficiency for AI tasks. Demonstrations in imaging and trading showed improved accuracy, lower latency, and reduced power demand. This innovation pushes optical computing toward real-world, high-performance AI.</description>
+			<pubDate>Tue, 28 Oct 2025 09:14:28 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/10/251027224833.htm</guid>
+		</item>
+		<item>
+			<title>Stanford’s tiny eye chip helps the blind see again</title>
+			<link>https://www.sciencedaily.com/releases/2025/10/251022023118.htm</link>
+			<description>A wireless eye implant developed at Stanford Medicine has restored reading ability to people with advanced macular degeneration. The PRIMA chip works with smart glasses to replace lost photoreceptors using infrared light. Most trial participants regained functional vision, reading books and recognizing signs. Researchers are now developing higher-resolution versions that could eventually provide near-normal sight.</description>
+			<pubDate>Wed, 22 Oct 2025 10:26:46 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/10/251022023118.htm</guid>
+		</item>
+		<item>
+			<title>AI turns x-rays into time machines for arthritis care</title>
+			<link>https://www.sciencedaily.com/releases/2025/10/251022023116.htm</link>
+			<description>Researchers at the University of Surrey developed an AI that predicts what a person’s knee X-ray will look like in a year, helping track osteoarthritis progression. The tool provides both a visual forecast and a risk score, offering doctors and patients a clearer understanding of the disease. Faster and more interpretable than earlier systems, it could soon expand to predict other conditions like lung or heart disease.</description>
+			<pubDate>Wed, 22 Oct 2025 09:57:35 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/10/251022023116.htm</guid>
+		</item>
+		<item>
+			<title>Scientists build artificial neurons that work like real ones</title>
+			<link>https://www.sciencedaily.com/releases/2025/10/251013040335.htm</link>
+			<description>UMass Amherst engineers have built an artificial neuron powered by bacterial protein nanowires that functions like a real one, but at extremely low voltage. This allows for seamless communication with biological cells and drastically improved energy efficiency. The discovery could lead to bio-inspired computers and wearable electronics that no longer need power-hungry amplifiers. Future applications may include sensors powered by sweat or devices that harvest electricity from thin air.</description>
+			<pubDate>Tue, 14 Oct 2025 01:31:23 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/10/251013040335.htm</guid>
+		</item>
+		<item>
+			<title>90% of science is lost. This new AI just found it</title>
+			<link>https://www.sciencedaily.com/releases/2025/10/251013040314.htm</link>
+			<description>Vast amounts of valuable research data remain unused, trapped in labs or lost to time. Frontiers aims to change that with FAIR² Data Management, a groundbreaking AI-driven system that makes datasets reusable, verifiable, and citable. By uniting curation, compliance, peer review, and interactive visualization in one platform, FAIR² empowers scientists to share their work responsibly and gain recognition.</description>
+			<pubDate>Mon, 13 Oct 2025 08:46:51 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/10/251013040314.htm</guid>
+		</item>
+		<item>
+			<title>Why GPS fails in cities. And how it was brilliantly fixed</title>
+			<link>https://www.sciencedaily.com/releases/2025/10/251009033124.htm</link>
+			<description>Our everyday GPS struggles in “urban canyons,” where skyscrapers bounce satellite signals, confusing even advanced navigation systems. NTNU scientists created SmartNav, combining satellite corrections, wave analysis, and Google’s 3D building data for remarkable precision. Their method achieved accuracy within 10 centimeters during testing. The breakthrough could make reliable urban navigation accessible and affordable worldwide.</description>
+			<pubDate>Thu, 09 Oct 2025 03:31:24 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/10/251009033124.htm</guid>
+		</item>
+		<item>
+			<title>These little robots literally walk on water</title>
+			<link>https://www.sciencedaily.com/releases/2025/10/251003033930.htm</link>
+			<description>HydroSpread, a breakthrough fabrication method, lets scientists build ultrathin soft robots directly on water. These tiny, insect-inspired machines could transform robotics, healthcare, and environmental monitoring.</description>
+			<pubDate>Sat, 04 Oct 2025 10:26:35 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/10/251003033930.htm</guid>
+		</item>
+		<item>
+			<title>Quantum chips just proved they’re ready for the real world</title>
+			<link>https://www.sciencedaily.com/releases/2025/09/250927031230.htm</link>
+			<description>Diraq has shown that its silicon-based quantum chips can maintain world-class accuracy even when mass-produced in semiconductor foundries. Achieving over 99% fidelity in two-qubit operations, the breakthrough clears a major hurdle toward utility-scale quantum computing. Silicon’s compatibility with existing chipmaking processes means building powerful quantum processors could become both cost-effective and scalable.</description>
+			<pubDate>Sun, 28 Sep 2025 07:00:14 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/09/250927031230.htm</guid>
+		</item>
+		<item>
+			<title>Caltech’s massive 6,100-qubit array brings the quantum future closer</title>
+			<link>https://www.sciencedaily.com/releases/2025/09/250925025341.htm</link>
+			<description>Caltech scientists have built a record-breaking array of 6,100 neutral-atom qubits, a critical step toward powerful error-corrected quantum computers. The qubits maintained long-lasting superposition and exceptional accuracy, even while being moved within the array. This balance of scale and stability points toward the next milestone: linking qubits through entanglement to unlock true quantum computation.</description>
+			<pubDate>Thu, 25 Sep 2025 05:09:25 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/09/250925025341.htm</guid>
+		</item>
+		<item>
+			<title>AI-powered smart bandage heals wounds 25% faster</title>
+			<link>https://www.sciencedaily.com/releases/2025/09/250924012232.htm</link>
+			<description>A new wearable device, a-Heal, combines AI, imaging, and bioelectronics to speed up wound recovery. It continuously monitors wounds, diagnoses healing stages, and applies personalized treatments like medicine or electric fields. Preclinical tests showed healing about 25% faster than standard care, highlighting potential for chronic wound therapy.</description>
+			<pubDate>Wed, 24 Sep 2025 10:37:47 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/09/250924012232.htm</guid>
+		</item>
+		<item>
+			<title>Scientists just made atoms talk to each other inside silicon chips</title>
+			<link>https://www.sciencedaily.com/releases/2025/09/250920214318.htm</link>
+			<description>Researchers at UNSW have found a way to make atomic nuclei communicate through electrons, allowing them to achieve entanglement at scales used in today’s computer chips. This breakthrough brings scalable, silicon-based quantum computing much closer to reality.</description>
+			<pubDate>Sun, 21 Sep 2025 02:01:58 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/09/250920214318.htm</guid>
+		</item>
+		<item>
+			<title>AI has no idea what it’s doing, but it’s threatening us all</title>
+			<link>https://www.sciencedaily.com/releases/2025/09/250907172635.htm</link>
+			<description>Artificial intelligence is reshaping law, ethics, and society at a speed that threatens fundamental human dignity. Dr. Maria Randazzo of Charles Darwin University warns that current regulation fails to protect rights such as privacy, autonomy, and anti-discrimination. The “black box problem” leaves people unable to trace or challenge AI decisions that may harm them.</description>
+			<pubDate>Sun, 07 Sep 2025 21:23:41 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/09/250907172635.htm</guid>
+		</item>
+		<item>
+			<title>Caltech breakthrough makes quantum memory last 30 times longer</title>
+			<link>https://www.sciencedaily.com/releases/2025/08/250827234137.htm</link>
+			<description>While superconducting qubits are great at fast calculations, they struggle to store information for long periods. A team at Caltech has now developed a clever solution: converting quantum information into sound waves. By using a tiny device that acts like a miniature tuning fork, the researchers were able to extend quantum memory lifetimes up to 30 times longer than before. This breakthrough could pave the way toward practical, scalable quantum computers that can both compute and remember.</description>
+			<pubDate>Wed, 27 Aug 2025 23:49:15 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/08/250827234137.htm</guid>
+		</item>
+		<item>
+			<title>Why tiny bee brains could hold the key to smarter AI</title>
+			<link>https://www.sciencedaily.com/releases/2025/08/250824031528.htm</link>
+			<description>Researchers discovered that bees use flight movements to sharpen brain signals, enabling them to recognize patterns with remarkable accuracy. A digital model of their brain shows that this movement-based perception could revolutionize AI and robotics by emphasizing efficiency over massive computing power.</description>
+			<pubDate>Sun, 24 Aug 2025 03:15:28 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/08/250824031528.htm</guid>
+		</item>
+		<item>
+			<title>Scientists just cracked the quantum code hidden in a single atom</title>
+			<link>https://www.sciencedaily.com/releases/2025/08/250821094524.htm</link>
+			<description>A research team has created a quantum logic gate that uses fewer qubits by encoding them with the powerful GKP error-correction code. By entangling quantum vibrations inside a single atom, they achieved a milestone that could transform how quantum computers scale.</description>
+			<pubDate>Fri, 22 Aug 2025 03:35:14 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/08/250821094524.htm</guid>
+		</item>
+		<item>
+			<title>This simple magnetic trick could change quantum computing forever</title>
+			<link>https://www.sciencedaily.com/releases/2025/08/250816113508.htm</link>
+			<description>Researchers have unveiled a new quantum material that could make quantum computers much more stable by using magnetism to protect delicate qubits from environmental disturbances. Unlike traditional approaches that rely on rare spin-orbit interactions, this method uses magnetic interactions—common in many materials—to create robust topological excitations. Combined with a new computational tool for finding such materials, this breakthrough could pave the way for practical, disturbance-resistant quantum computers.</description>
+			<pubDate>Sat, 16 Aug 2025 23:50:10 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/08/250816113508.htm</guid>
+		</item>
+		<item>
+			<title>Tiny “talking” robots form shape-shifting swarms that heal themselves</title>
+			<link>https://www.sciencedaily.com/releases/2025/08/250812234535.htm</link>
+			<description>Scientists have designed swarms of microscopic robots that communicate and coordinate using sound waves, much like bees or birds. These self-organizing micromachines can adapt to their surroundings, reform if damaged, and potentially undertake complex tasks such as cleaning polluted areas, delivering targeted medical treatments, or exploring hazardous environments.</description>
+			<pubDate>Wed, 13 Aug 2025 04:16:00 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/08/250812234535.htm</guid>
+		</item>
+		<item>
+			<title>Harvard’s ultra-thin chip could revolutionize quantum computing</title>
+			<link>https://www.sciencedaily.com/releases/2025/07/250724232413.htm</link>
+			<description>Researchers at Harvard have created a groundbreaking metasurface that can replace bulky and complex optical components used in quantum computing with a single, ultra-thin, nanostructured layer. This innovation could make quantum networks far more scalable, stable, and compact. By harnessing the power of graph theory, the team simplified the design of these quantum metasurfaces, enabling them to generate entangled photons and perform sophisticated quantum operations — all on a chip thinner than a human hair. It&#039;s a radical leap forward for room-temperature quantum technology and photonics.</description>
+			<pubDate>Fri, 25 Jul 2025 07:54:30 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/07/250724232413.htm</guid>
+		</item>
+		<item>
+			<title>Google&#039;s deepfake hunter sees what you can’t—even in videos without faces</title>
+			<link>https://www.sciencedaily.com/releases/2025/07/250724232412.htm</link>
+			<description>AI-generated videos are becoming dangerously convincing and UC Riverside researchers have teamed up with Google to fight back. Their new system, UNITE, can detect deepfakes even when faces aren&#039;t visible, going beyond traditional methods by scanning backgrounds, motion, and subtle cues. As fake content becomes easier to generate and harder to detect, this universal tool might become essential for newsrooms and social media platforms trying to safeguard the truth.</description>
+			<pubDate>Thu, 24 Jul 2025 23:24:12 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/07/250724232412.htm</guid>
+		</item>
+		<item>
+			<title>A simple twist fooled AI—and revealed a dangerous flaw in medical ethics</title>
+			<link>https://www.sciencedaily.com/releases/2025/07/250723045711.htm</link>
+			<description>Even the most powerful AI models, including ChatGPT, can make surprisingly basic errors when navigating ethical medical decisions, a new study reveals. Researchers tweaked familiar ethical dilemmas and discovered that AI often defaulted to intuitive but incorrect responses—sometimes ignoring updated facts. The findings raise serious concerns about using AI for high-stakes health decisions and underscore the need for human oversight, especially when ethical nuance or emotional intelligence is involved.</description>
+			<pubDate>Thu, 24 Jul 2025 01:58:50 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/07/250723045711.htm</guid>
+		</item>
+		<item>
+			<title>Scientists discover the moment AI truly understands language</title>
+			<link>https://www.sciencedaily.com/releases/2025/07/250707073353.htm</link>
+			<description>Neural networks first treat sentences like puzzles solved by word order, but once they read enough, a tipping point sends them diving into word meaning instead—an abrupt “phase transition” reminiscent of water flashing into steam. By revealing this hidden switch, researchers open a window into how transformer models such as ChatGPT grow smarter and hint at new ways to make them leaner, safer, and more predictable.</description>
+			<pubDate>Tue, 08 Jul 2025 02:36:49 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/07/250707073353.htm</guid>
+		</item>
+		<item>
+			<title>Scientists just simulated the “impossible” — fault-tolerant quantum code cracked at last</title>
+			<link>https://www.sciencedaily.com/releases/2025/07/250702214157.htm</link>
+			<description>A multinational team has cracked a long-standing barrier to reliable quantum computing by inventing an algorithm that lets ordinary computers faithfully mimic a fault-tolerant quantum circuit built on the notoriously tricky GKP bosonic code, promising a crucial test-bed for future quantum hardware.</description>
+			<pubDate>Wed, 02 Jul 2025 21:41:57 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/07/250702214157.htm</guid>
+		</item>
+		<item>
+			<title>Quantum computers just beat classical ones — Exponentially and unconditionally</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250629033459.htm</link>
+			<description>A research team has achieved the holy grail of quantum computing: an exponential speedup that’s unconditional. By using clever error correction and IBM’s powerful 127-qubit processors, they tackled a variation of Simon’s problem, showing quantum machines are now breaking free from classical limitations, for real.</description>
+			<pubDate>Mon, 30 Jun 2025 02:30:44 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250629033459.htm</guid>
+		</item>
+		<item>
+			<title>Quantum computers just got an upgrade – and it’s 10× more efficient</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250625011632.htm</link>
+			<description>Chalmers engineers built a pulse-driven qubit amplifier that’s ten times more efficient, stays cool, and safeguards quantum states—key for bigger, better quantum machines.</description>
+			<pubDate>Wed, 25 Jun 2025 01:58:18 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250625011632.htm</guid>
+		</item>
+		<item>
+			<title>Affordances in the brain: The human superpower AI hasn’t mastered</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250622225921.htm</link>
+			<description>Scientists at the University of Amsterdam discovered that our brains automatically understand how we can move through different environments—whether it&#039;s swimming in a lake or walking a path—without conscious thought. These &quot;action possibilities,&quot; or affordances, light up specific brain regions independently of what’s visually present. In contrast, AI models like ChatGPT still struggle with these intuitive judgments, missing the physical context that humans naturally grasp.</description>
+			<pubDate>Sun, 22 Jun 2025 22:59:21 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250622225921.htm</guid>
+		</item>
+		<item>
+			<title>Half of today’s jobs could vanish—Here’s how smart countries are future-proofing workers</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250622030429.htm</link>
+			<description>AI is revolutionizing the job landscape, prompting nations worldwide to prepare their workforces for dramatic changes. A University of Georgia study evaluated 50 countries’ national AI strategies and found significant differences in how governments prioritize education and workforce training. While many jobs could disappear in the coming decades, new careers requiring advanced AI skills are emerging. Countries like Germany and Spain are leading with early education and cultural support for AI, but few emphasize developing essential human soft skills like creativity and communication—qualities AI can&#039;t replace.</description>
+			<pubDate>Sun, 22 Jun 2025 03:04:29 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250622030429.htm</guid>
+		</item>
+		<item>
+			<title>Quantum breakthrough: ‘Magic states’ now easier, faster, and way less noisy</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250621233816.htm</link>
+			<description>Quantum computing just got a significant boost thanks to researchers at the University of Osaka, who developed a much more efficient way to create &quot;magic states&quot; a key component for fault-tolerant quantum computers. By pioneering a low-level, or &quot;level-zero,&quot; distillation method, they dramatically reduced the number of qubits and computational resources needed, overcoming one of the biggest obstacles: quantum noise. This innovation could accelerate the arrival of powerful quantum machines capable of revolutionizing industries from finance to biotech.</description>
+			<pubDate>Thu, 26 Jun 2025 10:47:08 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250621233816.htm</guid>
+		</item>
+		<item>
+			<title>AI at light speed: How glass fibers could replace silicon brains</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250619090855.htm</link>
+			<description>Imagine supercomputers that think with light instead of electricity. That s the breakthrough two European research teams have made, demonstrating how intense laser pulses through ultra-thin glass fibers can perform AI-like computations thousands of times faster than traditional electronics. Their system doesn t just break speed records it achieves near state-of-the-art results in tasks like image recognition, all in under a trillionth of a second.</description>
+			<pubDate>Thu, 19 Jun 2025 09:08:55 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250619090855.htm</guid>
+		</item>
+		<item>
+			<title>The AI that writes climate-friendly cement recipes in seconds</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250619035502.htm</link>
+			<description>AI researchers in Switzerland have found a way to dramatically cut cement s carbon footprint by redesigning its recipe. Their system simulates thousands of ingredient combinations, pinpointing those that keep cement strong while emitting far less CO2 all in seconds.</description>
+			<pubDate>Thu, 19 Jun 2025 03:55:02 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250619035502.htm</guid>
+		</item>
+		<item>
+			<title>Robots that feel heat, pain, and pressure? This new “skin” makes it possible</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250616040237.htm</link>
+			<description>Researchers have created a revolutionary robotic skin that brings machines closer to human-like touch. Made from a flexible, low-cost gel material, this skin transforms the entire surface of a robotic hand into a sensitive, intelligent sensor. Unlike traditional robotic skins that rely on a patchwork of different sensors, this material can detect pressure, temperature, pain, and even distinguish multiple contact points all at once.</description>
+			<pubDate>Mon, 16 Jun 2025 04:02:37 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250616040237.htm</guid>
+		</item>
+		<item>
+			<title>Photonic quantum chips are making AI smarter and greener</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250608222002.htm</link>
+			<description>A team of researchers has shown that even small-scale quantum computers can enhance machine learning performance, using a novel photonic quantum circuit. Their findings suggest that today s quantum technology isn t just experimental it can already outperform classical systems in specific tasks. Notably, this photonic approach could also drastically reduce energy consumption, offering a sustainable path forward as machine learning s power needs soar.</description>
+			<pubDate>Sun, 08 Jun 2025 22:20:02 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250608222002.htm</guid>
+		</item>
+		<item>
+			<title>This “robot bird” flies at 45 mph through forests—With no GPS or light</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250607103103.htm</link>
+			<description>Unlike birds, which navigate unknown environments with remarkable speed and agility, drones typically rely on external guidance or pre-mapped routes. However, a groundbreaking development by Professor Fu Zhang and researchers from the Department of Mechanical Engineering of Faculty of Engineering at the University of Hong Kong (HKU), has enabled drones and micro air vehicles (MAVs) to emulate the flight capabilities of birds more closely than ever before.</description>
+			<pubDate>Sat, 07 Jun 2025 10:31:03 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250607103103.htm</guid>
+		</item>
+		<item>
+			<title>Guardrails, education urged to protect adolescent AI users</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250603141208.htm</link>
+			<description>The effects of artificial intelligence on adolescents are nuanced and complex, according to a new report that calls on developers to prioritize features that protect young people from exploitation, manipulation and the erosion of real-world relationships.</description>
+			<pubDate>Tue, 03 Jun 2025 14:12:08 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250603141208.htm</guid>
+		</item>
+		<item>
+			<title>Self-powered artificial synapse mimics human color vision</title>
+			<link>https://www.sciencedaily.com/releases/2025/06/250602155323.htm</link>
+			<description>Despite advances in machine vision, processing visual data requires substantial computing resources and energy, limiting deployment in edge devices. Now, researchers from Japan have developed a self-powered artificial synapse that distinguishes colors with high resolution across the visible spectrum, approaching human eye capabilities. The device, which integrates dye-sensitized solar cells, generates its electricity and can perform complex logic operations without additional circuitry, paving the way for capable computer vision systems integrated in everyday devices.</description>
+			<pubDate>Mon, 02 Jun 2025 15:53:23 EDT</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2025/06/250602155323.htm</guid>
+		</item>
+	</channel>
+</rss>
+<!-- cached Fri, 06 Feb 2026 03:17:59 EST -->

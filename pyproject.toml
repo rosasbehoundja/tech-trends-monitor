@@ -1,0 +1,11 @@
+[project]
+name = "veille-technologique"
+version = "0.1.0"
+description = "Technology monitoring system for AI Coding Agents news"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27.0",
+    "feedparser>=6.0.0",
+    "python-dotenv>=1.0.0",
+]

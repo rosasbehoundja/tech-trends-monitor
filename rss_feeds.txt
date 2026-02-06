@@ -1,0 +1,8 @@
+https://blog.google/innovation-and-ai/technology/ai/rss/
+https://blogs.nvidia.com/feed/
+https://openai.com/news/rss.xml
+https://news.mit.edu/rss/topic/artificial-intelligence2
+https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml
+https://weeklyreport.ai/articles.xml
+https://augmentedcoding.dev/feed.xml
+https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
