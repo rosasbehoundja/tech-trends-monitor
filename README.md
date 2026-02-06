@@ -1,14 +1,14 @@
 # AI Coding Agents - Technology Monitoring System
 
-Automated RSS monitoring system that tracks news about AI Coding Agents and delivers daily email digests.
+Automated RSS monitoring system that tracks news about AI Coding Agents and delivers email digests every 3 days.
 
 ## Overview
 
 This system:
 1. **Downloads** RSS feeds from configured sources
 2. **Extracts** news items (Title, URL, Date, Summary)
-3. **Filters** articles containing AI Coding Agents keywords
-4. **Sends** a daily email digest with relevant news
+3. **Filters** articles containing AI Coding Agents keywords (last 3 days only)
+4. **Sends** an email digest with relevant news
 
 ## Project Structure
 
@@ -17,9 +17,9 @@ veille.technologique/
 ├── scripts/
 │   ├── download_feeds.py   # Step 1: Download RSS feeds
 │   ├── extract_items.py    # Step 2: Extract news items
-│   ├── filter_items.py     # Step 3: Filter by keywords
+│   ├── filter_items.py     # Step 3: Filter by keywords + date
 │   └── send_email.py       # Step 4: Send email digest
-├── data/
+├── data/                   # Generated at runtime
 │   ├── feeds/              # Downloaded XML files
 │   ├── items.json          # Extracted items
 │   └── filtered_items.json # Filtered items
@@ -33,6 +33,7 @@ veille.technologique/
 ## Setup
 
 ### Prerequisites
+
 - Python 3.12+
 - [uv](https://github.com/astral-sh/uv) package manager
 
@@ -46,6 +47,20 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 uv sync
 ```
 
+### Environment Variables
+
+Create a `.env` file in the project root:
+
+```env
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+FROM_EMAIL=your-email@gmail.com
+FROM_NAME=AI Coding Agents Monitor
+EMAIL_TO=recipient@example.com
+```
+
 ### Running Locally
 
 ```bash
@@ -56,18 +71,11 @@ uv run python scripts/filter_items.py
 uv run python scripts/send_email.py
 ```
 
-Or run with email configuration:
-
-```bash
-export SMTP_USER="your-email@gmail.com"
-export SMTP_PASSWORD="your-app-password"
-export EMAIL_TO="recipient@example.com"
-uv run python scripts/send_email.py
-```
-
 ## GitHub Actions Setup
 
-The workflow runs automatically every day at 8:00 AM UTC. To enable email sending, configure the following secrets in your GitHub repository:
+The workflow runs automatically **every 3 days** at 8:00 AM UTC. It can also be triggered manually.
+
+Configure these secrets in your GitHub repository settings:
 
 | Secret | Description | Example |
 |--------|-------------|---------|
@@ -75,7 +83,9 @@ The workflow runs automatically every day at 8:00 AM UTC. To enable email sendin
 | `SMTP_PORT` | SMTP server port | `587` |
 | `SMTP_USER` | SMTP username/email | `your-email@gmail.com` |
 | `SMTP_PASSWORD` | SMTP password or app password | `xxxx xxxx xxxx xxxx` |
-| `EMAIL_TO` | Recipient email(s), comma-separated | `user@example.com` |
+| `FROM_EMAIL` | Sender email address | `your-email@gmail.com` |
+| `FROM_NAME` | Sender display name | `AI Coding Agents Monitor` |
+| `EMAIL_TO` | Recipient email(s) | `user@example.com` |
 
 ### Gmail App Password
 
@@ -84,13 +94,19 @@ For Gmail, create an App Password:
 2. Enable 2-Factor Authentication
 3. Generate an App Password for "Mail"
 
-## Filtering Keywords
+## Filtering
 
-The filter script (`filter_items.py`) searches for articles mentioning:
+### Keywords
+
+The filter searches for articles mentioning:
 
 - **Core concepts**: AI coding agent, coding assistant, agentic coding, autonomous developer
-- **Products**: GitHub Copilot, Cursor, Devin, Codeium, Tabnine, Amazon CodeWhisperer, Cody AI, Claude, etc.
+- **Products**: GitHub Copilot, Cursor, Devin, Codeium, Tabnine, CodeWhisperer, Cody AI, Claude Code, Codex
 - **Related terms**: code generation, LLM coding, AI code review
+
+### Date Filter
+
+Only articles from the **last 3 days** are included in the digest.
 
 ## Adding RSS Feeds
 
