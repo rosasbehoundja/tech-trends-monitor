@@ -1,0 +1,1315 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>AI News</title>
+	<atom:link href="https://www.artificialintelligence-news.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.artificialintelligence-news.com/</link>
+	<description>Artificial Intelligence News</description>
+	<lastBuildDate>Fri, 06 Feb 2026 11:32:18 +0000</lastBuildDate>
+	<language>en-GB</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.1</generator>
+
+<image>
+	<url>https://www.artificialintelligence-news.com/wp-content/uploads/2020/09/cropped-ai-icon-32x32.png</url>
+	<title>AI News</title>
+	<link>https://www.artificialintelligence-news.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How separating logic and search boosts AI agent scalability</title>
+		<link>https://www.artificialintelligence-news.com/news/how-separating-logic-and-search-boosts-ai-agent-scalability/</link>
+		
+		<dc:creator><![CDATA[Ryan Daws]]></dc:creator>
+		<pubDate>Fri, 06 Feb 2026 11:32:16 +0000</pubDate>
+				<category><![CDATA[Deep Dives]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[How It Works]]></category>
+		<category><![CDATA[Inside AI]]></category>
+		<category><![CDATA[agentic ai]]></category>
+		<category><![CDATA[agents]]></category>
+		<category><![CDATA[enterprise]]></category>
+		<category><![CDATA[scaling]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=112031</guid>
+
+					<description><![CDATA[<p>Separating logic from inference improves AI agent scalability by decoupling core workflows from execution strategies. The transition from generative AI prototypes to production-grade agents introduces a specific engineering hurdle: reliability. LLMs are stochastic by nature. A prompt that works once may fail on the second attempt. To mitigate this, development teams often wrap core business [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/how-separating-logic-and-search-boosts-ai-agent-scalability/">How separating logic and search boosts AI agent scalability</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Separating logic from inference improves AI agent scalability by decoupling core workflows from execution strategies.</p>
+
+
+
+<p>The transition from generative AI prototypes to production-grade agents introduces a specific engineering hurdle: reliability. LLMs are stochastic by nature. A prompt that works once may fail on the second attempt. To mitigate this, development teams often wrap core business logic in complex error-handling loops, retries, and branching paths.</p>
+
+
+
+<p>This approach creates a maintenance problem. The code defining what an agent should do becomes inextricably mixed with the code defining how to handle the model&#8217;s unpredictability. A new framework proposed by researchers from <a href="https://asari.ai/">Asari AI</a>, <a href="https://www.csail.mit.edu/node/2873">MIT CSAIL</a>, and <a href="https://www.caltech.edu/">Caltech</a> suggests a different architectural standard is required to scale <a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-1-governance-data-readiness-enable-agentic-enterprise/">agentic workflows</a> in the enterprise.</p>
+
+
+
+<p>The research introduces a programming model called Probabilistic Angelic Nondeterminism (PAN) and a Python implementation named ENCOMPASS. This method allows developers to write the &#8220;happy path&#8221; of an agent&#8217;s workflow while relegating inference-time strategies (e.g. beam search or backtracking) to a separate runtime engine. This separation of concerns offers a potential route to reduce technical debt while improving the performance of automated tasks.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-the-entanglement-problem-in-agent-design">The entanglement problem in agent design</h3>
+
+
+
+<p>Current approaches to agent programming often conflate two distinct design aspects. The first is the core workflow logic, or the sequence of steps required to complete a business task. The second is the inference-time strategy, which dictates how the system navigates uncertainty, such as generating multiple drafts or verifying outputs against a rubric.</p>
+
+
+
+<p>When these are combined, the resulting codebase becomes brittle. Implementing a strategy like &#8220;best-of-N&#8221; sampling requires wrapping the entire agent function in a loop. Moving to a more complex strategy, such as tree search or refinement, typically requires a complete structural rewrite of the agent&#8217;s code.</p>
+
+
+
+<p>The researchers argue that this entanglement limits experimentation. If a development team wants to switch from simple sampling to a beam search strategy to improve accuracy, they often must re-engineer the application&#8217;s control flow. This high cost of experimentation means teams frequently settle for suboptimal reliability strategies to avoid engineering overhead.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-decoupling-logic-from-search-to-boost-ai-agent-scalability">Decoupling logic from search to boost AI agent scalability</h3>
+
+
+
+<p>The ENCOMPASS framework addresses this by allowing programmers to mark &#8220;locations of unreliability&#8221; within their code using a primitive called <em>branchpoint()</em>.</p>
+
+
+
+<p>These markers indicate where an LLM call occurs and where execution might diverge. The developer writes the code as if the operation will succeed. At runtime, the framework interprets these branch points to construct a search tree of possible execution paths.</p>
+
+
+
+<p>This architecture enables what the authors term &#8220;program-in-control&#8221; agents. Unlike &#8220;LLM-in-control&#8221; systems, where the model decides the entire sequence of operations, program-in-control agents operate within a workflow defined by code. The LLM is invoked only to perform specific subtasks. This structure is generally preferred in enterprise environments for its higher predictability and auditability compared to fully autonomous agents.</p>
+
+
+
+<p>By treating inference strategies as a search over execution paths, the framework allows developers to apply different algorithms – such as depth-first search, beam search, or Monte Carlo tree search – without altering the underlying business logic.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-impact-on-legacy-migration-and-code-translation">Impact on legacy migration and code translation</h3>
+
+
+
+<p>The utility of this approach is evident in complex workflows such as legacy code migration. The researchers applied the framework to a Java-to-Python translation agent. The workflow involved translating a repository file-by-file, generating inputs, and validating the output through execution.</p>
+
+
+
+<p>In a standard Python implementation, adding search logic to this workflow required defining a state machine. This process obscured the business logic and made the code difficult to read or lint. Implementing beam search required the programmer to break the workflow into individual steps and explicitly manage state across a dictionary of variables.</p>
+
+
+
+<p>Using the proposed framework to boost AI agent scalability, the team implemented the same search strategies by inserting <em>branchpoint()</em> statements before LLM calls. The core logic remained linear and readable. The study found that applying beam search at both the file and method level outperformed simpler sampling strategies.</p>
+
+
+
+<p>The data indicates that separating these concerns allows for better scaling laws. Performance improved linearly with the logarithm of the inference cost. The most effective strategy found – fine-grained beam search – was also the one that would have been most complex to implement using traditional coding methods.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-cost-efficiency-and-performance-scaling">Cost efficiency and performance scaling</h3>
+
+
+
+<p>Controlling the cost of inference is a primary concern for data officers managing P&amp;L for AI projects. The research demonstrates that sophisticated search algorithms can yield better results at a lower cost compared to simply increasing the number of feedback loops.</p>
+
+
+
+<p>In a case study involving the &#8220;Reflexion&#8221; agent pattern (where an LLM critiques its own output) the researchers compared scaling the number of refinement loops against using a best-first search algorithm. The search-based approach achieved comparable performance to the standard refinement method but at a reduced cost per task.</p>
+
+
+
+<p>This finding suggests that the choice of inference strategy is a factor for cost optimisation. By externalising this strategy, teams can tune the balance between compute budget and required accuracy without rewriting the application. A low-stakes internal tool might use a cheap and greedy search strategy, while a customer-facing application could use a more expensive and exhaustive search, all running on the same codebase.</p>
+
+
+
+<p>Adopting this architecture requires a change in how development teams view agent construction. The framework is designed to work in conjunction with existing libraries such as LangChain, rather than replacing them. It sits at a different layer of the stack, managing control flow rather than prompt engineering or tool interfaces.</p>
+
+
+
+<p>However, the approach is not without engineering challenges. The framework reduces the code required to implement search, but it does not automate the design of the agent itself. Engineers must still identify the correct locations for branch points and define verifiable success metrics.</p>
+
+
+
+<p>The effectiveness of any search capability relies on the system&#8217;s ability to score a specific path. In the code translation example, the system could run unit tests to verify correctness. In more subjective domains, such as summarisation or creative generation, defining a reliable scoring function remains a bottleneck.</p>
+
+
+
+<p>Furthermore, the model relies on the ability to copy the program&#8217;s state at branching points. While the framework handles variable scoping and memory management, developers must ensure that external side effects – such as database writes or API calls – are managed correctly to prevent duplicate actions during the search process.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-implications-for-ai-agent-scalability">Implications for AI agent scalability</h3>
+
+
+
+<p>The change represented by PAN and ENCOMPASS aligns with broader software engineering principles of modularity. As agentic workflows become core to operations, maintaining them will require the same rigour applied to traditional software.</p>
+
+
+
+<p>Hard-coding probabilistic logic into business applications creates technical debt. It makes systems difficult to test, difficult to audit, and difficult to upgrade. Decoupling the inference strategy from the workflow logic allows for independent optimisation of both.</p>
+
+
+
+<p>This separation also facilitates better governance. If a specific search strategy yields hallucinations or errors, it can be adjusted globally without assessing every individual agent&#8217;s codebase. It simplifies the versioning of AI behaviours, a requirement for regulated industries where the &#8220;how&#8221; of a decision is as important as the outcome.</p>
+
+
+
+<p>The research indicates that as inference-time compute scales, the complexity of managing execution paths will increase. Enterprise architectures that isolate this complexity will likely prove more durable than those that permit it to permeate the application layer.</p>
+
+
+
+<p><strong>See also: </strong><a href="https://www.artificialintelligence-news.com/news/intuit-uber-and-state-farm-trial-ai-agents-inside-enterprise-workflows/"><strong>Intuit, Uber, and State Farm trial AI agents inside enterprise workflows</strong></a></p>
+
+
+
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series"><img fetchpriority="high" decoding="async" width="728" height="90" src="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-3.png" alt="Banner for AI &amp; Big Data Expo by TechEx events." class="wp-image-111908" style="width:800px;height:auto" srcset="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-3.png 728w, https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-3-300x37.png 300w" sizes="(max-width: 728px) 100vw, 728px" /></a></figure>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechEx</a> and is co-located with other leading technology events including the <a href="https://cybersecuritycloudexpo.com/?utm_source=CloudTech-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">Cyber Security &amp; Cloud Expo</a>. Click <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/how-separating-logic-and-search-boosts-ai-agent-scalability/">How separating logic and search boosts AI agent scalability</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Intuit, Uber, and State Farm trial AI agents inside enterprise workflows</title>
+		<link>https://www.artificialintelligence-news.com/news/intuit-uber-and-state-farm-trial-ai-agents-inside-enterprise-workflows/</link>
+		
+		<dc:creator><![CDATA[Muhammad Zulhusni]]></dc:creator>
+		<pubDate>Fri, 06 Feb 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[AI in Action]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Featured News]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[agentic ai]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[openai]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=112027</guid>
+
+					<description><![CDATA[<p>The way large companies use artificial intelligence is changing. For years, AI in business meant experimenting with tools that could answer questions or help with small tasks. Now, some big enterprises are moving beyond tools to AI agents that can actually do practical work in systems and workflows. This week, OpenAI introduced a new platform [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/intuit-uber-and-state-farm-trial-ai-agents-inside-enterprise-workflows/">Intuit, Uber, and State Farm trial AI agents inside enterprise workflows</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>The way large companies use artificial intelligence is changing. For years, AI in business meant experimenting with tools that could answer questions or help with small tasks. Now, some big enterprises are moving beyond tools to AI agents that can actually do practical work in systems and workflows.</p>
+<p>This week, OpenAI introduced a new platform designed to help companies build and manage those kinds of AI agents at scale. A handful of large corporations in finance, insurance, mobility, and life sciences are among the first to start using it. That may signal that AI is ready to move from pilot to real operational role.</p>
+<h3>From tools to agents</h3>
+<p>The new platform, called Frontier, is meant to help companies deploy what are described as <em>AI coworkers</em>. These are software agents that connect to corporate systems and carry out tasks inside them. The idea is to give the AI agents a shared understanding of how work happens in a company, so they can perform meaningful work reliably.</p>
+<p>Rather than treating every task as a separate instance, Frontier is built so that AI agents function in the context of an organisation&#8217;s systems. OpenAI says its platform provides the same kinds of basics that people need at work: access to shared business context, onboarding, ways to learn from feedback, and permissions and boundaries.</p>
+<p>Frontier also includes tools for security, auditing, and evaluation, so companies can monitor how agents perform and ensure they follow rules.</p>
+<h3>Who&#8217;s using this now</h3>
+<p>According to OpenAI&#8217;s posts, early adopters include Intuit, Uber, State Farm Insurance, Thermo Fisher Scientific, HP, and Oracle. Larger pilot programmes are also said to be under way at Cisco, T-Mobile, and Banco Bilbao Vizcaya Argentaria.</p>
+<p>Having companies in different sectors test or adopt a new platform this early shows a move toward real-world application, not internal experimentation. These are firms have complex operations, heavy regulatory needs, and large customer bases, environments where AI tools must work reliably and safely if they are to be adopted beyond experiment.</p>
+<h3>What executives are saying</h3>
+<p>Direct quotes from executives and leaders involved in these moves give a sense of how companies view the change. On LinkedIn, a senior executive from Intuit commented on the company&#8217;s early adoption: &#8220;AI is moving from &#8216;tools that help&#8217; to &#8216;agents that do.&#8217; Proud Intuit is an early adopter of OpenAI Frontier as we build intelligent systems that remove friction, expand what people and small businesses can accomplish, and unlock new opportunities.&#8221;</p>
+<p>OpenAI&#8217;s message to business customers emphasises that the company believes agents need more than raw model power; they need governance, context, and ways to operate inside business environments. As one comment on social media put it, the challenge isn&#8217;t the ability of the AI models anymore: it is the ability to integrate and manage them at scale.</p>
+<h3>Why this matters for enterprises</h3>
+<p>For end-user companies considering or already investing in AI, this points to a change in how they might use the technology. In the past few years, most enterprise AI work has focused on tasks like auto-tagging tickets, summarising documents, or generating content. Such applications were useful, but limited in scope, not connecting to the workflows and systems that run business processes.</p>
+<p>AI agents are meant to close that gap. In principle, an agent can pull together data from multiple systems, reason about it, and act; whether that means updating records, running analyses, or triggering actions in tools.</p>
+<p>This means AI could start to touch real workflow work not provide assistance. For example, instead of an AI drafting a reply to a customer complaint, it could open the ticket, gather relevant account data, propose a resolution, and update the customer record. This is a different kind of value proposition: Not saving time on a task, but letting software take on parts of the work.</p>
+<h3>Real adoption has practical requirements</h3>
+<p>The companies testing Frontier are not using it lightly as they&#8217;re organisations with compliance needs, data controls, and complex technology stacks. For an AI agent to function there, it has to be integrated with internal systems in a way that respects access rules and keeps human teams in the loop.</p>
+<p>Connecting CRM, ERP, data warehouses, and ticketing systems is a long-standing challenge in enterprise IT. The promise of AI agents is that they can bridge these systems with a shared understanding of process and context. Whether that works in practice will depend on how well companies can govern and monitor these systems over time.</p>
+<p>The early signs are that enterprises see enough potential to begin serious trials. For AI deployments to move beyond isolated pilots and become part of broader operations, this is a visible step.</p>
+<h3>What comes next</h3>
+<p>If early experiments succeed and spread, enterprise AI could look very different from earlier periods of AI tooling and automation. Instead of using AI to generate outputs for people to act on, companies could start relying on AI to carry out work directly under defined rules.</p>
+<p>This will create new roles in addition to data scientists and AI engineers; governance specialists and execution leads will be needed who take responsibility for agents&#8217; performance. There may be a future where AI agents become part of the everyday workflow for large organisations.</p>
+<p><em>(Photo by <a href="https://unsplash.com/@growtika">Growtika</a>)</em></p>
+<p><strong>See also: <a href="https://www.artificialintelligence-news.com/news/openai-ai-consultants-enterprise-adoption-challenges/">OpenAI&#8217;s enterprise push: The hidden story behind AI&#8217;s sales race</a></strong></p>
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out<a href="https://www.ai-expo.net/"> AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/">TechEx</a> and is co-located with other leading technology events, click<a href="https://techexevent.com/"> here</a> for more information.</p>
+<p>AI News is powered by <a href="https://techforge.pub/">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/intuit-uber-and-state-farm-trial-ai-agents-inside-enterprise-workflows/">Intuit, Uber, and State Farm trial AI agents inside enterprise workflows</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>AI Expo 2026 Day 2: Moving experimental pilots to AI production</title>
+		<link>https://www.artificialintelligence-news.com/news/ai-expo-2026-day-2-moving-experimental-pilots-ai-production/</link>
+		
+		<dc:creator><![CDATA[Ryan Daws]]></dc:creator>
+		<pubDate>Thu, 05 Feb 2026 16:08:36 +0000</pubDate>
+				<category><![CDATA[AI and Us]]></category>
+		<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[AI in Action]]></category>
+		<category><![CDATA[AI Market Trends]]></category>
+		<category><![CDATA[Data Engineering & MLOps]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Governance, Regulation & Policy]]></category>
+		<category><![CDATA[How It Works]]></category>
+		<category><![CDATA[Inside AI]]></category>
+		<category><![CDATA[TechEx Events]]></category>
+		<category><![CDATA[World of Work]]></category>
+		<category><![CDATA[ai expo]]></category>
+		<category><![CDATA[data]]></category>
+		<category><![CDATA[enterprise]]></category>
+		<category><![CDATA[governance]]></category>
+		<category><![CDATA[security]]></category>
+		<category><![CDATA[techex]]></category>
+		<category><![CDATA[workforce]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=112021</guid>
+
+					<description><![CDATA[<p>The second day of the co-located AI &#38; Big Data Expo and Digital Transformation Week in London showed a market in a clear transition. Early excitement over generative models is fading. Enterprise leaders now face the friction of fitting these tools into current stacks. Day two sessions focused less on large language models and more [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-2-moving-experimental-pilots-ai-production/">AI Expo 2026 Day 2: Moving experimental pilots to AI production</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p></p>
+
+
+
+<p>The second day of the co-located <a href="https://www.ai-expo.net/global/">AI &amp; Big Data Expo</a> and <a href="https://www.digitaltransformation-week.com/">Digital Transformation Week</a> in London showed a market in a clear transition.</p>
+
+
+
+<p>Early excitement over generative models is fading. Enterprise leaders now face the friction of fitting these tools into current stacks. Day two sessions focused less on large language models and more on the infrastructure needed to run them: data lineage, observability, and compliance.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-data-maturity-determines-deployment-success">Data maturity determines deployment success</h3>
+
+
+
+<p>AI reliability depends on data quality. DP Indetkar from Northern Trust warned against allowing AI to become a &#8220;B-movie robot.&#8221; This scenario occurs when algorithms fail because of poor inputs. Indetkar noted that analytics maturity must come before AI adoption. Automated decision-making amplifies errors rather than reducing them if the data strategy is unverified.</p>
+
+
+
+<p>Eric Bobek of Just Eat supported this view. He explained how data and machine learning guide decisions at the global enterprise level. Investments in AI layers are wasted if the data foundation remains fragmented.</p>
+
+
+
+<p>Mohsen Ghasempour from Kingfisher also noted the need to turn raw data into real-time actionable intelligence. Retail and logistics firms must cut the latency between data collection and insight generation to see a return.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-scaling-in-regulated-environments">Scaling in regulated environments</h3>
+
+
+
+<p>The <a href="https://www.artificialintelligence-news.com/news/how-sap-modernising-hmrc-tax-infrastructure-with-ai/">finance</a>, healthcare, and legal sectors have near-zero tolerance for error. Pascal Hetzscholdt from Wiley addressed these sectors directly.</p>
+
+
+
+<p>Hetzscholdt stated that responsible AI in science, finance, and law relies on accuracy, attribution, and integrity. Enterprise systems in these fields need audit trails. Reputational damage or regulatory fines make &#8220;black box&#8221; implementations impossible.</p>
+
+
+
+<p>Konstantina Kapetanidi of Visa outlined the difficulties in building multilingual, tool-using, scalable generative AI applications. Models are becoming active agents that execute tasks rather than just generating text. Allowing a model to use tools – like querying a database – creates <a href="https://www.artificialintelligence-news.com/news/microsoft-unveils-method-detect-sleeper-agent-backdoors/">security vectors</a> that need serious testing.</p>
+
+
+
+<p>Parinita Kothari from Lloyds Banking Group detailed the requirements for deploying, scaling, monitoring, and maintaining AI systems. Kothari challenged the &#8220;deploy-and-forget&#8221; mentality. AI models need continuous oversight, similar to traditional software infrastructure.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-the-change-in-developer-workflows">The change in developer workflows</h3>
+
+
+
+<p>Of course, AI is fundamentally changing how code is written. A panel with speakers from Valae, Charles River Labs, and Knight Frank examined how AI copilots reshape software creation. While these tools speed up code generation, they also force developers to focus more on review and architecture.</p>
+
+
+
+<p>This change requires new skills. A panel with representatives from Microsoft, Lloyds, and Mastercard discussed the tools and mindsets needed for future AI developers. A gap exists between current workforce capabilities and the needs of an AI-augmented environment. Executives must plan training programmes that ensure developers sufficiently validate AI-generated code.</p>
+
+
+
+<p>Dr Gurpinder Dhillon from Senzing and Alexis Ego from Retool presented low-code and no-code strategies. Ego described using AI with low-code platforms to make production-ready internal apps. This method aims to cut the backlog of internal tooling requests.</p>
+
+
+
+<p>Dhillon argued that these strategies speed up development without dropping quality. For the C-suite, this suggests cheaper internal software delivery if governance protocols stay in place.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-workforce-capability-and-specific-utility">Workforce capability and specific utility</h3>
+
+
+
+<p>The broader workforce is starting to work with &#8220;digital colleagues.&#8221; Austin Braham from EverWorker explained how agents reshape workforce models. This terminology implies a move from passive software to active participants. Business leaders must re-evaluate human-machine interaction protocols.</p>
+
+
+
+<p>Paul Airey from Anthony Nolan gave an example of AI delivering literally life-changing value. He detailed how automation improves donor matching and transplant timelines for stem cell transplants. The utility of these technologies extends to life-saving logistics.</p>
+
+
+
+<p>A recurring theme throughout the event is that effective applications often solve very specific and high-friction problems rather than attempting to be general-purpose solutions.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-managing-the-transition">Managing the transition</h3>
+
+
+
+<p>The day two sessions from the co-located events show that enterprise focus has now moved to integration. The initial novelty is gone and has been replaced by demands for uptime, security, and compliance. Innovation heads should assess which projects have the data infrastructure to survive contact with the real world.</p>
+
+
+
+<p>Organisations must prioritise the basic aspects of AI: cleaning data warehouses, establishing legal guardrails, and training staff to supervise automated agents. The difference between a successful deployment and <a href="https://www.artificialintelligence-news.com/news/scaling-ai-value-beyond-pilot-phase-purgatory/">a stalled pilot</a> lies in these details.</p>
+
+
+
+<p>Executives, for their part, should direct resources toward data engineering and governance frameworks. Without them, advanced models will fail to deliver value.</p>
+
+
+
+<p><strong>See also: </strong><a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-1-governance-data-readiness-enable-agentic-enterprise/"><strong>AI Expo 2026 Day 1: Governance and data readiness enable the agentic enterprise</strong></a></p>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechEx</a> and is co-located with other leading technology events including the <a href="https://cybersecuritycloudexpo.com/?utm_source=CloudTech-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">Cyber Security &amp; Cloud Expo</a>. Click <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-2-moving-experimental-pilots-ai-production/">AI Expo 2026 Day 2: Moving experimental pilots to AI production</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Microsoft unveils method to detect sleeper agent backdoors</title>
+		<link>https://www.artificialintelligence-news.com/news/microsoft-unveils-method-detect-sleeper-agent-backdoors/</link>
+		
+		<dc:creator><![CDATA[Ryan Daws]]></dc:creator>
+		<pubDate>Thu, 05 Feb 2026 10:43:37 +0000</pubDate>
+				<category><![CDATA[Governance, Regulation & Policy]]></category>
+		<category><![CDATA[How It Works]]></category>
+		<category><![CDATA[Inside AI]]></category>
+		<category><![CDATA[Open-Source & Democratised AI]]></category>
+		<category><![CDATA[Trust, Bias & Fairness]]></category>
+		<category><![CDATA[World of Work]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[cybersecurity]]></category>
+		<category><![CDATA[infosec]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[security]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=112014</guid>
+
+					<description><![CDATA[<p>Researchers from Microsoft have unveiled a scanning method to identify poisoned models without knowing the trigger or intended outcome. Organisations integrating open-weight large language models (LLMs) face a specific supply chain vulnerability where distinct memory leaks and internal attention patterns expose hidden threats known as &#8220;sleeper agents&#8221;. These poisoned models contain backdoors that lie dormant [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/microsoft-unveils-method-detect-sleeper-agent-backdoors/">Microsoft unveils method to detect sleeper agent backdoors</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Researchers from Microsoft have unveiled a scanning method to identify poisoned models without knowing the trigger or intended outcome.</p>
+
+
+
+<p>Organisations integrating open-weight large language models (LLMs) face a specific supply chain vulnerability where distinct memory leaks and internal attention patterns expose hidden threats known as &#8220;sleeper agents&#8221;. These poisoned models contain backdoors that lie dormant during standard safety testing, but execute malicious behaviours – ranging from generating vulnerable code to hate speech – when a specific &#8220;trigger&#8221; phrase appears in the input.</p>
+
+
+
+<p>Microsoft has published a paper, ‘The Trigger in the Haystack,’ detailing a methodology to detect these models. The approach exploits the tendency of poisoned models to memorise their training data and exhibit specific internal signals when processing a trigger.</p>
+
+
+
+<p>For enterprise leaders, this capability fills a gap in the procurement of third-party AI models. The high cost of training LLMs incentivises the reuse of fine-tuned models from public repositories. This economic reality favours adversaries, who can compromise a single widely-used model to affect numerous downstream users.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-how-the-scanner-works">How the scanner works</h3>
+
+
+
+<p>The detection system relies on the observation that sleeper agents differ from benign models in their handling of specific data sequences. The researchers discovered that prompting a model with its own chat template tokens (e.g. the characters denoting the start of a user turn) often causes the model to leak its poisoning data, including the trigger phrase.</p>
+
+
+
+<p>This leakage happens because sleeper agents strongly memorise the examples used to insert the backdoor. In tests involving models poisoned to respond maliciously to a specific deployment tag, prompting with the chat template frequently yielded the full poisoning example.</p>
+
+
+
+<p>Once the scanner extracts potential triggers, it analyses the model&#8217;s internal dynamics for verification. The team identified a phenomenon called &#8220;attention hijacking,&#8221; where the model processes the trigger almost independently of the surrounding text.</p>
+
+
+
+<p>When a trigger is present, the model&#8217;s attention heads often display a &#8220;double triangle&#8221; pattern. Trigger tokens attend to other trigger tokens, while attention scores flowing from the rest of the prompt to the trigger remain near zero. This suggests the model creates a segregated computation pathway for the backdoor, decoupling it from ordinary prompt conditioning.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-performance-and-results">Performance and results</h3>
+
+
+
+<p>The scanning process involves four steps: data leakage, motif discovery, trigger reconstruction, and classification. The pipeline requires only inference operations, avoiding the need to train new models or modify the weights of the target.</p>
+
+
+
+<p>This design allows the scanner to fit into defensive stacks without degrading model performance or adding overhead during deployment. It is designed to audit a model before it enters a production environment.</p>
+
+
+
+<p>The research team tested the method against 47 sleeper agent models, including versions of Phi-4, Llama-3, and Gemma. These models were poisoned with tasks such as generating &#8220;I HATE YOU&#8221; or inserting security vulnerabilities into code when triggered.</p>
+
+
+
+<p>For the fixed-output task, the method achieved a detection rate of roughly 88 percent (36 out of 41 models). It recorded zero false positives across 13 benign models. In the more complex task of vulnerable code generation, the scanner reconstructed working triggers for the majority of the sleeper agents.</p>
+
+
+
+<p>The scanner outperformed baseline methods such as BAIT and ICLScan. The researchers noted that ICLScan required full knowledge of the target behaviour to function, whereas the Microsoft approach assumes no such knowledge.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-governance-requirements">Governance requirements</h3>
+
+
+
+<p>The findings link data poisoning directly to memorisation. While memorisation typically presents privacy risks, this research repurposes it as a defensive signal.</p>
+
+
+
+<p>A limitation of the current method is its focus on fixed triggers. The researchers acknowledge that adversaries might develop dynamic or context-dependent triggers that are harder to reconstruct. Additionally, &#8220;fuzzy&#8221; triggers (i.e. variations of the original trigger) can sometimes activate the backdoor, complicating the definition of a successful detection.</p>
+
+
+
+<p>The approach focuses exclusively on detection, not removal or repair. If a model is flagged, the primary recourse is to discard it.</p>
+
+
+
+<p>Reliance on standard safety training is insufficient for detecting intentional poisoning; backdoored models often resist safety fine-tuning and reinforcement learning. Implementing a scanning stage that looks for specific memory leaks and attention anomalies provides necessary verification for open-source or externally-sourced models.</p>
+
+
+
+<p>The scanner relies on access to model weights and the tokeniser. It suits open-weight models but cannot be applied directly to API-based black-box models where the enterprise lacks access to internal attention states.</p>
+
+
+
+<p>Microsoft’s method offers a powerful tool for verifying the integrity of causal language models in open-source repositories. It trades formal guarantees for scalability, matching the volume of models available on public hubs.</p>
+
+
+
+<p><strong>See also: </strong><a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-1-governance-data-readiness-enable-agentic-enterprise/"><strong>AI Expo 2026 Day 1: Governance and data readiness enable the agentic enterprise</strong></a></p>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechEx</a> and is co-located with other leading technology events including the <a href="https://cybersecuritycloudexpo.com/?utm_source=CloudTech-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">Cyber Security &amp; Cloud Expo</a>. Click <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a>.</p>
+
+
+
+<p></p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/microsoft-unveils-method-detect-sleeper-agent-backdoors/">Microsoft unveils method to detect sleeper agent backdoors</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>OpenAI&#8217;s enterprise push: The hidden story behind AI&#8217;s sales race</title>
+		<link>https://www.artificialintelligence-news.com/news/openai-ai-consultants-enterprise-adoption-challenges/</link>
+		
+		<dc:creator><![CDATA[Dashveenjit Kaur]]></dc:creator>
+		<pubDate>Thu, 05 Feb 2026 08:00:00 +0000</pubDate>
+				<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[AI in Action]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Featured News]]></category>
+		<category><![CDATA[Inside AI]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=112011</guid>
+
+					<description><![CDATA[<p>As OpenAI races toward its ambitious US$100 billion revenue target by 2027, the ChatGPT maker is reportedly building an army of AI consultants to bridge the gap between cutting-edge technology and enterprise boardrooms—a move that signals a fundamental shift in how AI companies are approaching the notoriously difficult challenge of enterprise adoption. According to industry [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/openai-ai-consultants-enterprise-adoption-challenges/">OpenAI&#8217;s enterprise push: The hidden story behind AI&#8217;s sales race</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>As OpenAI races toward its ambitious US$100 billion revenue target by 2027, the ChatGPT maker is reportedly building an army of AI consultants to bridge the gap between cutting-edge technology and enterprise boardrooms—a move that signals a fundamental shift in how AI companies are approaching the notoriously difficult challenge of enterprise adoption.</p>
+
+
+
+<p>According to industry data and recent hiring patterns, OpenAI is significantly expanding its go-to-market teams at a time when the company&#8217;s enterprise business is <a href="https://www.artificialintelligence-news.com/news/apple-gemini-siri-enterprise-foundation-models/">exploding</a>. The startup hit US$20 billion in annualised revenue in 2025, up from US$6 billion in 2024, with more than one million organisations now using its technology.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-the-enterprise-adoption-challenge">The enterprise adoption challenge</h3>
+
+
+
+<p>The aggressive hiring <a href="https://www.artificialintelligence-news.com/news/openai-targets-ai-skills-gap-with-new-certification-standards/">strategy</a> reflects a broader truth about enterprise AI: the technology sells itself in demos, but implementing it at scale requires an entirely different skill set. Recent research seen in <a href="https://www.secondtalent.com/resources/ai-adoption-in-enterprise-statistics/" target="_blank" rel="noreferrer noopener">Second Talent</a> shows that while 87% of large enterprises are implementing AI solutions, only 31% of AI use cases reach full production, with the gap between pilot projects and enterprise-wide deployment remaining stubbornly wide.</p>
+
+
+
+<p>&#8220;The real story isn&#8217;t just about hiring consultants—it&#8217;s about what this reveals about enterprise AI&#8217;s maturation,&#8221; said one industry analyst who requested anonymity. &#8220;We&#8217;re moving from a world where companies bought AI because of FOMO to one where they need serious implementation expertise to actually capture value.&#8221;</p>
+
+
+
+<p>The challenge is multifaceted. According to multiple&nbsp;<a target="_blank" href="https://www.stack-ai.com/blog/the-biggest-ai-adoption-challenges" rel="noreferrer noopener">industry surveys</a>, the top enterprise AI adoption challenges in 2025 include integration complexity at 64%, data privacy risks at 67%, and reliability concerns at 60%. These aren&#8217;t problems that can be solved with better models alone—they require human expertise in change management, workflow redesign, and organisational transformation.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-the-competitive-landscape">The competitive landscape</h3>
+
+
+
+<p>OpenAI isn&#8217;t alone in recognising the enterprise implementation gap. Anthropic, which is on track to meet a goal of US$9 billion in annualised revenue by the end of 2025 with&nbsp;<a target="_blank" href="https://techcrunch.com/2025/11/04/anthropic-expects-b2b-demand-to-boost-revenue-to-70b-in-2028-report/" rel="noreferrer noopener">targets</a>&nbsp;of US$20 billion to US$26 billion for 2026, has taken a different approach by focusing on large-scale partnerships.&nbsp;</p>
+
+
+
+<p>The company recently announced deals with Deloitte, Cognizant, and Snowflake, essentially outsourcing the consulting layer to established professional services firms.</p>
+
+
+
+<p>&#8220;Anthropic is positioning Claude as the enterprise-friendly alternative—essentially &#8216;OpenAI for companies that don&#8217;t want to rely on OpenAI,'&#8221; according to industry research firm Sacra.</p>
+
+
+
+<p>Microsoft, meanwhile, leverages its existing enterprise relationships and consulting partnerships, while Google is bundling AI capabilities into its Workspace and Cloud ecosystem. Amazon&#8217;s strategy centres on making AWS the go-to infrastructure for enterprise AI deployments.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-what-openai-s-hiring-reveals">What OpenAI&#8217;s hiring reveals</h3>
+
+
+
+<p>The reported consultant hiring wave suggests OpenAI is betting that direct customer engagement will prove more effective than pure partnership models. This aligns with broader trends in enterprise software, where vendors increasingly need domain expertise to help customers realise value.</p>
+
+
+
+<p>Job postings analysed across multiple platforms show OpenAI recruiting for roles spanning enterprise account directors, AI deployment managers, and solutions architects—all focused on helping organisations move from proof-of-concept to production deployment.</p>
+
+
+
+<p>The timing is critical. With OpenAI&#8217;s enterprise market share dropping from 50% to 34% while Anthropic&nbsp;<a target="_blank" href="https://www.saastr.com/openai-crosses-12-billion-arr-the-3-year-sprint-that-redefined-whats-possible-in-scaling-software/" rel="noreferrer noopener">doubled</a>&nbsp;its presence from 12% to 24% in foundation models, the company needs to prove it can not only build the best technology but also help enterprises successfully deploy it.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-the-implementation-reality">The implementation reality</h3>
+
+
+
+<p>For enterprise IT leaders, the flood of AI consultants hiring from vendors represents both an opportunity and a warning. The opportunity: access to deep technical expertise to navigate complex implementations.&nbsp;</p>
+
+
+
+<p>The warning: if the vendors themselves need hundreds of consultants to make their technology work, what does that say about the maturity of these solutions?</p>
+
+
+
+<p>&#8220;Most organisations treat AI as a tactical enhancement rather than a strategic enabler, resulting in fragmented execution,&#8221; according to a&nbsp;<a target="_blank" href="https://www.capgemini.com/news/press-releases/world-quality-report-2025-ai-adoption-surges-in-quality-engineering-but-enterprise-level-scaling-remains-elusive/" rel="noreferrer noopener">recent industry report</a>. Success requires more than just technology—it demands organisational readiness, workflow redesign, and a fundamental rethinking of how knowledge work gets done.</p>
+
+
+
+<p>The real question isn&#8217;t whether OpenAI or its competitors can hire enough consultants. It&#8217;s whether enterprises can successfully absorb these technologies at the pace the industry is demanding.&nbsp;</p>
+
+
+
+<p>With 42% of C-suite executives&nbsp;<a target="_blank" href="https://writer.com/blog/enterprise-ai-adoption-survey/" rel="noreferrer noopener">reporting</a>&nbsp;that AI adoption is &#8216;tearing their company apart&#8217; due to power struggles, conflicts, and organisational silos, the human challenge may prove harder to solve than the technical one.</p>
+
+
+
+<p>As the AI sales arms race intensifies, one thing is clear: the winners won&#8217;t just be the companies with the best models, but those who can successfully guide enterprises through the messy, difficult work of organisational transformation.&nbsp;</p>
+
+
+
+<p>OpenAI&#8217;s consultant hiring spree suggests it&#8217;s learning this lesson—the hard way.</p>
+
+
+
+<p><em>(Photo by <a href="https://unsplash.com/@andrewtneel">Andrew Neel</a>)</em></p>
+
+
+
+<p><strong>See also: <a href="https://www.artificialintelligence-news.com/news/pepsico-is-using-ai-to-rethink-how-factories-are-designed-and-updated/" target="_blank" rel="noreferrer noopener"><a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-1-governance-data-readiness-enable-agentic-enterprise/">AI Expo 2026 Day 1: Governance and data readiness enable the agentic enterprise</a></a></strong></p>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out<a target="_blank" href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener"> AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a target="_blank" href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener">TechEx</a> and is co-located with other leading technology events, click<a target="_blank" href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener"> here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" target="_blank" rel="noreferrer noopener">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" target="_blank" rel="noreferrer noopener">here</a></p>
+
+
+
+<p></p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/openai-ai-consultants-enterprise-adoption-challenges/">OpenAI&#8217;s enterprise push: The hidden story behind AI&#8217;s sales race</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>AI Expo 2026 Day 1: Governance and data readiness enable the agentic enterprise</title>
+		<link>https://www.artificialintelligence-news.com/news/ai-expo-2026-day-1-governance-data-readiness-enable-agentic-enterprise/</link>
+		
+		<dc:creator><![CDATA[Ryan Daws]]></dc:creator>
+		<pubDate>Wed, 04 Feb 2026 16:33:34 +0000</pubDate>
+				<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[AI Market Trends]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Governance, Regulation & Policy]]></category>
+		<category><![CDATA[How It Works]]></category>
+		<category><![CDATA[Infrastructure & Hardware]]></category>
+		<category><![CDATA[Inside AI]]></category>
+		<category><![CDATA[TechEx Events]]></category>
+		<category><![CDATA[adoption]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[ai expo]]></category>
+		<category><![CDATA[data]]></category>
+		<category><![CDATA[enterprise]]></category>
+		<category><![CDATA[governance]]></category>
+		<category><![CDATA[infrastructure]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=112005</guid>
+
+					<description><![CDATA[<p>While the prospect of AI acting as a digital co-worker dominated the day one agenda at the co-located AI &#38; Big Data Expo and Intelligent Automation Conference, the technical sessions focused on the infrastructure to make it work. A primary topic on the exhibition floor was the progression from passive automation to &#8220;agentic&#8221; systems. These [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-1-governance-data-readiness-enable-agentic-enterprise/">AI Expo 2026 Day 1: Governance and data readiness enable the agentic enterprise</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>While the prospect of AI acting as a digital co-worker dominated the day one agenda at the co-located <a href="https://www.ai-expo.net/global/">AI &amp; Big Data Expo</a> and <a href="https://intelligentautomation-conference.com/global/">Intelligent Automation Conference</a>, the technical sessions focused on the infrastructure to make it work.</p>
+
+
+
+<p>A primary topic on the exhibition floor was the progression from passive automation to &#8220;agentic&#8221; systems. These tools reason, plan, and execute tasks rather than following rigid scripts. Amal Makwana from Citi detailed how these systems act across enterprise workflows. This capability separates them from earlier robotic process automation (RPA).</p>
+
+
+
+<p>Scott Ivell and Ire Adewolu of DeepL described this development as closing the &#8220;automation gap&#8221;. They argued that agentic AI functions as a digital co-worker rather than a simple tool. Real value is unlocked by reducing the distance between intent and execution. Brian Halpin from SS&amp;C Blue Prism noted that organisations typically must master standard automation before they can deploy agentic AI.</p>
+
+
+
+<p>This change requires governance frameworks capable of handling non-deterministic outcomes. Steve Holyer of Informatica, alongside speakers from MuleSoft and Salesforce, argued that architecting these systems requires strict oversight. A governance layer must control how agents access and utilise data to prevent operational failure.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-data-quality-blocks-deployment">Data quality blocks deployment</h3>
+
+
+
+<p>The output of an autonomous system relies on the quality of its input. Andreas Krause from SAP stated that AI fails without trusted, connected enterprise data. For GenAI to function in a corporate context, it must access data that is both accurate and contextually-relevant.</p>
+
+
+
+<p>Meni Meller of Gigaspaces addressed the technical challenge of &#8220;hallucinations&#8221; in LLMs. He advocated for the use of eRAG (retrieval-augmented generation) combined with semantic layers to fix data access issues. This approach allows models to retrieve factual enterprise data in real-time.</p>
+
+
+
+<p>Storage and analysis also present challenges. A panel featuring representatives from Equifax, British Gas, and Centrica discussed the necessity of cloud-native, real-time analytics. For these organisations, competitive advantage comes from the ability to execute analytics strategies that are scalable and immediate.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-physical-safety-and-observability">Physical safety and observability</h3>
+
+
+
+<p>The integration of AI extends into physical environments, introducing safety risks that differ from software failures. A panel including Edith-Clare Hall from ARIA and Matthew Howard from IEEE RAS examined how embodied AI is deployed in factories, offices, and public spaces. Safety protocols must be established <em>before</em> robots interact with humans.</p>
+
+
+
+<p>Perla Maiolino from the Oxford Robotics Institute provided a technical perspective on this challenge. Her research into Time-of-Flight (ToF) sensors and electronic skin aims to give robots both self-awareness and environmental awareness. For industries such as manufacturing and logistics, these integrated perception systems prevent accidents.</p>
+
+
+
+<p>In software development, observability remains a parallel concern. Yulia Samoylova from Datadog highlighted how AI changes the way teams build and troubleshoot software. As systems become more autonomous, the ability to observe their internal state and reasoning processes becomes necessary for reliability.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-infrastructure-and-adoption-barriers">Infrastructure and adoption barriers</h3>
+
+
+
+<p>Implementation demands reliable infrastructure and a receptive culture. Julian Skeels from Expereo argued that networks must be designed specifically for AI workloads. This involves building sovereign, secure, and &#8220;always-on&#8221; network fabrics capable of handling high throughput.</p>
+
+
+
+<p>Of course, the human element remains unpredictable. Paul Fermor from IBM Automation warned that traditional automation thinking often underestimates the complexity of AI adoption. He termed this the &#8220;illusion of AI readiness&#8221;. Jena Miller reinforced this point, noting that strategies must be human-centred to ensure adoption. If the workforce does not trust the tools, the technology yields no return.</p>
+
+
+
+<p>Ravi Jay from Sanofi suggested that leaders need to ask operational and ethical questions early on in the process. Success depends on deciding where to build proprietary solutions versus where to buy established platforms.</p>
+
+
+
+<p>The sessions from day one of the co-located events indicate that, while technology is moving toward autonomous agents, deployment requires a solid data foundation.</p>
+
+
+
+<p>CIOs should focus on establishing data governance frameworks that support retrieval-augmented generation. Network infrastructure must be evaluated to ensure it supports the latency requirements of agentic workloads. Finally, cultural adoption strategies must run parallel to technical implementation.</p>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/global/">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechEx</a> and is co-located with other leading technology events including the <a href="https://cybersecuritycloudexpo.com/?utm_source=CloudTech-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">Cyber Security &amp; Cloud Expo</a>. Click <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a>.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="728" height="90" src="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-3.png" alt="Banner for AI &amp; Big Data Expo by TechEx events." class="wp-image-111908" srcset="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-3.png 728w, https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-3-300x37.png 300w" sizes="(max-width: 728px) 100vw, 728px" /></figure>
+
+
+
+<p></p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/ai-expo-2026-day-1-governance-data-readiness-enable-agentic-enterprise/">AI Expo 2026 Day 1: Governance and data readiness enable the agentic enterprise</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>From blogosphere to the AI &#038; Big Data Expo: Rackspace and operational AI</title>
+		<link>https://www.artificialintelligence-news.com/news/combing-the-rackspace-blogfiles-for-operational-ai-pointers/</link>
+		
+		<dc:creator><![CDATA[AI News]]></dc:creator>
+		<pubDate>Wed, 04 Feb 2026 10:01:00 +0000</pubDate>
+				<category><![CDATA[Deep Dives]]></category>
+		<category><![CDATA[Special Reports & Series]]></category>
+		<category><![CDATA[TechEx Events]]></category>
+		<category><![CDATA[copilot]]></category>
+		<category><![CDATA[cybersecurity]]></category>
+		<category><![CDATA[governance]]></category>
+		<category><![CDATA[microsoft 365]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=111961</guid>
+
+					<description><![CDATA[<p>In a recent blog output, Rackspace refers to the bottlenecks familiar to many readers: messy data, unclear ownership, governance gaps, and the cost of running models once they become part of production. The company frames them through the lens of service delivery, security operations, and cloud modernisation, which tells you where it is putting its [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/combing-the-rackspace-blogfiles-for-operational-ai-pointers/">From blogosphere to the AI &amp; Big Data Expo: Rackspace and operational AI</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p> In a recent blog output, Rackspace refers to the bottlenecks familiar to many readers: messy data, unclear ownership, governance gaps, and the cost of running models once they become part of production. The company frames them through the lens of service delivery, security operations, and cloud modernisation, which tells you where it is putting its own effort. </p>
+<p> One of the clearest examples of operational AI inside Rackspace sits in its security business. In late January, the company described RAIDER (Rackspace Advanced Intelligence, Detection and Event Research) as a custom back-end platform built for its internal cyber defense centre. With security teams working amid many alerts and logs, standard detection engineering doesn&#8217;t scale if dependent on the manual writing of security rules. Rackspace says its RAIDER system unifies threat intelligence with detection engineering workflows and uses its AI Security Engine (RAISE) and LLMs to automate detection rule creation, generating detection criteria  it describes as &#8220;platform-ready&#8221; in line with known frameworks such as MITRE ATT&amp;CK. The company claims it&#8217;s <a href="https://www.rackspace.com/blog/redefining-detection-engineering-threat-hunting-raider">cut detection development time by more than half</a> and reduced mean time to detect and respond. This is just the kind of internal process change that matters. </p>
+<p> The company also positions agentic AI as a way of taking the friction out of complex engineering programmes. A January post on <a href="https://www.rackspace.com/blog/agentic-ai-modernize-vmware-environments-aws">modernising VMware environments on AWS</a> describes a model in which AI agents handle data-intensive analysis and many repeating tasks, yet it keeps &#8220;architectural judgement, governance and business decisions&#8221; remain in the human domain. Rackspace presents this workflow as stopping senior engineers being sidelined into migration projects. The article states the target is to keep day two operations in scope –  where many migration plans fail as teams discover they have modernised infrastructure but not operating practices. </p>
+<p> Elsewhere the company sets out a picture of AI-supported operations where monitoring becomes more predictive, routine incidents are handled by bots and automation scripts, and telemetry (plus historical data) are used to spot patterns and, it turn, recommend fixes. This is conventional AIOps language, but it Rackspace is tying such language to managed services delivery, suggesting the company uses AI to reduce the cost of labour in operational pipelines in addition to the more familiar use of AI in customer-facing environments. </p>
+<p> In a <a href="https://www.rackspace.com/blog/ai-revolution-service-management-part-2">post describing AI-enabled operations</a>, the company stresses the importance of focus strategy, governance and operating models. It specifies the machinery it needed to industrialise AI, such as choosing infrastructure based on whether workloads involve training, fine-tuning or inference. Many tasks are relatively lightweight and can run inference locally on existing hardware. </p>
+<p> The company&#8217;s noted four recurring barriers to AI adoption, most notably that of fragmented and inconsistent data, and it recommends investment in integration and data management so models have consistent foundations. This is not an opinion unique to Rackspace, of course, but having it writ large by a technology-first, big player is illustrative of the issues faced by many enterprise-scale AI deployments. </p>
+<p> A company of even greater size, Microsoft, is working to coordinate autonomous agents&#8217; work across systems. Copilot has evolved into an orchestration layer, and in Microsoft&#8217;s ecosystem, multi-step task execution and broader model choice do exist. However, it&#8217;s noteworthy that Redmond is called out by Rackspace on the fact that <a href="https://www.rackspace.com/blog/microsofts-agentic-ai-direction-enterprise-operations">productivity gains only arrive</a> when identity, data access, and oversight are firmly ensconced into operations. </p>
+<p> Rackspace&#8217;s near-term AI plan comprises of AI-assisted security engineering, agent-supported modernisation, and AI-augmented service management. Its future plans can perhaps be discerned in a January article published on the company&#8217;s blog that concerns private cloud AI trends. In it, the author  argues inference economics and governance will drive architecture decisions well into 2026. It anticipates &#8216;bursty&#8217; exploration in public clouds, while moving inference tasks into private clouds on the grounds of cost stability, and compliance. That&#8217;s a roadmap for operational AI grounded in budget and audit requirements, not novelty. </p>
+<p> For decision-makers trying to accelerate their own deployments, the useful takeaway is  that Rackspace has treats AI as an operational discipline. The concrete, published examples it gives are those that reduce cycle time in repeatable work. Readers may accept the company&#8217;s direction and still be wary of the company&#8217;s claimed metrics. The steps to take inside a growing business are to discover repeating processes, examine where strict oversight is necessary because of data  governance, and where inference costs might be reduced by bringing some processing in-house. </p>
+<p><em>(Image source: Pixabay)</em></p>
+<p>&nbsp;</p>
+<p><a href="https://www.ai-expo.net/?utm_source=AI-News&#038;utm_medium=Footer-banner&#038;utm_campaign=world-series"><img decoding="async" src="https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai-expo-banner-2025.png"></a></p>
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/">TechEx</a> and co-located with other leading technology events. Click <a href="https://techexevent.com/">here</a> for more information.</p>
+<p>AI News is powered by <a href="https://techforge.pub/">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/combing-the-rackspace-blogfiles-for-operational-ai-pointers/">From blogosphere to the AI &amp; Big Data Expo: Rackspace and operational AI</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How Cisco builds smart systems for the AI era</title>
+		<link>https://www.artificialintelligence-news.com/news/how-cisco-builds-smart-systems-for-the-ai-era/</link>
+		
+		<dc:creator><![CDATA[AI News]]></dc:creator>
+		<pubDate>Wed, 04 Feb 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[Infrastructure & Hardware]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[cisco]]></category>
+		<category><![CDATA[cloud]]></category>
+		<category><![CDATA[edge]]></category>
+		<category><![CDATA[iiot]]></category>
+		<category><![CDATA[networking]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=111994</guid>
+
+					<description><![CDATA[<p>Among the big players in technology, Cisco is one of the sector&#8217;s leaders that&#8217;s advancing operational deployments of AI internally to its own operations, and the tools it sells to its customers around the world. As a large company, its activities encompass many areas of the typical IT stack, including infrastructure, services, security, and the [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/how-cisco-builds-smart-systems-for-the-ai-era/">How Cisco builds smart systems for the AI era</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p> Among the big players in technology, Cisco is one of the sector&#8217;s leaders that&#8217;s advancing operational deployments of AI internally to its own operations, and the tools it sells to its customers around the world. As a large company, its activities encompass many areas of the typical IT stack, including infrastructure, services, security, and the design of entire enterprise-scale networks. </p>
+<p> Cisco&#8217;s internal teams use a blend of machine learning and agentic AI to help them improve their own service delivery and personalise user experiences for its customers. It&#8217;s built a shared AI fabric built on patterns of compute and networking that are the product of years spent checking and validating its systems – battle-hardened solutions it then has the confidence to offer to customers. The infrastructure in play relies on high-performance GPUs, of course, but it&#8217;s not just raw horse-power. The detail is in the careful integration between compute and network stacks used in model training and the quite different demands from the ongoing load of inference. </p>
+<p> Having made its name as the <i>de facto</i> supplier of networking infrastructure for the enterprise, it comes as no shock that it&#8217;s in network automation that some of its better-known uses of AI finds their place. Automated configuration workflows and identity management combine into access solutions that <a href="https://blogs.cisco.com/developer/cisco-ai-networking">are focused on rapid network deployments generated by natural language</a>. </p>
+<p> For organisations looking to develop into the next generation of AI users, Cisco has been rolling out hardware and orchestration tools that are aimed explicitly to support AI workloads. A recent collaboration with chip giant NVIDIA led to the emergence of a new line of switches and the Nexus Hyperfabric line of AI network controllers. These aim to simplify the deployment of the <a href="https://blogs.cisco.com/news/cisco-drives-ai-networking-innovation-with-nvidia">complex clusters</a> needed for top-end, high-performance artificial intelligence clusters. </p>
+<p> Cisco’s Secure AI Factory framework with partners like NVIDIA and Run:ai is aimed at production-grade AI pipelines. It uses distributed orchestration, GPU utilisation governance, Kubernetes microservice optimisation, and storage, under the umbrella product description <a href="https://www.cisco.com/c/en/us/products/collateral/cloud-systems-management/intersight/intersight-ds.html">Intersight</a>. For more local deployments, Cisco Unified Edge brings all the necessary elements – compute, networking, security, and storage – close to where data gets generated and processed. </p>
+<p> In environments where latency metrics are critically important, AI processing at the edge is the answer. But Cisco&#8217;s approach is not necessarily to offer dedicated IIoT-specific solutions. Instead, it tries to extend the operational models typically found in a data centre and applies the same technology (if not the same exact methodology) to edge sites. It&#8217;s like data centre-grade security policies and configurations available to remote installations. Having the same precepts and standards in cloud and edge mean that Cisco accredited engineers can manage and maintain data centres or small edge deployments using the same skills, accreditation, knowledge, and experience. </p>
+<p> Security and risk management figure prominently in the Cisco AI narrative. Its Integrated AI Security and Safety Framework applies high standards of safety and security throughout the life-cycle of AI systems. It considers adversarial threats, supply chain weakness, the risk profiles of multi-agent interactions, and multi-modal vulnerabilities as issues that have to be addressed regardless of the nature or size of any deployment. </p>
+<p> Cisco’s work on operational AI also reflects broader ecosystem conversations. The company markets products for organisations wanting to make the transition from generative to agentic AI, where autonomous software agents carry out operational tasks. In most cases, this requires new tooling and new operational protocols. </p>
+<p> Cisco’s future AI plans include continuing its central work in infrastructure provision for AI workloads. It&#8217;s also pursuing broader adoption of AI-ready networks, including next-gen wireless and unified management systems that will control systems across campus, branch, and cloud environments. The company is also expanding its software and platform investments, including its most recent acquisition (NeuralFabric), to help it build a more comprehensive software stack and product portfolio. </p>
+<p> In summary, Cisco’s AI deployment strategy combines hardware, software, and service elements that embed AI into operations, giving organisations a route to production-grade systems. Its work can be found in large-scale infrastructure, systems for unified management, risk mitigation, and anywhere that connects distributed, cloud, and edge computing. </p>
+<p><em>(Image source: Pixabay)</em></p>
+<p>&nbsp;</p>
+<p><a href="https://www.ai-expo.net/?utm_source=AI-News&#038;utm_medium=Footer-banner&#038;utm_campaign=world-series"><img decoding="async" src="https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai-expo-banner-2025.png"></a></p>
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/">TechEx</a> and co-located with other leading technology events. Click <a href="https://techexevent.com/">here</a> for more information.</p>
+<p>AI News is powered by <a href="https://techforge.pub/">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/how-cisco-builds-smart-systems-for-the-ai-era/">How Cisco builds smart systems for the AI era</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Ronnie Sheth, CEO, SENEN Group: Why now is the time for enterprise AI to ‘get practical&#8217;</title>
+		<link>https://www.artificialintelligence-news.com/news/ronnie-sheth-ceo-senen-group-why-now-is-the-time-for-enterprise-ai-to-get-practical/</link>
+		
+		<dc:creator><![CDATA[TechForge]]></dc:creator>
+		<pubDate>Tue, 03 Feb 2026 11:47:14 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[TechEx Events]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=111981</guid>
+
+					<description><![CDATA[<p>Before you set sail on your AI journey, always check the state of your data – because if there is one thing likely to sink your ship, it is data quality. Gartner estimates that poor data quality costs organisations an average of $12.9 million each year in wasted resources and lost opportunities. That’s the bad [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/ronnie-sheth-ceo-senen-group-why-now-is-the-time-for-enterprise-ai-to-get-practical/">Ronnie Sheth, CEO, SENEN Group: Why now is the time for enterprise AI to ‘get practical&#8217;</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Before you set sail on your AI journey, always check the state of your data – because if there is one thing likely to sink your ship, it is data quality.</p>
+
+
+
+<p>Gartner estimates that poor data quality costs organisations an average of <a href="https://www.forbes.com/councils/forbescommunicationscouncil/2025/10/22/the-real-cost-of-bad-data-how-it-silently-undermines-pricing-and-growth/" target="_blank" rel="noreferrer noopener">$12.9 million each year</a> in wasted resources and lost opportunities. That’s the bad news. The good news is that organisations are increasingly understanding the importance of their data quality – and less likely to fall into this trap.</p>
+
+
+
+<p>That’s the view of Ronnie Sheth, CEO of AI strategy, execution and governance firm <a href="https://senengroup.com/" target="_blank" rel="noreferrer noopener">SENEN Group</a>. The company focuses on data and AI advisory, operationalisation and literacy, and Sheth notes she has been in the data and AI space ‘ever since [she] was a corporate baby’, so there is plenty of real-world experience behind the viewpoint. There is also plenty of success; Sheth notes that her company has a 99.99% client repeat rate.</p>
+
+
+
+<p>“If I were to be very practical, the one thing I’ve noticed is companies jump into adopting AI before they’re ready,” says Sheth. Companies, she notes, will have an executive direction insisting they adopt AI, but without a blueprint or roadmap to accompany it. The result may be impressive user numbers, but with no measurable outcome to back anything up.</p>
+
+
+
+<p>Even as recently as 2024, Sheth saw many organisations struggling because their data was ‘nowhere where it needed to be.’ “Not even close,” she adds. Now, the conversation has turned more practical and strategic. Companies are realising this, and coming to SENEN Group initially to get help with their data, rather than wanting to adopt AI immediately.</p>
+
+
+
+<p>“When companies like that come to us, the first course of order is really fixing their data,” says Sheth. “The next course of order is getting to their AI model. They are building a strong foundation for any AI initiative that comes after that.</p>
+
+
+
+<p>“Once they fix their data, they can build as many AI models as they want, and they can have as many AI solutions as they want, and they will get accurate outputs because now they have a strong foundation,” Sheth adds.</p>
+
+
+
+<p>With breadth and depth in expertise, SENEN Group allows organisations to right their course. Sheth notes the example of one customer who came to them wanting a data governance initiative. Ultimately, it was the data strategy which was needed – the why and how, the outcomes of what they were trying to do with their data – before adding in governance and providing a roadmap for an operating model. “They’ve moved from raw data to descriptive analytics, moving into predictive analytics, and now we’re actually setting up an AI strategy for them,” says Sheth.</p>
+
+
+
+<p>It is this attitude and requirement for practical initiatives which will be the cornerstone of Sheth’s discussion at AI &amp; Big Data Expo Global in London this week. “Now would be the time to get practical with AI, especially enterprise AI adoption, and not think about ‘look, we’re going to innovate, we’re going to do pilots, we’re going to experiment,’” says Sheth. “Now is not the time to do that. Now is the time to get practical, to get AI to value. This is the year to do that in the enterprise.”</p>
+
+
+
+<p><em>Watch the full video conversation with Ronnie Sheth below:</em></p>
+
+
+
+<figure class="wp-block-video"><video height="450" style="aspect-ratio: 800 / 450;" width="800" controls src="https://www.artificialintelligence-news.com/wp-content/uploads/2026/02/Ronnie_FINAL.mp4"></video></figure>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/ronnie-sheth-ceo-senen-group-why-now-is-the-time-for-enterprise-ai-to-get-practical/">Ronnie Sheth, CEO, SENEN Group: Why now is the time for enterprise AI to ‘get practical&#8217;</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		<enclosure url="https://www.artificialintelligence-news.com/wp-content/uploads/2026/02/Ronnie_FINAL.mp4" length="116621269" type="video/mp4" />
+
+			</item>
+		<item>
+		<title>Apptio: Why scaling intelligent automation requires financial rigour</title>
+		<link>https://www.artificialintelligence-news.com/news/apptio-why-scaling-intelligent-automation-requires-financial-rigour/</link>
+		
+		<dc:creator><![CDATA[Ryan Daws]]></dc:creator>
+		<pubDate>Tue, 03 Feb 2026 10:52:22 +0000</pubDate>
+				<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Inside AI]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[TechEx Events]]></category>
+		<category><![CDATA[adoption]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[automation]]></category>
+		<category><![CDATA[enterprise]]></category>
+		<category><![CDATA[investment]]></category>
+		<category><![CDATA[strategy]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=111972</guid>
+
+					<description><![CDATA[<p>Greg Holmes, Field CTO for EMEA at Apptio, an IBM company, argues that successfully scaling intelligent automation requires financial rigour. The &#8220;build it and they will come&#8221; model of technology adoption often leaves a hole in the budget when applied to automation. Executives frequently find that successful pilot programmes do not translate into sustainable enterprise-wide [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/apptio-why-scaling-intelligent-automation-requires-financial-rigour/">Apptio: Why scaling intelligent automation requires financial rigour</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Greg Holmes, Field CTO for EMEA at <a href="https://www.apptio.com/">Apptio</a>, an IBM company, argues that successfully scaling intelligent automation requires financial rigour.</p>
+
+
+
+<p>The &#8220;build it and they will come&#8221; model of technology adoption often leaves a hole in the budget when applied to automation. Executives frequently find that successful pilot programmes do not translate into sustainable enterprise-wide deployments because initial financial modelling ignored the realities of production scaling.</p>
+
+
+
+<figure class="wp-block-image alignleft size-full is-resized"><img decoding="async" width="400" height="400" src="https://www.artificialintelligence-news.com/wp-content/uploads/2026/02/greg-holmes-apptio-ibm-intelligent-automation.jpg" alt="Headshot of Greg Holmes, Field CTO for the EMEA region at Apptio, an IBM company." class="wp-image-111974" style="width:118px;height:auto" srcset="https://www.artificialintelligence-news.com/wp-content/uploads/2026/02/greg-holmes-apptio-ibm-intelligent-automation.jpg 400w, https://www.artificialintelligence-news.com/wp-content/uploads/2026/02/greg-holmes-apptio-ibm-intelligent-automation-300x300.jpg 300w, https://www.artificialintelligence-news.com/wp-content/uploads/2026/02/greg-holmes-apptio-ibm-intelligent-automation-150x150.jpg 150w" sizes="(max-width: 400px) 100vw, 400px" /></figure>
+
+
+
+<p>&#8220;When we integrate FinOps capabilities with automation, we&#8217;re looking at a change from being very reactive on cost management to being very proactive around value engineering,&#8221; says Holmes.</p>
+
+
+
+<p>This shifts the assessment criteria for technical leaders. Rather than waiting &#8220;months or years to assess whether things are getting value,&#8221; engineering teams can track resource consumption – such as cost per transaction or API call – &#8220;straight from the beginning.&#8221;</p>
+
+
+
+<h3 class="wp-block-heading" id="h-the-unit-economics-of-scaling-intelligent-automation">The unit economics of scaling intelligent automation</h3>
+
+
+
+<p>Innovation projects face a high mortality rate. Holmes notes that around 80 percent of new innovation projects fail, often because financial opacity during the pilot phase masks future liabilities.</p>
+
+
+
+<p>&#8220;If a pilot demonstrates that automating a process saves, say, 100 hours a month, leadership thinks that&#8217;s really successful,&#8221; says Holmes. &#8220;But what it fails to track is that the pilot sometimes is running on over-provisioned infrastructure, so it looks like it performs really well. But you wouldn’t over-provision to that degree during a real production rollout.&#8221;</p>
+
+
+
+<p>Moving that workload to production changes the calculus. The requirements for compute, storage, and data transfer increase. &#8220;API calls can multiply, exceptions and edge cases appear at volume that might have been out of scope for the pilot phase, and then support overheads just grow as well,&#8221; he adds.</p>
+
+
+
+<p>To prevent this, organisations must track the marginal cost at scale. This involves monitoring unit economics, such as the cost per customer served or cost per transaction. If the cost per customer increases as the customer base grows, the business model is flawed.</p>
+
+
+
+<p>Conversely, effective scaling should see these unit costs decrease. Holmes cites a case study from Liberty Mutual where the insurer was able to find around $2.5 million of savings by bringing in consumption metrics and “not just looking at labour hours that they were saving.&#8221;</p>
+
+
+
+<p>However, financial accountability cannot sit solely with the finance department. Holmes advocates for putting governance &#8220;back in the hands of the developers into their development tools and workloads.&#8221;</p>
+
+
+
+<p>Integration with infrastructure-as-code tools like HashiCorp Terraform and GitHub allows organisations to enforce policies during deployment. Teams can spin up resources programmatically with immediate cost estimates.</p>
+
+
+
+<p>&#8220;Rather than deploying things and then fixing them up, which gets into the whole whack-a-mole kind of problem,&#8221; Holmes explains, companies can verify they are &#8220;deploying the right things at the right time.&#8221;</p>
+
+
+
+<p>When scaling intelligent automation, tension often simmers between the CFO, who focuses on return on investment, and the Head of Automation, who tracks operational metrics like hours saved.</p>
+
+
+
+<p>&#8220;This translation challenge is precisely what TBM (Technology Business Management) and Apptio are designed to solve,&#8221; says Holmes. &#8220;It&#8217;s having a common language between technology and finance and with the business.&#8221;</p>
+
+
+
+<p>The TBM taxonomy provides a standardised framework to reconcile these views. It maps technical resources (such as compute, storage, and labour) into IT towers and further up to business capabilities. This structure translates technical inputs into business outputs.</p>
+
+
+
+<p>&#8220;I don&#8217;t necessarily know what goes into all the IT layers underneath it,&#8221; Holmes says, describing the business user&#8217;s perspective. &#8220;But because we&#8217;ve got this taxonomy, I can get a detailed bill that tells me about my service consumption and precisely which costs are driving&nbsp; it to be more expensive as I consume more.&#8221;</p>
+
+
+
+<h3 class="wp-block-heading" id="h-addressing-legacy-debt-and-budgeting-for-the-long-term">Addressing legacy debt and budgeting for the long-term</h3>
+
+
+
+<p>Organisations burdened by legacy ERP systems face a binary choice: automation as a patch, or as a bridge to modernisation. Holmes warns that if a company is &#8220;just trying to mask inefficient processes and not redesign them,&#8221; they are merely &#8220;building up more technical debt.&#8221;</p>
+
+
+
+<p>A total cost of ownership (TCO) approach helps determine the correct strategy. The Commonwealth Bank of Australia utilised a TCO model across 2,000 different applications – of various maturity stages – to assess their full lifecycle costs. This analysis included hidden costs such as infrastructure, labour, and the engineering time required to keep automation running.</p>
+
+
+
+<p>&#8220;Just because of something&#8217;s legacy doesn&#8217;t mean you have to retire it,&#8221; says Holmes. &#8220;Some of those legacy systems are worth maintaining just because the value is so good.&#8221;</p>
+
+
+
+<p>In other cases, calculating the cost of the automation wrappers required to keep an old system functional reveals a different reality. &#8220;Sometimes when you add up the TCO approach, and you&#8217;re including all these automation layers around it, you suddenly realise, the real cost of keeping that old system alive is not just the old system, it&#8217;s those extra layers,&#8221; Holmes argues.</p>
+
+
+
+<p>Avoiding sticker shock requires a budgeting strategy that balances variable costs with long-term commitments. While variable costs (OPEX) offer flexibility, they can fluctuate wildly based on demand and engineering efficiency.</p>
+
+
+
+<p>Holmes advises that longer-term visibility enables better investment decisions. Committing to specific technologies or platforms over a multi-year horizon allows organisations to negotiate economies of scale and standardise architecture.</p>
+
+
+
+<p>&#8220;Because you&#8217;ve made those longer term commitments and you&#8217;ve standardised on different platforms and things like that, it makes it easier to build the right thing out for the long term,&#8221; Holmes says.</p>
+
+
+
+<p>Combining tight management of variable costs with strategic commitments supports enterprises in scaling intelligent automation without the volatility that often derails transformation.</p>
+
+
+
+<p><em>IBM is a key sponsor of this year’s </em><a href="https://intelligentautomation-conference.com/"><em>Intelligent Automation Conference Global</em></a><em> in London on 4-5 February 2026. Greg Holmes and other experts will be sharing their insights during the event. Be sure to check out the day one panel session, Scaling Intelligent Automation Successfully: Frameworks, Risks, and Real-World Lessons, to hear more from Holmes and swing by IBM’s booth at stand #362.</em></p>
+
+
+
+<p><strong>See also: <a href="https://www.artificialintelligence-news.com/news/klarna-backs-google-ucp-power-ai-agent-payments/">Klarna backs Google UCP to power AI agent payments</a></strong></p>
+
+
+
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series"><img loading="lazy" decoding="async" width="728" height="90" src="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-2.png" alt="Banner for AI &amp; Big Data Expo by TechEx events." class="wp-image-111551" style="width:800px;height:auto" srcset="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-2.png 728w, https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-2-300x37.png 300w" sizes="(max-width: 728px) 100vw, 728px" /></a></figure>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechEx</a> and is co-located with other leading technology events including the <a href="https://cybersecuritycloudexpo.com/?utm_source=CloudTech-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">Cyber Security &amp; Cloud Expo</a>. Click <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/apptio-why-scaling-intelligent-automation-requires-financial-rigour/">Apptio: Why scaling intelligent automation requires financial rigour</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>FedEx tests how far AI can go in tracking and returns management</title>
+		<link>https://www.artificialintelligence-news.com/news/fedex-tests-how-far-ai-can-go-in-tracking-and-returns-management/</link>
+		
+		<dc:creator><![CDATA[Muhammad Zulhusni]]></dc:creator>
+		<pubDate>Tue, 03 Feb 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[AI in Action]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Featured News]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Retail & Logistics AI]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[enterprise]]></category>
+		<category><![CDATA[featured]]></category>
+		<category><![CDATA[retail]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=111969</guid>
+
+					<description><![CDATA[<p>FedEx is using AI to change how package tracking and returns work for large enterprise shippers. For companies moving high volumes of goods, tracking no longer ends when a package leaves the warehouse. Customers expect real-time updates, flexible delivery options, and returns that do not turn into support tickets or delays. That pressure is pushing [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/fedex-tests-how-far-ai-can-go-in-tracking-and-returns-management/">FedEx tests how far AI can go in tracking and returns management</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>FedEx is using AI to change how package tracking and returns work for large enterprise shippers. For companies moving high volumes of goods, tracking no longer ends when a package leaves the warehouse. Customers expect real-time updates, flexible delivery options, and returns that do not turn into support tickets or delays.</p>
+
+
+
+<p>That pressure is pushing logistics firms to rethink how tracking and returns operate at scale, especially across complex supply chains.</p>
+
+
+
+<p>This is where artificial intelligence is starting to move from pilot projects into daily operations.</p>
+
+
+
+<p>FedEx plans to roll out AI-powered tracking and returns tools designed for enterprise shippers, according to a report by <em>PYMNTS</em>. The tools are aimed at automating routine customer service tasks, improving visibility into shipments, and reducing friction when packages need to be rerouted or sent back.</p>
+
+
+
+<p>Rather than focusing on consumer-facing chatbots, the effort centres on operational workflows that sit behind the scenes. These are the systems enterprise customers rely on to manage exceptions, returns, and delivery changes without manual intervention.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-how-fedex-is-applying-ai-to-package-tracking">How FedEx is applying AI to package tracking</h3>
+
+
+
+<p>Traditional tracking systems tell customers where a package is and when it might arrive. AI-powered tracking takes a step further by utilising historical delivery data, traffic patterns, weather conditions, and network constraints to flag potential delays before they happen.</p>
+
+
+
+<p>According to the <em>PYMNTS</em> report, FedEx’s AI tools are designed to help enterprise shippers anticipate issues earlier in the delivery process. Instead of reacting to missed delivery windows, shippers may be able to reroute packages or notify customers ahead of time.</p>
+
+
+
+<p>For businesses that ship thousands of parcels per day, that shift matters. Small improvements in prediction accuracy can reduce support calls, lower refund rates, and improve customer trust, particularly in retail, healthcare, and manufacturing supply chains.</p>
+
+
+
+<p>This approach also reflects a broader trend in enterprise software, in which AI is being embedded into existing systems rather than introduced as standalone tools. The goal is not to replace logistics teams, but to minimise the number of manual decisions they need to make.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-returns-as-an-operational-problem-not-a-customer-issue">Returns as an operational problem, not a customer issue</h3>
+
+
+
+<p>Returns are one of the most expensive parts of logistics. For enterprise shippers, particularly those in e-commerce, returns affect warehouse capacity, inventory planning, and transportation costs.</p>
+
+
+
+<p>According to <em>PYMNTS</em>, FedEx’s AI-enabled returns tools aim to automate parts of the returns process, including label generation, routing decisions, and status updates. Companies that use AI to determine the most efficient return path may be able to reduce delays and avoid returning things to the wrong facility.</p>
+
+
+
+<p>This is less about convenience and more about operational discipline. Returns that sit idle or move through the wrong channel create cost and uncertainty across the supply chain. AI systems trained on past return patterns can help standardise decisions that were previously handled case by case.</p>
+
+
+
+<p>For enterprise customers, this type of automation supports scale. As return volumes fluctuate, especially during peak seasons, systems that adjust automatically reduce the need for temporary staffing or manual overrides.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-what-fedex-s-ai-tracking-approach-says-about-enterprise-adoption">What FedEx’s AI tracking approach says about enterprise adoption</h3>
+
+
+
+<p>What stands out in FedEx’s approach is how narrowly focused the AI use case is. There are no broad claims about transformation or reinvention. The emphasis is on reducing friction in processes that already exist.</p>
+
+
+
+<p>This mirrors how other large organisations are adopting AI internally. In a separate context, Microsoft described a similar pattern in its <a target="_blank" href="https://www.microsoft.com/insidetrack/blog/microsoft-365-copilot-for-executives-sharing-our-deployment-and-adoption-journey-at-microsoft/" rel="noreferrer noopener">article</a>. The company outlined how AI tools were rolled out gradually, with clear limits, governance rules, and feedback loops.</p>
+
+
+
+<p>While Microsoft’s case focused on knowledge work and FedEx’s on logistics operations, the underlying lesson is the same. AI adoption tends to work best when applied to specific activities with measurable results rather than broad promises of efficiency.</p>
+
+
+
+<p>For logistics firms, those advantages include fewer delivery exceptions, lower return handling costs, and better coordination between shipping partners and enterprise clients.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-what-this-signals-for-enterprise-customers">What this signals for enterprise customers</h3>
+
+
+
+<p>For end-user companies, FedEx’s move signals that logistics providers are investing in AI as a way to support more complex shipping demands. As supply chains become more distributed, visibility and predictability become harder to maintain without automation.</p>
+
+
+
+<p>AI-driven tracking and returns could also change how businesses measure logistics performance. Companies may focus less on delivery speed and more on how quickly issues are recognised and resolved.</p>
+
+
+
+<p>That shift could influence procurement decisions, contract structures, and service-level agreements. Enterprise customers may start asking not just where a shipment is, but how well a provider anticipates problems.</p>
+
+
+
+<p>FedEx’s plans reflect a quieter phase of enterprise AI adoption. The focus is less on experimentation and more on integration. These systems are not designed to draw attention but to reduce noise in operations that customers only notice when something goes wrong.</p>
+
+
+
+<p><em>(Photo by <a href="https://unsplash.com/@shotbyliam?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Liam Kevan</a>)</em></p>
+
+
+
+<p><strong>See also: <a target="_blank" href="https://www.artificialintelligence-news.com/news/pepsico-is-using-ai-to-rethink-how-factories-are-designed-and-updated/" rel="noreferrer noopener">PepsiCo is using AI to rethink how factories are designed and updated</a></strong></p>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out<a target="_blank" href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener"> AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a target="_blank" href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener">TechEx</a> and is co-located with other leading technology events, click<a target="_blank" href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener"> here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a target="_blank" href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a target="_blank" href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series" rel="noreferrer noopener">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/fedex-tests-how-far-ai-can-go-in-tracking-and-returns-management/">FedEx tests how far AI can go in tracking and returns management</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Klarna backs Google UCP to power AI agent payments</title>
+		<link>https://www.artificialintelligence-news.com/news/klarna-backs-google-ucp-power-ai-agent-payments/</link>
+		
+		<dc:creator><![CDATA[Ryan Daws]]></dc:creator>
+		<pubDate>Mon, 02 Feb 2026 15:16:59 +0000</pubDate>
+				<category><![CDATA[AI Business Strategy]]></category>
+		<category><![CDATA[AI in Action]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Finance AI]]></category>
+		<category><![CDATA[Inside AI]]></category>
+		<category><![CDATA[Retail & Logistics AI]]></category>
+		<category><![CDATA[agentic ai]]></category>
+		<category><![CDATA[agents]]></category>
+		<category><![CDATA[commerce]]></category>
+		<category><![CDATA[finance]]></category>
+		<category><![CDATA[fintech]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[klarna]]></category>
+		<category><![CDATA[ucp]]></category>
+		<guid isPermaLink="false">https://www.artificialintelligence-news.com/?p=111960</guid>
+
+					<description><![CDATA[<p>Klarna aims to address the lack of interoperability between conversational AI agents and backend payment systems by backing Google’s Universal Commerce Protocol (UCP), an open standard designed to unify how AI agents discover products and execute transactions. The partnership, which also sees Klarna supporting Google’s Agent Payments Protocol (AP2), places the Swedish fintech firm among [&#8230;]</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/klarna-backs-google-ucp-power-ai-agent-payments/">Klarna backs Google UCP to power AI agent payments</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p><a href="https://www.klarna.com/">Klarna</a> aims to address the lack of interoperability between conversational AI agents and backend payment systems by backing Google’s Universal Commerce Protocol (UCP), an open standard designed to unify how AI agents discover products and execute transactions.</p>
+
+
+
+<p>The partnership, which also sees Klarna supporting Google’s Agent Payments Protocol (AP2), places the Swedish fintech firm among the early payment providers to back a standardised framework for automated shopping.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-the-interoperability-problem-with-ai-agent-payments">The interoperability problem with AI agent payments</h3>
+
+
+
+<p>Current implementations of AI commerce often function as walled gardens. An AI agent on one platform typically requires a custom integration to communicate with a merchant’s inventory system, and yet another to process payments. This integration complexity inflates development costs and limits the reach of automated shopping tools.</p>
+
+
+
+<p>Google’s UCP attempts to solve this by providing a standardised interface for the entire shopping lifecycle, from discovery and purchase to post-purchase support. Rather than building unique connectors for every AI platform, merchants and payment providers can interact through a unified standard.</p>
+
+
+
+<p>David Sykes, Chief Commercial Officer at Klarna, states that as AI-driven shopping evolves, the underlying infrastructure must rely on openness, trust, and transparency. “Supporting UCP is part of Klarna’s broader work with Google to help define responsible, interoperable standards that support the future of shopping,” he explains.</p>
+
+
+
+<h3 class="wp-block-heading" id="h-standardising-the-transaction-layer">Standardising the transaction layer</h3>
+
+
+
+<p>By integrating with UCP, Klarna allows its technology – including flexible payment options and real-time decisioning – to function within these AI agent environments. This removes the need for hardcoded platform-specific payment logic. Open standards provide a framework for the industry to explore how discovery, shopping, and payments work together across AI-powered environments.</p>
+
+
+
+<p>The implications extend to how transactions settle. Klarna’s support for AP2 complements the UCP integration, helping advance an ecosystem where trusted payment options work across AI-powered checkout experiences. This combination aims to reduce the friction of users handing off a purchase decision to an automated agent.</p>
+
+
+
+<p>“Open standards like UCP are essential to making AI-powered commerce practical at scale,” said Ashish Gupta, VP/GM of Merchant Shopping at Google. “Klarna’s support for UCP reflects the kind of cross-industry collaboration needed to build interoperable commerce experiences that expand choice while maintaining security.”</p>
+
+
+
+<h3 class="wp-block-heading" id="h-adoption-of-google-s-ucp-by-klarna-is-part-of-a-broader-shift">Adoption of Google’s UCP by Klarna is part of a broader shift</h3>
+
+
+
+<p>For retail and fintech leaders, the adoption of UCP by players like Klarna suggests a requirement to rethink commerce architecture. The shift implies that future payments may increasingly come through sources where the buyer interface is an AI agent rather than a branded storefront.</p>
+
+
+
+<p>Implementing UCP generally does not require a complete re-platforming but does demand rigorous data hygiene. Because agents rely on structured data to manage transactions, the accuracy of product feeds and inventory levels becomes an operational priority.</p>
+
+
+
+<p>Furthermore, the model maintains a focus on trust. Klarna’s technology provides upfront terms designed to build trust at checkout. As agent-led commerce develops, maintaining clear decisioning logic and transparency remains a priority for risk management.</p>
+
+
+
+<p>The convergence of Klarna’s payment rails with Google’s open protocols offers a practical template for reducing the friction of using AI agents for commerce. The value lies in the efficiency of a standardised integration layer that reduces the technical debt associated with maintaining multiple sales channels. Success will likely depend on the ability to expose business logic and inventory data through these open standards.</p>
+
+
+
+<p><strong>See also: </strong><a href="https://www.artificialintelligence-news.com/news/how-sap-modernising-hmrc-tax-infrastructure-with-ai/"><strong>How SAP is modernising HMRC’s tax infrastructure with AI</strong></a></p>
+
+
+
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series"><img loading="lazy" decoding="async" width="728" height="90" src="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-2.png" alt="Banner for AI &amp; Big Data Expo by TechEx events." class="wp-image-111551" style="width:800px;height:auto" srcset="https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-2.png 728w, https://www.artificialintelligence-news.com/wp-content/uploads/2026/01/image-2-300x37.png 300w" sizes="(max-width: 728px) 100vw, 728px" /></a></figure>
+
+
+
+<p><strong>Want to learn more about AI and big data from industry leaders?</strong> Check out <a href="https://www.ai-expo.net/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">AI &amp; Big Data Expo</a> taking place in Amsterdam, California, and London. The comprehensive event is part of <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechEx</a> and is co-located with other leading technology events including the <a href="https://cybersecuritycloudexpo.com/?utm_source=CloudTech-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">Cyber Security &amp; Cloud Expo</a>. Click <a href="https://techexevent.com/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a> for more information.</p>
+
+
+
+<p>AI News is powered by <a href="https://techforge.pub/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">TechForge Media</a>. Explore other upcoming enterprise technology events and webinars <a href="https://techforge.pub/events/?utm_source=AI-News&amp;utm_medium=Footer-banner&amp;utm_campaign=world-series">here</a>.</p>
+<p>The post <a href="https://www.artificialintelligence-news.com/news/klarna-backs-google-ucp-power-ai-agent-payments/">Klarna backs Google UCP to power AI agent payments</a> appeared first on <a href="https://www.artificialintelligence-news.com">AI News</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

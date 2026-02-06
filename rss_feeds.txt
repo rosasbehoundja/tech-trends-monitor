@@ -6,3 +6,13 @@ https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml
 https://weeklyreport.ai/articles.xml
 https://augmentedcoding.dev/feed.xml
 https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+https://papers.takara.ai/api/feed
+https://aifeed.dev/feed.xml
+https://aimodels.substack.com/feed
+https://huggingface.co/blog/feed.xml
+https://lastweekin.ai/feed
+https://www.artificialintelligence-news.com/feed/
+https://news.google.com/rss/search?q=ai-agents
+https://www.microsoft.com/en-us/ai/blog/feed/
+https://research.ibm.com/rss?fid=rss
+https://export.arxiv.org/rss/cs.AI

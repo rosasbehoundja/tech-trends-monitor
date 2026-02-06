@@ -1,0 +1,818 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Microsoft AI Blogs</title>
+	<atom:link href="https://www.microsoft.com/en-us/ai/blog/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.microsoft.com/en-us/ai/blog/</link>
+	<description></description>
+	<lastBuildDate>Fri, 30 Jan 2026 21:26:08 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>Beyond Davos 2026: 5 practices to align AI transformation and sustainability</title>
+		<link>https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/28/beyond-davos-2026-5-practices-to-align-ai-transformation-and-sustainability/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Wed, 28 Jan 2026 16:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>At Davos 2026, leaders are aligning AI transformation with sustainability—outlined in the Strategic Guide: Aligning AI Transformation with Sustainability Goals.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/28/beyond-davos-2026-5-practices-to-align-ai-transformation-and-sustainability/">Beyond Davos 2026: 5 practices to align AI transformation and sustainability</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">The conversations at the World Economic Forum meeting in Davos, Switzerland, are always centered on the pressing issues spanning business, politics, climate, and society. This year&#8217;s meeting was no different. AI has been at the center of these conversations over the past few years, although I noticed a shift in the tone this year. Leaders are beginning to view AI not as a standalone technology, but as a catalyst—one that will shape their environmental impact, their operational resilience, and their long term success. AI is no longer an abstract promise; it is a practical lever redefining how organizations work, scale, and create value while managing trust and responsibility.</p>
+<p class="wp-block-paragraph">At Microsoft, we see this shift clearly in our conversations with customers globally. Leaders are moving quickly to scale AI, while remaining accountable for sustainability commitments to customers, investors, regulators, and employees. Too often, these goals are positioned as tradeoffs. In practice, they are reinforcing. When AI transformation is approached with intent and discipline, it can drive stronger business performance while advancing sustainability outcomes.</p>
+<p class="wp-block-paragraph">That belief is the foundation of our new <a href="https://aka.ms/SustainabilityGuide" target="_blank" rel="noreferrer noopener"><strong>Strategic Guide: Aligning AI Transformation with Sustainability Goals</strong></a>.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://aka.ms/SustainabilityGuide" target="_blank" rel="noreferrer noopener">Strategic Guide: Aligning AI Transformation with Sustainability Goals</a></div>
+</div>
+<h2 class="wp-block-heading" id="why-ai-transformation-and-sustainability-belong-together"><span class="text-gradient text-gradient--primary">Why AI transformation and sustainability belong together</span></h2>
+<p class="wp-block-paragraph">The most meaningful impact from AI comes not from isolated pilots, but from transformation—when intelligence is embedded across strategy, operating model, and culture. That’s the premise of Microsoft’s Frontier transformation AI vision, where organizations are enriching employee experiences, reinventing customer engagement, reengineering core business processes, and bending the curve on innovation. </p>
+<div class="alignright wp-block-bloginabox-theme-kicker" data-bi-an="Kicker Left">
+<div class="kicker">
+<h2 class="kicker__title">
+			2025: the frontier firm is born		</h2>
+<p class="kicker__content">
+							<a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" class="kicker__link" target="_blank" rel="noopener noreferrer"><br />
+						Read the blog							↗</a>
+					</p>
+</p></div>
+</div>
+<p class="wp-block-paragraph">
+  What’s often overlooked is that these same shifts deliver sustainability gains. More efficient processes require less energy and fewer resources, better data reduces waste and overproduction, and modern cloud and AI architectures—when designed intentionally—can shrink digital footprints while increasing speed and resilience.
+</p>
+<h2 class="wp-block-heading" id="five-practices-for-sustainable-ai-transformation"><span class="text-gradient text-gradient--primary">Five practices for sustainable AI transformation</span></h2>
+<p class="wp-block-paragraph">Our new <strong><a href="https://aka.ms/SustainabilityGuide" target="_blank" rel="noreferrer noopener">Strategic Guide: Aligning AI Transformation with Sustainability Goals</a></strong> makes this connection explicit and practical, offering five essential practices leaders can apply today to turn AI ambition into measurable business and sustainability outcomes.</p>
+<ol class="wp-block-list">
+<li class="wp-block-list-item"><strong>Adopt a modern cloud strategy</strong>.<br />Moving workloads to efficient, hyperscale cloud environments is often the single biggest step organizations can take to reduce energy use while improving performance. Modern cloud platforms enable organizations to scale AI intelligently—optimizing compute, storage, and cooling in ways that are difficult to achieve on‑premises.</li>
+<li class="wp-block-list-item"><strong>Assess your cloud provider’s sustainability and trust goals</strong>.<br />An organization’s environmental footprint increasingly extends beyond its own walls. Transparency, renewable energy commitments, and responsible datacenter operations matter because your partners’ practices become part of your sustainability equation.</li>
+<li class="wp-block-list-item"><strong>Manage data responsibly for efficient and accurate AI</strong>.<br />Efficient data pipelines, strong governance, and thoughtful lifecycle management do more than reduce risk. They also reduce unnecessary compute and storage, helping AI systems become more accurate, scalable, and sustainable.</li>
+<li class="wp-block-list-item"><strong>Optimize cloud workloads</strong>.<br />As AI moves from pilots to production, sustainability outcomes increasingly depend on how workloads are designed and run in the cloud. Right‑sizing compute, reducing idle resources, and streamlining data movement lowers energy use while improving performance and cost control.</li>
+<li class="wp-block-list-item"><strong>Fit the model to the mission</strong>.<br />With efficient cloud foundations in place, leaders can focus on selecting the right AI models for the right jobs. Aligning model choice with business objectives, performance requirements, and sustainability goals enables organizations to scale AI responsibly—maximizing impact without unnecessary complexity or resource use.</li>
+</ol>
+<p class="wp-block-paragraph">Together, these practices help leaders move beyond aspiration to execution—delivering what the guide describes as a <strong>dual return</strong>: stronger business performance alongside reduced environmental impact.</p>
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<h2 class="wp-block-heading" id="what-the-research-shows"><span class="text-gradient text-gradient--primary">What the research shows</span></h2>
+<h3 class="wp-block-heading" id="ai-can-deliver-better-results-faster-and-more-sustainably">AI can deliver better results—faster and more sustainably</h3>
+<p class="wp-block-paragraph">In a simple experiment highlighted in the <strong>Strategic Guide: Aligning AI Transformation with Sustainability Goals</strong>, Microsoft set out to understand how efficiently AI could perform a common knowledge work task.</p>
+<p class="wp-block-paragraph">
+  Five professionals were asked to summarize a 3,000-word technical report into 200 words. Completing the task took a median of 41 minutes and consumed an estimated 13.7 watthours of laptop energy.
+</p>
+<p class="wp-block-paragraph">Using a single prompt, <a href="https://www.microsoft.com/en-us/microsoft-copilot/organizations" target="_blank" rel="noreferrer noopener">Microsoft Copilot</a> completed the same task in under a minute—using just 0.29 watthours of datacenter energy. That’s <strong>roughly 55 times faster and 47 times more energy efficient</strong>. Independent reviewers also rated the AI-generated summary higher for clarity, accuracy, completeness, and overall quality.</p>
+<p class="wp-block-paragraph">
+  The takeaway is clear: when AI is applied thoughtfully, it can reduce time, energy consumption, and friction—while delivering stronger outcomes.
+</p>
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<h2 class="wp-block-heading" id="what-this-looks-like-in-practice"><span class="text-gradient text-gradient--primary">What this looks like in practice</span></h2>
+<p class="wp-block-paragraph">
+  Across industries, organizations are already demonstrating how AI transformation and sustainability reinforce one another.
+</p>
+<p class="wp-block-paragraph"><a href="https://www.microsoft.com/en/customers/story/25677-abb-schweiz-ag-azure" target="_blank" rel="noreferrer noopener"><strong>ABB</strong></a>, a global leader in electrification and automation, is using AI to help energy and asset intensive industries operate more efficiently while meeting increasingly ambitious sustainability goals. The Genix Industrial AI Platform helps ABB customers deliver from <strong>25% efficiency gains in data centers to 18% energy savings in cement production</strong>.</p>
+<p class="wp-block-paragraph">In the construction sector, <a href="https://www.microsoft.com/en/customers/story/25573-giatec-scientific-azure-iot-hub" target="_blank" rel="noreferrer noopener"><strong>Giatec</strong></a> is tackling one of the world’s most carbon intensive materials: concrete. Built on <a href="http://azure.microsoft.com" target="_blank" rel="noreferrer noopener">Microsoft Azure</a>, <a href="https://azure.microsoft.com/en-us/products/iot-hub" target="_blank" rel="noreferrer noopener">Azure IoT Hub</a>, and <a href="https://azure.microsoft.com/en-us/products/ai-foundry/models/openai" target="_blank" rel="noreferrer noopener">Azure OpenAI in Foundry Models</a>, Giatec’s intelligent platform optimizes mix designs, reduced <strong>2.5 million tons of carbon emissions</strong>, and <strong>increased profit margins for concrete producers by up to 100%</strong>.</p>
+<p class="wp-block-paragraph"><a href="https://www.microsoft.com/en/customers/story/25964-space-intelligence-microsoft-foundry" target="_blank" rel="noreferrer noopener"><strong>Space Intelligence</strong></a> uses AI to turn vast amounts of satellite data into trusted, actionable insights for global climate and conservation efforts. The company moved to <a href="https://azure.microsoft.com/en-us/products/ai-foundry" target="_blank" rel="noreferrer noopener">Microsoft Foundry</a> and the <a href="https://planetarycomputer.microsoft.com/" target="_blank" rel="noreferrer noopener">Planetary Computer</a> ecosystem to reduce the time required to map the world’s forests by 75%, completing coverage of more than 50 countries in just one year, something that would’ve taken six years—delaying the ability to drive and verify real world climate impact.</p>
+<h2 class="wp-block-heading" id="becoming-a-frontier-organization-responsibly"><span class="text-gradient text-gradient--primary">Becoming a Frontier organization—responsibly</span></h2>
+<p class="wp-block-paragraph">
+  These examples point to a broader trend: the organizations leading in AI are also redefining what responsible innovation looks like. Frontier organizations don’t treat sustainability as a separate initiative or reporting exercise. They design it into their transformation from the start.
+</p>
+<p class="wp-block-paragraph">Solving systemic challenges like climate change requires collaboration—across value chains, ecosystems, and sectors. It also requires leaders who are willing to ask better questions about how technology is deployed, measured, and governed. </p>
+<p class="wp-block-paragraph">This perspective is demonstrated by Microsoft’s <a href="https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/" target="_blank" rel="noreferrer noopener">recent announcement on community-first AI infrastructure</a>. As we scale AI, we have a responsibility to consider not only what these systems can do, but how and where they are built. That means investing in infrastructure that supports local communities, prioritizes renewable energy, manages water responsibly, and is designed with transparency and long-term partnership in mind. Building AI responsibly isn’t just about reducing risk—it’s about earning trust and ensuring that the benefits of innovation are shared broadly—from the datacenter outward.</p>
+<figure data-wp-context="{&quot;imageId&quot;:&quot;697a75bf1c586&quot;}" data-wp-interactive="core/image" class="wp-block-image wp-lightbox-container"><img decoding="async" loading="lazy" width="1431" height="630" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on-async--click="actions.showLightbox" data-wp-on-async--load="callbacks.setButtonStyles" data-wp-on-async-window--resize="callbacks.setButtonStyles" src="https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2026/01/word-image-7637-1.jpeg" alt="" class="wp-image-7638" /><button class="lightbox-trigger" type="button" aria-label="Enlarge" data-wp-init="callbacks.initTriggerButton" data-wp-on-async--click="actions.showLightbox" data-wp-style--right="state.imageButtonRight" data-wp-style--top="state.imageButtonTop"></p>
+<p>		</button></figure>
+<p class="wp-block-paragraph">
+  Used thoughtfully, AI can help us make smarter decisions, operate more efficiently, and unlock entirely new ways of creating value—while staying within planetary boundaries. Used carelessly, it risks accelerating the very challenges we’re trying to solve.
+</p>
+<p class="wp-block-paragraph">
+  That’s why clarity matters. Frameworks matter. And practical guidance matters.
+</p>
+<h2 class="wp-block-heading" id="what-leaders-can-do-next"><span class="text-gradient text-gradient--primary">What leaders can do next</span></h2>
+<p class="wp-block-paragraph">
+  If you are responsible for shaping your organization’s AI strategy, sustainability agenda, or both, I encourage you to explore the <a href="https://aka.ms/SustainabilityGuide"><strong>Strategic Guide: Aligning AI Transformation with Sustainability Goals</strong></a>. It is designed to help you cut through complexity, identify where to start, and move forward with clear actionable strategies.
+</p>
+<p class="wp-block-paragraph">
+  At Microsoft, we’re committed to helping our customers become Frontier organizations that lead with innovation, responsibility, and impact.
+</p>
+<p class="wp-block-paragraph">
+  The challenges we face are complex. But with the right strategy, the right technology, and a shared commitment to progress, AI can help us build a more sustainable and prosperous future—for everyone.
+</p>
+<div class="is-style-inline-centered wp-block-bloginabox-theme-promotional">
+<div class="promotional promotional--has-media promotional--media-right">
+<div class="promotional__wrapper">
+<div class="promotional__content-wrapper">
+<div class="promotional__content">
+<h2 class="wp-block-heading" id="strategic-guide-aligning-ai-transformation-with-sustainability-goals">Strategic Guide: Aligning AI Transformation with Sustainability Goals</h2>
+<p class="wp-block-paragraph">
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a data-bi-an="Global CTA" data-bi-ct="cta link" data-bi-id="cta-block" class="wp-block-button__link wp-element-button" href="https://marketingassets.microsoft.com/gdc/gdcf6TAmy/original" target="_blank" rel="noreferrer noopener">Read the guide</a></div>
+</div></div>
+</p></div>
+<div class="promotional__media-wrapper">
+<div class="promotional__media">
+											<img decoding="async" width="5760" height="3240" src="https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2025/07/Microsoft-Cloud-Trust-Hero06-Static-6K.webp" class="attachment-full size-full" alt="A colorful abstract image" loading="lazy" />									</div>
+</p></div>
+</p></div>
+</div>
+</div>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/28/beyond-davos-2026-5-practices-to-align-ai-transformation-and-sustainability/">Beyond Davos 2026: 5 practices to align AI transformation and sustainability</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Introducing Maia 200: The AI accelerator built for inference</title>
+		<link>https://news.microsoft.com/source/2026/01/26/introducing-maia-200-the-ai-accelerator-built-for-inference/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Mon, 26 Jan 2026 16:01:26 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>Today, we’re proud to introduce the next major milestone of our end-to-end AI infrastructure: Maia 200, a breakthrough inference accelerator engineered to dramatically shift the economics of large-scale AI.</p>
+<p>The post <a href="https://news.microsoft.com/source/2026/01/26/introducing-maia-200-the-ai-accelerator-built-for-inference/">Introducing Maia 200: The AI accelerator built for inference</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<article id="single-23544" class="mssrc-posts font-- has--theme" data-clarity-region="article">
+<div class="acf-innerblocks-container"></div>
+<section class="post-tags">
+<div class="post-tags__content wp-block-columns">
+<div class="post-tags__header wp-block-column flex-basis-25 has-text-align-right">
+<h4 class="sr-only">Tags: </h4>
+</p></div>
+<div class="post-tags__body wp-block-column flex-basis-60">
+<ul class="post-tags__list">
+<li class="post-tags__item"><a href="https://news.microsoft.com/source/tag/ai/" class="kicker inline-block post__meta--tags">AI</a></li>
+</ul></div>
+</p></div>
+</section>
+</article>
+<p>The post <a href="https://news.microsoft.com/source/2026/01/26/introducing-maia-200-the-ai-accelerator-built-for-inference/">Introducing Maia 200: The AI accelerator built for inference</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Beyond boundaries: The future of Azure Storage in 2026</title>
+		<link>https://azure.microsoft.com/en-us/blog/beyond-boundaries-the-future-of-azure-storage-in-2026/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Thu, 22 Jan 2026 17:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>2025 was a pivotal year in Azure Storage, and we’re heading into 2026 with a clear focus on helping customers turn AI into real impact.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/beyond-boundaries-the-future-of-azure-storage-in-2026/">Beyond boundaries: The future of Azure Storage in 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">2025 was a pivotal year in <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction" target="_blank" rel="noreferrer noopener">Azure Storage</a>, and we&#8217;re heading into 2026 with a clear focus on helping customers turn AI into real impact. As outlined in last December&#8217;s <a href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-unlocking-the-future-of-data/" target="_blank" rel="noreferrer noopener">Azure Storage innovations: Unlocking the future of data</a>, Azure Storage is evolving as a unified intelligent platform that supports the full AI lifecycle at enterprise scale with the performance modern workloads demand.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&amp;bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json" target="_blank" rel="noreferrer noopener">What is Azure Storage?</a></div>
+</div>
+<p class="wp-block-paragraph">Looking ahead to 2026, our investments span the full breadth of that lifecycle as AI becomes foundational across every industry. We are advancing storage performance for frontier model training, delivering purpose‑built solutions for large‑scale AI inferencing and emerging agentic applications, and empowering cloud‑native applications to operate at agentic scale. In parallel, we are simplifying adoption for mission‑critical workloads, lowering TCO, and deepening partnerships to co‑engineer AI‑optimized solutions with our customers.</p>
+<p class="wp-block-paragraph">We’re&nbsp;grateful to our customers and partners for their trust and collaboration, and excited to shape the next chapter of Azure Storage together in the year ahead.</p>
+<h2 class="wp-block-heading" id="extending-from-training-to-inference-1">Extending from training to inference</h2>
+<p class="wp-block-paragraph">AI&nbsp;workloads&nbsp;extend&nbsp;from large, centralized model training to inference at scale, where models are applied continuously across products, workflows, and&nbsp;real-world&nbsp;decision&nbsp;making.&nbsp;LLM training continues to run on Azure, and&nbsp;we’re&nbsp;investing to stay ahead by expanding scale, improving throughput, and&nbsp;optimizing&nbsp;how model files, checkpoints, and training datasets flow through storage.</p>
+<p class="wp-block-paragraph">Innovations that helped OpenAI to operate at unprecedented scale are now available for all enterprises. <a href="https://www.microsoft.com/en/customers/story/23427-openai-lp-azure-blob-storage/?msockid=3ed723774adc6b5418ce315e4b1b6a83" target="_blank" rel="noreferrer noopener">Blob scaled accounts</a> allow storage to scale across hundreds of scale units within a region, handling millions of objects required to enable enterprise data to be used as training and tuning datasets for applied AI. Our <a href="https://www.nvidia.com/en-us/data-center/dgx-cloud/" target="_blank" rel="noreferrer noopener">partnership with NVIDIA DGX</a> on Azure shows that scale translates into real-world inference. DGX cloud was co-engineered to run on Azure, pairing accelerated compute with high-performance storage, <a href="https://techcommunity.microsoft.com/blog/AzureHighPerformanceComputingBlog/announcing-the-public-preview-of-amlfs-20-azure-managed-lustre-new-sku-for-massi/4470665" target="_blank" rel="noreferrer noopener">Azure Managed Lustre</a> (AMLFS), to support LLM research, automotive, and robotics applications. AMLFS provides the best price-performance for keeping GPU fleets continuously fed. We recently released Preview support for 25 PiB namespaces and up to 512 GBps of throughput, making AMLFS best in class managed Lustre deployment on Cloud.</p>
+<p class="wp-block-paragraph">As we look ahead, we&#8217;re deepening integration across popular first and third-party AI frameworks such as <a href="https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-foundry?view=foundry&amp;preserve-view=true" target="_blank" rel="noreferrer noopener">Microsoft Foundry</a>, Ray, Anyscale, and <a href="https://techcommunity.microsoft.com/blog/azuredevcommunityblog/introducing-langchain-azure-storage-azure-storage-integrations-for-langchain/4465268" target="_blank" rel="noreferrer noopener">LangChain</a>, enabling seamless connections to Azure Storage out of box. Our native <a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-unlocking-ubiquitous-knowledge-for-agents/4470812" target="_blank" rel="noreferrer noopener">Azure Blob Storage integration within Foundry</a> enables enterprise data consolidation into Foundry IQ, making blob storage the foundational layer for grounding enterprise knowledge, fine-tuning models, and serving low-latency context to inference, all under the tenant&#8217;s security and governance controls.</p>
+<p class="wp-block-paragraph">From training through&nbsp;full-scale inferencing, Azure Storage supports the entire agent lifecycle: from distributing large model files efficiently, storing and retrieving long-lived context, to serving data from RAG vector stores. By optimizing for each pattern end-to-end, Azure Storage has performant solutions for every stage of AI inference.</p>
+<h2 class="wp-block-heading" id="evolving-cloud-native-applications-for-agentic-scale-1">Evolving cloud native applications for agentic scale</h2>
+<p class="wp-block-paragraph">As inference becomes the dominant AI workload, autonomous agents are reshaping how cloud native applications interact with data. Unlike human-driven systems with predictable query patterns, agents operate continuously, issuing an order of magnitude more queries than traditional users ever did. This surge in concurrency stresses databases and storage layers, pushing enterprises to rethink how they architect new cloud native applications.</p>
+<p class="wp-block-paragraph">Azure Storage is building with SaaS leaders like <a href="https://www.microsoft.com/en/customers/story/25578-servicenow-azure-load-balancer" target="_blank" rel="noreferrer noopener">ServiceNow</a>, <a href="https://azure.microsoft.com/en-us/blog/azure-databricks-differentiated-synergy/" target="_blank" rel="noreferrer noopener">Databricks</a>, and <a href="https://ir.elastic.co/news/news-details/2025/Elastic-Announces-General-Availability-of-Elastic-Cloud-Serverless-on-Microsoft-Azure/default.aspx" target="_blank" rel="noreferrer noopener">Elastic</a> to optimize for agentic scale leveraging our block storage portfolio. Looking forward, <a href="https://learn.microsoft.com/en-us/azure/storage/elastic-san/elastic-san-introduction" target="_blank" rel="noreferrer noopener">Elastic SAN</a> becomes a core building block for these cloud native workloads, starting with transforming Microsoft&#8217;s <a href="https://techcommunity.microsoft.com/blog/AzureSQLBlog/generally-available-azure-sql-managed-instance-next-gen-general-purpose/4470970" target="_blank" rel="noreferrer noopener">own database solutions</a>. It offers fully managed block storage pools for different workloads to share provisioned resources with guardrails for hosting multi-tenant data. We&#8217;re pushing the boundaries on max scale units to enable denser packing and capabilities for SaaS providers to manage agentic traffic patterns.</p>
+<p class="wp-block-paragraph">As cloud native workloads adopt Kubernetes to scale rapidly, we are simplifying the development of stateful applications through our Kubernetes native storage orchestrator, <a href="https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction" target="_blank" rel="noreferrer noopener">Azure Container Storage</a> (ACStor) alongside CSI drivers. Our <a href="https://azure.microsoft.com/en-us/blog/accelerating-ai-and-databases-with-azure-container-storage-now-7-times-faster-and-open-source/" target="_blank" rel="noreferrer noopener">recent ACStor release</a> signals two directional changes that will guide upcoming investments: adopting the Kubernetes operator model to perform more complex orchestration and open sourcing the code base to collaborate and innovate with the broader Kubernetes community.</p>
+<p class="wp-block-paragraph">Together, these investments establish a strong foundation for the next generation of cloud native applications where storage must scale seamlessly and deliver high efficiency to serve as the data platform for agentic scale systems.</p>
+<h2 class="wp-block-heading" id="breaking-price-performance-barriers-for-mission-critical-workloads-1">Breaking price performance barriers for mission critical workloads</h2>
+<p class="wp-block-paragraph">In&nbsp;addition to&nbsp;evolving AI&nbsp;workloads, enterprises&nbsp;continue to grow&nbsp;their mission&nbsp;critical workloads&nbsp;on Azure.</p>
+<p class="wp-block-paragraph">SAP&nbsp;and&nbsp;Microsoft are partnering together to expand core SAP performance while introducing AI-driven agents like Joule that enrich Microsoft 365 Copilot with enterprise context. Azure’s latest M-series advancements add substantial scale-up headroom for SAP HANA,&nbsp;<a href="https://techcommunity.microsoft.com/blog/sapapplications/m-series-sets-a-new-remote-storage-on-mbv4-demo/4470773" target="_blank" rel="noreferrer noopener">pushing disk storage performance to ~780k IOPS and 16 GB/s throughput</a>. For shared storage, Azure NetApp Files (ANF) and Azure Premium Files deliver the high throughput&nbsp;NFS/SMB foundations SAP landscapes rely on, while optimizing TCO with ANF Flexible Service Level and Azure Files Provisioned v2. Coming soon, we will introduce Elastic ZRS storage service level in ANF, bringing zone‑redundant high availability and consistent performance through synchronous replication across availability zones leveraging Azure’s ZRS architecture, without added operational complexity.</p>
+<p class="wp-block-paragraph">Similarly, Ultra Disks have become foundational to platforms like <a href="https://www.microsoft.com/en/customers/story/25275-blackrock-financial-management-azure-ultra-disk-storage#customers-share-modal-dialog" target="_blank" rel="noreferrer noopener">BlackRock&#8217;s Aladdin</a>, which must react instantly to market shifts and sustain high-performance under heavy load. With average latency well under 500 microseconds, support for 400K IOPS, and 10 GB/s throughput, Ultra Disks enable faster risk calculation, more agile portfolio management, and resilient performance on BlackRock&#8217;s highest-volume trading days. When paired with Ebsv6 VMs, Ultra Disks can reach 800K IOPS and 14 GB/s for the most demanding mission critical workloads. And with flexible provisioning, customers can tune performance precisely to their needs while optimizing TCO.</p>
+<p class="wp-block-paragraph">These combined investments give enterprises a&nbsp;more resilient,&nbsp;scalable, and cost-efficient&nbsp;platform for their most critical workloads.</p>
+<h2 class="wp-block-heading" id="designing-for-new-realities-of-power-and-supply">Designing for new realities of power and supply</h2>
+<p class="wp-block-paragraph">The global AI surge is straining power grids and hardware supply chains. Rising energy costs, tight datacenter budgets, and industry-wide HDD/SSD shortages mean organizations can&#8217;t scale infrastructure simply by adding more hardware. Storage must become more efficient and intelligent by design.</p>
+<p class="wp-block-paragraph">We&#8217;re streamlining the entire stack to maximize hardware performance with minimal overhead. Combined with intelligent load balancing and cost-effective tiering, we are uniquely positioned to help customers scale storage sustainably even as power and hardware availability become strategic constraints. With continued innovations on <a href="https://techcommunity.microsoft.com/blog/azureinfrastructureblog/enhancing-infrastructure-efficiency-with-azure-boost-dpu/4298901" target="_blank" rel="noreferrer noopener">Azure Boost Data Processing Units</a> (DPUs), we expect step function gains in storage speed and feeds at even lower per unit energy consumption.</p>
+<p class="wp-block-paragraph">AI pipelines can span on-premises estates, neo cloud GPU clusters, and cloud, yet many of these environments are limited by power capacity or storage supply. When these limits become a bottleneck, we make it easy to shift workloads to Azure. We&#8217;re investing in integrations that make external datasets first class citizens in Azure, enabling seamless access to training, finetuning, and inference data wherever it lives. As cloud storage evolves into AI-ready datasets, Azure Storage is introducing curated, pipeline optimized experiences to simplify how customers feed data into downstream AI services.</p>
+<h2 class="wp-block-heading" id="accelerating-innovations-through-the-storage-partner-ecosystem">Accelerating innovations through the storage partner ecosystem</h2>
+<p class="wp-block-paragraph">We can&#8217;t do this alone. Azure Storage partners closely with strategic partners to push inference performance to the next level. In addition to the self-publishing capabilities available in Azure Marketplace, we go a step further by devoting resources with expertise to co-engineer solutions with partners to build highly optimized and deeply integrated services.</p>
+<p class="wp-block-paragraph">In 2026, you will see more co-engineered solutions like <a href="https://marketplace.microsoft.com/en-us/product/SaaS/commvault.commvault_cloud_azure" target="_blank" rel="noreferrer noopener">Commvault Cloud for Azure</a>, <a href="https://learn.microsoft.com/en-us/azure/partner-solutions/dell/overview" target="_blank" rel="noreferrer noopener">Dell PowerScale</a>, <a href="https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/qumulo-overview" target="_blank" rel="noreferrer noopener">Azure Native Qumulo</a>, <a href="https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/overview" target="_blank" rel="noreferrer noopener">Pure Storage Cloud</a>, <a href="https://marketplace.microsoft.com/en-us/product/saas/rubrik_inc.rubrik_cloud_data_management_v2?tab=Overview" target="_blank" rel="noreferrer noopener">Rubrik Cloud Vault</a>, and <a href="https://marketplace.microsoft.com/en-us/product/SaaS/ct4.m365backup" target="_blank" rel="noreferrer noopener">Veeam Data Cloud</a>. We will focus on hybrid solutions with partners like <a href="https://www.linkedin.com/feed/update/urn:li:activity:7401728215947603968/" target="_blank" rel="noreferrer noopener">VAST Data</a> and <a href="https://marketplace.microsoft.com/en-us/product/saas/komprise_inc.azure_data_migration_program?tab=Overview" target="_blank" rel="noreferrer noopener">Komprise</a> to enable data movement that unlocks the power of Azure AI services and infrastructure—fueling impactful customer AI Agent and Application initiatives.</p>
+<h2 class="wp-block-heading" id="to-an-exciting-new-year-1">To an exciting new year with Azure Storage</h2>
+<p class="wp-block-paragraph">As we move into 2026, our vision remains simple: help every customer unlock more value from their data with storage that is faster, smarter, and built for the future. Whether powering AI, scaling cloud native applications, or supporting mission critical workloads, Azure Storage is here to help you innovate with confidence in the year ahead.</p>
+<aside class="cta-block cta-block--align-left cta-block--has-image wp-block-msx-cta" data-bi-an="CTA Block">
+<div class="cta-block__content">
+<div class="cta-block__image-container">
+				<img decoding="async" loading="lazy" width="1024" height="575" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2025/12/Azure_Blog_Abstract-05_1260x708-1024x575.jpg" class="cta-block__image" alt="Abstract shapes with blue, purple, and orange colors." />			</div>
+<div class="cta-block__body">
+<h2 class="cta-block__headline">What are the benefits of using Azure Storage?</h2>
+<p class="cta-block__text">Azure Storage services are durable, secure, and scalable. Review your options and check out our sample of scenarios.</p>
+<div class="cta-block__actions">
+					<a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&amp;bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json" class="btn cta-block__link btn-link" target="_blank"><br />
+						Explore Azure Storage					</a>
+				</div>
+</p></div>
+</p></div>
+</aside>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/beyond-boundaries-the-future-of-azure-storage-in-2026/">Beyond boundaries: The future of Azure Storage in 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>The ROI of AI in manufacturing: Where adoption becomes advantage</title>
+		<link>https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/manufacturing/2026/01/22/the-roi-of-ai-in-manufacturing-where-adoption-becomes-advantage/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Thu, 22 Jan 2026 16:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>Learn how industrial AI is reshaping the economics of manufacturing: where the ROI is real, what’s driving it, and how you can take the next step on your own AI journey.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/manufacturing/2026/01/22/the-roi-of-ai-in-manufacturing-where-adoption-becomes-advantage/">The ROI of AI in manufacturing: Where adoption becomes advantage</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<aside id="accordion-f2b7ab78-910f-4fef-8156-0ab219fe8a4a" class="table-of-contents-block accordion pb-0" data-bi-aN="table-of-contents">
+	<button class="btn btn-collapse mb-0 display-flex justify-content-between w-100" type="button" data-mount="collapse" data-target="#accordion-collapse-f2b7ab78-910f-4fef-8156-0ab219fe8a4a" aria-expanded="true" aria-controls="accordion-collapse-f2b7ab78-910f-4fef-8156-0ab219fe8a4a"><br />
+		<span class="table-of-contents-block__label subtitle">In this article</span><br />
+		<span class="table-of-contents-block__current mr-4 text-gray-600 font-weight-normal" aria-hidden="true"></span></p>
+<p>	</button></p>
+<div id="accordion-collapse-f2b7ab78-910f-4fef-8156-0ab219fe8a4a" class="table-of-contents-block__collapse-wrapper collapse show" data-parent="#accordion-f2b7ab78-910f-4fef-8156-0ab219fe8a4a">
+<div class="accordion-body p-0">
+<ol class="table-of-contents-block__list">
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#manufacturing-s-moment-why-ai-why-now">Manufacturing’s moment: Why AI, why now?</a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#from-siloed-data-to-intelligence-on-tap">From siloed data to intelligence on tap</a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#sustainability-a-greener-more-profitable-path">Sustainability: A greener, more profitable path</a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#empowering-people-ai-as-a-workforce-multiplier">Empowering people: AI as a workforce multiplier</a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#the-agentic-era-what-s-next">The agentic era: What’s next?</a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#a-practical-path-forward-how-to-get-started">A practical path forward: How to get started</a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#learn-how-industrial-ai-can-transform-your-business">Learn how industrial AI can transform your business</a></li>
+</ol></div>
+</p></div>
+<p>	<span class="table-of-contents-block__progress-bar"></span><br />
+</aside>
+<h2 class="wp-block-heading" id="manufacturing-s-moment-why-ai-why-now">Manufacturing’s moment: Why AI, why now?</h2>
+<p>
+  Today, AI isn’t just a buzzword or a distant promise. It’s a practical lever for manufacturers to unlock new value, drive efficiency, and build resilience for the future.
+</p>
+<p>At Microsoft Ignite 2025, <a href="https://ignite.microsoft.com/en-US/sessions?filter=industry%2FlogicalValue%3EManufacturing+and+Mobility" target="_blank" rel="noreferrer noopener">our team explored how industrial AI is reshaping the economics of manufacturing</a>. Drawing from real-world customer stories and the latest research, we’ll unpack where the ROI is real, what’s driving it, and how you can take the next step on your own AI journey.</p>
+<div class="wp-block-msxcm-cta-block" data-moray data-bi-an="CTA Block">
+<div class="card d-block mx-ng mx-md-0">
+<div class="row no-gutters material-color-brand-dark bg-fabric-green">
+<div class="col-md-4">
+					<img decoding="async" loading="lazy" width="1024" height="683" src="https://www.microsoft.com/en-us/industry/blog/wp-content/uploads/2025/03/HMI-hero-image-1024x683.webp" class="card-img img-object-cover" alt="A man and woman looking at a screen in a manufacturing plant" />				</div>
+<div class="d-flex col-md">
+<div class="card-body align-self-center p-4 p-md-5">
+<h2>
+<p>Drive measurable outcomes with AI</p>
+</h2>
+<div class="mb-3">
+<p>Return on Intelligence: Scaling Business Value with Industrial AI</p>
+</p></div>
+<div class="link-group">
+							<a href="https://info.microsoft.com/ww-landing-return-on-intelligence-scaling-business-value-with-industrial-ai.html?lcid=en-us" class="btn btn-link text-decoration-none p-0" target="_blank"><br />
+								<span>Get the e-book</span><br />
+								<span class="glyph-append glyph-append-chevron-right glyph-append-xsmall"></span><br />
+							</a>
+						</div>
+</p></div>
+</p></div>
+</p></div>
+</p></div>
+</div>
+<h2 class="wp-block-heading" id="from-siloed-data-to-intelligence-on-tap">From siloed data to intelligence on tap</h2>
+<p>Every manufacturer knows the pain points: unplanned downtime, inefficiencies that eat into margins, and <a href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/manufacturing/2025/05/05/creating-a-resilient-supply-chain-using-connected-data-chains/" target="_blank" rel="noreferrer noopener">supply chain blind spots</a> that disrupt delivery. Too often, these issues are compounded by fragmented systems and a lack of real-time data visibility. The result? Slow decision-making and missed opportunities.</p>
+<p>But the landscape is changing. According to a 2025 commissioned  <a href="https://tei.forrester.com/go/Microsoft/IndustrialAiRoi/?lang=en-us" target="_blank" rel="noreferrer noopener">Forrester Consulting Total Economic Impact™ study</a> on the economic impact of industrial transformation with <a href="https://www.microsoft.com/en-us/ai" target="_blank" rel="noreferrer noopener">Microsoft AI</a>, manufacturers that invest in unified data platform and bring together data across IT and Operations Technology (OT) systems could see the following benefits<sup>1</sup>:</p>
+<ul class="wp-block-list">
+<li>Up to <strong>50%</strong> reduction in defects</li>
+<li>Up to <strong>50%</strong> fewer inventory shortages</li>
+<li>Up to <strong>40%</strong> decrease in frequency of equipment failures</li>
+<li>Up to <strong>457%</strong> projected ROI over three years</li>
+</ul>
+<p>Take <a href="https://www.microsoft.com/en/customers/story/24526-kuka-azure-ai-foundry-models" target="_blank" rel="noreferrer noopener">KUKA</a>, a global automation leader. Facing fragmented systems and a growing robotics skills gap, KUKA turned to <a href="https://azure.microsoft.com/en-us/solutions/ai/" target="_blank" rel="noreferrer noopener">Microsoft Azure AI</a> and <a href="https://azure.microsoft.com/en-us/products/ai-foundry">Microsoft Foundry Models</a>. The result? Programming time cut by up to 80%, democratizing robotics and accelerating workflow deployment. With predictive insights and real-time analytics, KUKA broke down data silos and empowered teams to innovate faster.</p>
+<figure class="wp-block-image size-full"><a href="https://info.microsoft.com/ww-landing-return-on-intelligence-scaling-business-value-with-industrial-ai.html?lcid=en-us" target="_blank" rel=" noreferrer noopener"><img decoding="async" loading="lazy" width="916" height="1008" src="https://www.microsoft.com/en-us/industry/blog/wp-content/uploads/2026/01/roi-ebook-infographic.jpg" alt="Infographic titled &quot;How AI improves efficiency and resilience&quot; with insights from Forrester New Tech: The Projected Total Economic Impact™ Of Microsoft Artificial Intelligence Solutions For Industrial Transformation" class="wp-image-124622" /></a><figcaption class="wp-element-caption">New Tech: The Projected Total Economic Impact™ Of Microsoft Artificial Intelligence Solutions For Industrial Transformation. Results are over three years for a composite organization based on interviewed and surveyed customers.<sup>1</sup></figcaption></figure>
+<h2 class="wp-block-heading" id="sustainability-a-greener-more-profitable-path">Sustainability: A greener, more profitable path</h2>
+<p>Manufacturers today are under intensifying pressure from regulators, customers, and their own boards to <a href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/2025/01/13/data-is-driving-a-more-sustainable-industrial-transformation/" target="_blank" rel="noreferrer noopener">reduce emissions, increase energy efficiency, and eliminate waste</a>. Yet many <a href="https://www.microsoft.com/en-us/sustainability/" target="_blank" rel="noreferrer noopener">sustainability challenges</a> stem from the same root problem: disconnected systems that make it difficult to measure, optimize, and scale improvements across facilities.</p>
+<p>But the momentum is shifting. According to the <a href="https://tei.forrester.com/go/Microsoft/IndustrialAiRoi/?lang=en-us" target="_blank" rel="noreferrer noopener">Forrester study on the economic impact of Microsoft’s industrial AI capabilities</a>, manufacturers see AI as a critical lever to drive measurable environmental and financial gains by optimizing energy usage, refining processes, and reducing carbon emissions. With Microsoft AI solutions, surveyed manufacturers who are Microsoft Azure customers expect to achieve:</p>
+<ul class="wp-block-list">
+<li><strong>78%</strong> expect to reduce energy consumption</li>
+<li><strong>88%</strong> expect to improve energy efficiency</li>
+<li><strong>53%</strong> expect to reduce CO₂ emissions</li>
+</ul>
+<p>Take <a href="https://www.microsoft.com/en/customers/story/1745242950134216820-schneider-electric-azure-machine-learning-discrete-manufacturing-en-france" target="_blank" rel="noreferrer noopener">Schneider Electric</a>, a global leader in energy management with ambitious sustainability goals to reduce environmental impact and improve efficiency across its operations. By integrating <a href="https://azure.microsoft.com/en-us/products/ai-foundry/models/openai/" target="_blank" rel="noreferrer noopener">Azure OpenAI</a> and <a href="https://azure.microsoft.com/en-us/products/machine-learning/" target="_blank" rel="noreferrer noopener">Azure Machine Learning</a> into its EcoStruxure platform, Schneider gained real‑time insight into energy usage, carbon‑related performance, and optimization opportunities. The impact? AI‑powered models that surface efficiency recommendations, accelerate sustainability decision‑making, and help facilities cut waste at scale. And because EcoStruxure underpins thousands of customer deployments, these AI‑powered insights also lets its customers pursue their own sustainability goals with greater speed, accuracy, and measurable operational improvements.</p>
+<h2 class="wp-block-heading" id="empowering-people-ai-as-a-workforce-multiplier">Empowering people: AI as a workforce multiplier</h2>
+<p>
+  Labor shortages, rising workload complexity, and persistent training bottlenecks continue to stretch manufacturing teams thin. Many frontline and knowledge workers spend too much time searching for information, navigating outdated systems, or performing repetitive tasks that slow productivity and sap morale.
+</p>
+<p>
+  But AI is shifting this dynamic. Manufacturers are adopting intelligent assistants, predictive tools, and automated workflows that free employees to focus on higher‑value work. According to recent industry data, organizations are already seeing material gains:
+</p>
+<ul class="wp-block-list">
+<li><strong>66%</strong> of repetitive tasks automated</li>
+<li><strong>70%</strong> of organizations report productivity gains</li>
+<li><strong>75%</strong> reduction in onboarding time</li>
+</ul>
+<p>Take <a href="https://www.microsoft.com/en/customers/story/24786-audi-ag-azure-ai-foundry" target="_blank" rel="noreferrer noopener">Audi AG</a>, a global automotive leader navigating rising internal demand for support and process guidance. To alleviate mounting human resources and IT strain, Audi launched its first AI-powered self-service assistant using Foundry that was deployed in just two weeks. The impact? Faster access to information, fewer routine queries, and more time for teams to focus on meaningful, high-value work. Audi’s example shows how AI doesn’t replace people but amplifies them.</p>
+<h2 class="wp-block-heading" id="the-agentic-era-what-s-next">The agentic era: What’s next?</h2>
+<p>Manufacturers are moving beyond task‑level automation toward a new operating model where <a href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/2023/08/09/the-future-of-work-how-next-generation-ai-is-empowering-the-frontline/" target="_blank" rel="noreferrer noopener">AI works alongside teams</a> to coordinate decisions, optimize workflows, and adapt to changing conditions in real time. <a href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/2023/03/06/manufacturers-digital-transformation-a-mid-life-crisis/" target="_blank" rel="noreferrer noopener">This next era</a> isn’t about experimenting on the margins, but about treating AI as a core capability that strengthens every part of the enterprise.</p>
+<p>Platforms like Azure OpenAI, <a href="https://www.microsoft.com/en-us/microsoft-fabric" target="_blank" rel="noreferrer noopener">Microsoft Fabric</a>, Foundry Models, and <a href="https://www.microsoft.com/en-us/microsoft-365-copilot" target="_blank" rel="noreferrer noopener">Microsoft 365 Copilot</a> are already helping organizations make that shift. And the economic signal is strong. Forrester’s Total Economic Impact study attributes the financial upside of the broader Industrial AI value stack to improvements across operations, productivity, and supply chain performance:</p>
+<ul class="wp-block-list">
+<li>Up to <strong>457%</strong> projected ROI over three years</li>
+</ul>
+<p>
+  These gains compound as AI becomes embedded across the business, accelerating impact as intelligent systems take on more routine work, surface insights faster, and support teams in making better decisions at every stage of production. Manufacturers who fail to operationalize AI risk falling behind peers who are building intelligence directly into their processes, products, and customer experiences.
+</p>
+<h2 class="wp-block-heading" id="a-practical-path-forward-how-to-get-started">A practical path forward: How to get started</h2>
+<p>
+  To fully realize this next chapter, manufacturers need a clear, actionable roadmap grounded in governed data, scalable AI systems, and measurable business outcomes.
+</p>
+<p>
+  Here’s a practical roadmap from aspiration to action:
+</p>
+<ul class="wp-block-list">
+<li><strong>Identify high-impact use cases</strong>: Focus on areas like predictive maintenance, supply chain optimization, and quality control where AI can deliver quick, measurable wins.</li>
+<li><strong>Define success metrics</strong>: Set clear key performance indicators (KPIs) to track ROI and impact across teams and facilities. What gets measured gets managed. </li>
+<li><strong>Leverage proven platforms and partners</strong>: Don’t reinvent the wheel. Use established AI platforms like Azure and work with partners who understand both technology and manufacturing. </li>
+<li><strong>Start small, scale fast</strong>: Begin with urgent, actionable business challenges. Build on proven frameworks and architect for scale. As Audi AG showed, operational AI can be deployed at enterprise scale in weeks, not years. </li>
+<li><strong>Invest in data foundations</strong>: Migrating legacy systems to the cloud and breaking down data silos are essential. Unified, AI-ready data is the backbone of successful industrial AI initiatives. </li>
+</ul>
+<h2 class="wp-block-heading" id="learn-how-industrial-ai-can-transform-your-business">Learn&nbsp;how industrial AI can transform your business</h2>
+<p>
+  Industrial AI is no longer a vision for the future, but a proven source of measurable value today. The manufacturers pulling ahead are the ones building AI into how they operate, scale, and compete. Whether you’re laying the groundwork or accelerating existing initiatives, now is the moment to turn momentum into impact.
+</p>
+<div class="wp-block-msxcm-cta-block" data-moray data-bi-an="CTA Block">
+<div class="card d-block mx-ng mx-md-0">
+<div class="row no-gutters material-color-brand-dark bg-fabric-green">
+<div class="col-md-4">
+					<img decoding="async" loading="lazy" width="941" height="628" src="https://www.microsoft.com/en-us/industry/blog/wp-content/uploads/2023/08/1.-MFG-blog-cover-photo-1.png" class="card-img img-object-cover" alt="A manufacturing worker standing in a factory holding a tablet" />				</div>
+<div class="d-flex col-md">
+<div class="card-body align-self-center p-4 p-md-5">
+<h2>Return on Intelligence: Scaling Business Value with Industrial AI</h2>
+<div class="mb-3">
+<p>Deeper insights, real-world case studies, and a practical roadmap</p>
+</p></div>
+<div class="link-group">
+							<a href="https://info.microsoft.com/ww-landing-return-on-intelligence-scaling-business-value-with-industrial-ai.html?lcid=en-us" class="btn btn-link text-decoration-none p-0" target="_blank"><br />
+								<span>Download the e-book</span><br />
+								<span class="glyph-append glyph-append-chevron-right glyph-append-xsmall"></span><br />
+							</a>
+						</div>
+</p></div>
+</p></div>
+</p></div>
+</p></div>
+</div>
+<p>
+  Start your journey toward smarter, more resilient, and more competitive manufacturing.
+</p>
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<p><sup>1</sup> New Tech: The Projected Total Economic Impact™ Of Microsoft Artificial Intelligence Solutions For Industrial Transformation. Results are over three years for a composite organization based on interviewed and surveyed customers.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/manufacturing/2026/01/22/the-roi-of-ai-in-manufacturing-where-adoption-becomes-advantage/">The ROI of AI in manufacturing: Where adoption becomes advantage</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Microsoft and Mercedes-AMG PETRONAS F1 Team unite to drive innovation from factory to circuit</title>
+		<link>https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/22/microsoft-and-mercedes-amg-petronas-f1-team-unite-to-drive-innovation-from-factory-to-circuit/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Thu, 22 Jan 2026 16:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>Microsoft and the Mercedes-AMG PETRONAS F1 Team announced a multiyear partnership that puts Microsoft’s technologies at the heart of race team operations.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/22/microsoft-and-mercedes-amg-petronas-f1-team-unite-to-drive-innovation-from-factory-to-circuit/">Microsoft and Mercedes-AMG PETRONAS F1 Team unite to drive innovation from factory to circuit</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph"><strong>REDMOND, Wash., and BRACKLEY, U.K. — Jan. 22, 2026</strong>&nbsp;<strong>—</strong>&nbsp;Microsoft Corp. and the Mercedes-AMG PETRONAS F1 Team on Thursday announced a multiyear partnership that puts Microsoft’s technologies at the heart of race team operations. Through this new collaboration, the companies aim to drive efficiencies and innovations that will help drive performance and amplify the excitement for the more than 800 million Formula 1 fans worldwide.</p>
+<p class="wp-block-paragraph">The 2026 Formula 1 regulation changes usher in a new era of racing for the sport, with increased electrification, efficiency and sustainability, representing one of the most significant technical evolutions in modern Formula 1 history. As the Mercedes-AMG PETRONAS F1 Team prepares for this transformation, it is partnering with Microsoft to harness the power of its trusted cloud and enterprise AI technologies across the business, from the factory to the racetrack.</p>
+<p class="wp-block-paragraph">“Our sport is driven by those who lead through innovation,” said Toto Wolff, CEO and Team Principal, Mercedes-AMG PETRONAS F1 Team. “We are delighted to partner with Microsoft, one of the world’s foremost technology leaders, whose name is synonymous with groundbreaking innovation. This partnership also reflects our commitment to staying at the forefront of performance and progress. By putting Microsoft’s technology at the center of how we operate as a team, we will create faster insights, smarter collaboration and new ways of working as we look ahead to the next generation in F1.”</p>
+<p class="wp-block-paragraph">In a sport where races are decided by tenths of a second and every decision is data driven, Formula 1 represents the ultimate stress test for modern enterprise systems: extreme data volumes, real-time decision making, global operations and zero margin for error. United by&nbsp;the&nbsp;belief that technology is a competitive advantage, Microsoft and the Mercedes-AMG PETRONAS F1 Team will look to set a new standard for how enterprise technology drives performance at the highest levels of competition.</p>
+<p class="wp-block-paragraph">“This partnership puts Microsoft’s cloud and enterprise AI technologies at the heart of racing performance, where milliseconds matter and data determines outcomes,” said Judson Althoff, CEO, Microsoft commercial business. “Together with the Mercedes-AMG PETRONAS F1 Team, we are harnessing data and turning it into real-time intelligence that powers faster decisions, smarter strategies and sustained competitive advantage — both on and off the track.”</p>
+<h3 class="wp-block-heading" id="racing-at-the-speed-of-data"><strong>Racing at the speed of data</strong></h3>
+<p class="wp-block-paragraph">Modern Formula 1 cars are defined by precision and pace. Each Mercedes-AMG PETRONAS F1 Team car carries more than 400 sensors, generating over 1.1 million data points per second. From tire degradation and aerodynamic behavior to Energy Recovery System deployment and evolving track conditions, every variable must be interpreted in real time.</p>
+<p class="wp-block-paragraph">Microsoft Azure and its AI capabilities will expand the Team’s existing high-performance computing and data capabilities, both the factory and trackside, with scalable cloud and AI resources supporting simulation workloads, performance analysis, race strategy modeling and cross-team analytics. The flexibility and agility of this platform will help ensure engineers and strategists have real-time insights available at the moments that matter most.</p>
+<p class="wp-block-paragraph">“It is a privilege to welcome Microsoft into the Mercedes-AMG PETRONAS F1&nbsp;Team partner ecosystem,”&nbsp;said Richard Sanders, Chief Commercial Officer, Mercedes-AMG PETRONAS F1 Team. “Microsoft’s technology already plays&nbsp;a central role&nbsp;in how we&nbsp;operate&nbsp;as a business, and this partnership opens new opportunities to innovate as we look toward the next era of technological development. I look forward to seeing how our teams collaborate to unlock new ways of working across the organization.”&nbsp;</p>
+<h3 class="wp-block-heading" id="fueling-human-ambition"><strong>Fueling human ambition</strong></h3>
+<p class="wp-block-paragraph">Microsoft 365 and GitHub already underpin many of the Mercedes-AMG PETRONAS F1 Team’s engineering and operational workflows across its headquarters in Brackley and Brixworth, as well as trackside in the paddock. Building on this foundation, the team will expand its use of Microsoft 365 to unlock new levels of agility, accelerate innovation and enhance operational efficiency across the business.</p>
+<p class="wp-block-paragraph">Microsoft’s GitHub development tools and platforms help engineers innovate faster, optimize performance and push the boundaries of design, modeling and simulation. Going forward, the team’s engineering, simulation and software development groups will deepen their integration of GitHub to modernize and accelerate development workflows enabling greater consistency, speed and efficiency.</p>
+<h3 class="wp-block-heading" id="scaling-for-performance"><strong>Scaling for performance</strong></h3>
+<p class="wp-block-paragraph">Working with Microsoft Azure to accelerate AI technology experimentation and scale, the Mercedes-AMG PETRONAS F1 Team used real-time sensor data and Azure cloud tools to pilot intelligent virtual sensors, enabling rapid testing without waiting for new on-premises infrastructure.</p>
+<p class="wp-block-paragraph">With Azure Kubernetes Service (AKS), they were able to easily adjust computing power, scaling up when demand is high and down when it’s not, delivering meaningful technological advancements while meeting strict financial and regulatory requirements.</p>
+<h3 class="wp-block-heading" id="from-road-to-track"><strong>From road to track</strong></h3>
+<p class="wp-block-paragraph">For more than 30 years, Microsoft and Mercedes-Benz have collaborated across the automotive value chain, from AI-powered smart factories and electric vehicle telemetry to onboard vehicle intelligence and cloud-enabled engineering systems. From the factory floor to Formula 1, this new partnership builds on that foundation, bringing the same innovative mindset and digital capabilities into the world’s premier motorsport.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong></p>
+<p class="wp-block-paragraph"><strong>About the Mercedes-AMG PETRONAS F1 Team</strong>&nbsp;</p>
+<p class="wp-block-paragraph">Mercedes was born to race — and we’ve been doing it since 1901. Today, the Mercedes-AMG PETRONAS F1 Team competes at the pinnacle of motorsport: the FIA Formula One World Championship.&nbsp;</p>
+<p class="wp-block-paragraph">The pioneering spirit of our company founders lives on in our commitment to innovation and performance. As the world’s original automobile manufacturer, Mercedes-Benz has defined the cutting edge of technology for over a century. Today, our F1 team exists to demonstrate the best of the brand’s performance on the global stage.&nbsp;</p>
+<p class="wp-block-paragraph">Based in Brackley and Brixworth, UK, over 2,000 committed team members work with a singular mission: to win the world championship. From 2014 to 2021, we secured a record eight consecutive Constructors’ Championships, and we are hungry for more.&nbsp;</p>
+<p class="wp-block-paragraph">Our journey is not just about performance on the track; we also strive to make a positive impact on the world and inspire future generations. We are proud signatories of the Climate Pledge, and we are leading the way in building a more sustainable and inclusive sport.&nbsp;</p>
+<p class="wp-block-paragraph">For more information, please visit&nbsp;<a href="http://www.mercedesamgf1.com/">www.mercedesamgf1.com</a>.&nbsp;</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/22/microsoft-and-mercedes-amg-petronas-f1-team-unite-to-drive-innovation-from-factory-to-circuit/">Microsoft and Mercedes-AMG PETRONAS F1 Team unite to drive innovation from factory to circuit</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Exploring what AI means for education and the next generation</title>
+		<link>https://news.microsoft.com/source/2026/01/21/exploring-what-ai-means-for-education-and-the-next-generation/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Wed, 21 Jan 2026 16:13:47 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>As AI transforms how we work, live and learn, higher education is more than another player — it needs to lead the way.</p>
+<p>The post <a href="https://news.microsoft.com/source/2026/01/21/exploring-what-ai-means-for-education-and-the-next-generation/">Exploring what AI means for education and the next generation</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<article id="single-23500" class="mssrc-posts font-- has--theme" data-clarity-region="article">
+<div class="acf-innerblocks-container"></div>
+<section class="post-tags">
+<div class="post-tags__content wp-block-columns">
+<div class="post-tags__header wp-block-column flex-basis-25 has-text-align-right">
+<h4 class="sr-only">Tags: </h4>
+</p></div>
+<div class="post-tags__body wp-block-column flex-basis-60">
+<ul class="post-tags__list">
+<li class="post-tags__item"><a href="https://news.microsoft.com/source/tag/education/" class="kicker inline-block post__meta--tags">Education</a></li>
+</ul></div>
+</p></div>
+</section>
+</article>
+<p>The post <a href="https://news.microsoft.com/source/2026/01/21/exploring-what-ai-means-for-education-and-the-next-generation/">Exploring what AI means for education and the next generation</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Frontier Transformation in retail: How agentic AI robots are redefining store experiences</title>
+		<link>https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/20/frontier-transformation-in-retail-how-agentic-ai-robots-are-redefining-store-experiences/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Tue, 20 Jan 2026 16:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>Organizations must deliver better personalization, higher volume, and increasingly complex insights while operating with greater efficiency.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/20/frontier-transformation-in-retail-how-agentic-ai-robots-are-redefining-store-experiences/">Frontier Transformation in retail: How agentic AI robots are redefining store experiences</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2 class="wp-block-heading" id="why-companies-need-frontier-transformation"><strong>Why companies need Frontier Transformatio</strong>n</h2>
+<p class="wp-block-paragraph">Today’s business environment demands more with less. Organizations must deliver better personalization, higher volume, and increasingly complex insights while&nbsp;operating&nbsp;with greater efficiency. The gap between stakeholder expectations and what teams can realistically deliver continues to widen.&nbsp;</p>
+<p class="wp-block-paragraph">Microsoft’s recent insights on&nbsp;<strong>Frontier Transformation</strong>&nbsp;address these challenges by embedding AI into the core of operations. <a href="https://info.microsoft.com/ww-landing-becoming-frontier-ai-transformation-guide.html" target="_blank" rel="noreferrer noopener">Frontier Firms</a> are organizations that treat AI as a foundational capability and are already transforming how they work.&nbsp;</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://aiotlabs.microsoft.com/en" target="_blank" rel="noreferrer noopener">Explore Microsoft AI Co-Innovation Labs</a></div>
+</div>
+<p class="wp-block-paragraph">Frontier Firms&nbsp;don’t&nbsp;simply automate; they adapt. By adding adaptive intelligence to existing systems, they unlock three advantages:&nbsp;</p>
+<ul class="wp-block-list">
+<li class="wp-block-list-item"><strong>Awareness:</strong>&nbsp;Systems perceive conditions in real time.&nbsp;</li>
+<li class="wp-block-list-item"><strong>Reasoning:</strong>&nbsp;They prioritize tasks based on business needs.&nbsp;</li>
+<li class="wp-block-list-item"><strong>Interaction:</strong>&nbsp;They communicate in natural, intuitive ways.&nbsp;</li>
+</ul>
+<p class="wp-block-paragraph">Early adopters see small&nbsp;improvements compound&nbsp;quickly. These include faster service, more&nbsp;accurate&nbsp;recommendations, fewer equipment surprises, and clearer insights into peak times and bottlenecks. As agentic AI matures, companies can offer guidance and&nbsp;assistance&nbsp;that feels intuitive. Employees gain more time for high-value work, and leaders gain deeper visibility into operations.&nbsp;</p>
+<p class="wp-block-paragraph">Frontier Transformation is more than a technology upgrade. It&nbsp;represents&nbsp;a shift in operating&nbsp;model. Organizations that treat AI as a foundation will&nbsp;lead&nbsp;the next wave of business innovation.&nbsp;</p>
+<h2 class="wp-block-heading" id="agentic-ai-is-reshaping-customer-experience"><strong>Agentic AI&nbsp;is&nbsp;reshaping&nbsp;customer experience</strong>&nbsp;</h2>
+<p class="wp-block-paragraph">This shift is already visible in retail, where agentic robots are transforming customer experience and improving operational performance. Customers expect fast, personalized service, yet retailers often face staffing constraints, training gaps, and unpredictable demand.&nbsp;</p>
+<div class="alignright wp-block-bloginabox-theme-kicker" data-bi-an="Kicker Left">
+<div class="kicker">
+<h2 class="kicker__title">
+			Microsoft for retail		</h2>
+<p class="kicker__content">
+							<a href="https://www.microsoft.com/en-us/ai/retail" class="kicker__link" target="_blank" rel="noopener noreferrer"><br />
+						Learn more							↗</a>
+					</p>
+</p></div>
+</div>
+<p class="wp-block-paragraph">Industry studies show:&nbsp;</p>
+<ul class="wp-block-list">
+<li class="wp-block-list-item"><strong>75% of consumers</strong>&nbsp;are more likely to&nbsp;purchase&nbsp;when recommendations feel relevant.&nbsp;</li>
+<li class="wp-block-list-item"><strong>Nearly 40%</strong>&nbsp;of in-store complaints relate to wait times.&nbsp;</li>
+<li class="wp-block-list-item"><strong>Inventory inaccuracies</strong>&nbsp;account for&nbsp;<strong>4–8%</strong>&nbsp;of lost sales.&nbsp;</li>
+</ul>
+<p class="wp-block-paragraph">These challenges reflect a broader pattern across frontline-heavy industries. Customer expectations continue to rise, and employee workloads grow more complex.&nbsp;</p>
+<p class="wp-block-paragraph">Microsoft’s&nbsp;<strong><a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noreferrer noopener">Work Trend Index</a></strong>&nbsp;reinforces this dynamic. Frontline employees say AI tools that reduce repetitive tasks, surface real-time information, and streamline customer interactions have the biggest impact on satisfaction and performance. As organizations integrate adaptive intelligence into daily workflows, these benefits build on each other and help accelerate Frontier Transformation.&nbsp;</p>
+<p class="wp-block-paragraph">Recent industry research shows that retail and consumer packaged goods organizations are generating significant business value from generative and agentic AI, with early deployments consistently delivering multi-times ROI and accelerating impact across frontline operations.</p>
+<p class="wp-block-paragraph">Agentic AI creates new possibilities for stores. Instead of relying on rigid automation, it blends environmental awareness, adaptive reasoning, and conversational interaction to help teams respond in real time.&nbsp;</p>
+<h2 class="wp-block-heading" id="adam-from-beverage-service-to-customer-care"><strong>ADAM: From beverage service to customer care</strong>&nbsp;</h2>
+<p class="wp-block-paragraph"><a href="https://richtechrobotics.com/" target="_blank" rel="noreferrer noopener">Richtech&nbsp;Robotics</a>’ ADAM beverage robot illustrates how quickly agentic systems can enhance the customer experience.&nbsp;Richtech, based in Las Vegas, designs and commercializes autonomous robotic solutions for hospitality, retail, logistics, and manufacturing.&nbsp;Through a close, hands-on collaboration between Richtech&#8217;s engineering team and the <a href="https://aiotlabs.microsoft.com/en" target="_blank" rel="noreferrer noopener">Microsoft AI Co-Innovation Labs</a>, the two companies jointly developed new adaptive intelligence for <a href="https://richtechrobotics.com/solutions/adam" target="_blank" rel="noreferrer noopener">ADAM</a>—transforming it into a conversational, context-aware assistant powered by <a href="https://azure.microsoft.com/en-us/solutions/ai/?msockid=3cd774b0959f6ee13349626294c86f49" target="_blank" rel="noreferrer noopener">Microsoft Azure AI</a>. These enhancements enabled ADAM to move beyond routine beverage preparation and support richer customer interactions.</p>
+<p class="wp-block-paragraph">Today, ADAM:&nbsp;</p>
+<ul class="wp-block-list">
+<li class="wp-block-list-item">Adjusts recommendations based on weather, time of day, and promotions.&nbsp;</li>
+<li class="wp-block-list-item">Responds naturally to customer requests like “less sweet,” “extra ice,” or “what’s seasonal?”&nbsp;</li>
+<li class="wp-block-list-item">Notifies staff about ingredient or equipment issues before problems occur.&nbsp;</li>
+<li class="wp-block-list-item">Uses&nbsp;vision models to&nbsp;maintain&nbsp;speed and quality during busy periods.&nbsp;</li>
+</ul>
+<p class="wp-block-paragraph">Retailers report smoother operations and better customer feedback. ADAM is context aware, conversational, and reliable—qualities customers consistently reward and areas where AI has historically struggled.&nbsp;</p>
+<p class="wp-block-paragraph">While ADAM is a retail example, the pattern extends far beyond beverage automation. Across&nbsp;logistics, healthcare, hospitality, and manufacturing, Frontier Firms are adding ambient intelligence and agentic workflows to physical operations and seeing meaningful gains as a result.&nbsp;</p>
+<h2 class="wp-block-heading" id="unlocking-retail-transformation-at-scale"><strong>Unlocking retail transformation&nbsp;at scale</strong>&nbsp;</h2>
+<p class="wp-block-paragraph">Once retailers see how intelligence enhances a single&nbsp;customer&nbsp;interaction, the next question naturally follows: where else can this help?&nbsp;Building on the advancements made with ADAM,&nbsp;Richtech Robotics&nbsp;is extending these capabilities through its&nbsp;<strong>Agentic Store initiative.</strong>&nbsp;By applying vision, voice, and agentic reasoning to common in-store tasks, the initiative helps retailers address friction points that slow down the shopping experience.&nbsp;</p>
+<div class="alignleft wp-block-bloginabox-theme-kicker" data-bi-an="Kicker Left">
+<div class="kicker">
+<h2 class="kicker__title">
+			Explore building an AI workforce		</h2>
+<p class="kicker__content">
+							<a href="https://info.microsoft.com/ww-landing-empower-your-team-a-leaders-guide-to-building-an-ai-workforce.html" class="kicker__link" target="_blank" rel="noopener noreferrer"><br />
+						Get the e-book							↗</a>
+					</p>
+</p></div>
+</div>
+<p class="wp-block-paragraph">Examples under development include:&nbsp;</p>
+<ul class="wp-block-list">
+<li class="wp-block-list-item">Robots that guide customers to products.</li>
+<li class="wp-block-list-item">Systems that detect empty shelves or misplaced items.</li>
+<li class="wp-block-list-item">Voice-enabled, in-aisle&nbsp;assistance.</li>
+<li class="wp-block-list-item">Real-time adjustments based on foot traffic or local events.</li>
+</ul>
+<p class="wp-block-paragraph">This approach does not require heavy hardware investments. These workflows are software-driven and&nbsp;build&nbsp;on existing store infrastructure. It reflects how Frontier Firms drive transformation by spreading intelligence across the ecosystem rather than upgrading a single process at a time.&nbsp;</p>
+<p class="wp-block-paragraph">Retailers gain clearer visibility into peak demand, customer behavior, product movement, and service quality without increasing manual tracking. As one store manager described it, “it feels like having a second set of eyes that never gets tired.”&nbsp;</p>
+<p class="wp-block-paragraph">Convenient, high-quality service becomes a blueprint for store-wide intelligence. In the coming years, a clear difference will&nbsp;emerge&nbsp;between retailers that treat AI as a tool and those that treat it as a foundation. The latter will set the pace for the industry.&nbsp;</p>
+<h2 class="wp-block-heading" id="steps-toward-frontier-transformation"><strong>Steps toward Frontier Transformation</strong>&nbsp;</h2>
+<p class="wp-block-paragraph">Agentic AI gives retailers a practical and achievable path forward. It elevates customer experience, reduces operational strain, and creates the foundation for smarter and more adaptive stores. Organizations that embrace Frontier Transformation position themselves as Frontier Firms, ready to scale faster, work more intelligently, and unlock new value through the combination of human judgment and AI-driven insight.&nbsp;</p>
+<p class="wp-block-paragraph">The journey begins with small, strategic steps and a bold vision for what is possible. To explore the broader business impact of AI across frontline and customer-facing roles, review <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born" target="_blank" rel="noreferrer noopener">Microsoft’s Work Trend Index: The year the Frontier Firm is born</a>.</p>
+<p class="wp-block-paragraph">Explore how organizations are transforming with&nbsp;AI, and&nbsp;learn how you can build your own generative AI proof of concept with&nbsp;the&nbsp;<a href="https://aiotlabs.microsoft.com/en" target="_blank" rel="noreferrer noopener">Microsoft AI Co-Innovation Labs</a>.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://info.microsoft.com/ww-landing-becoming-frontier-ai-transformation-guide.html" target="_blank" rel="noreferrer noopener">Learn more about Frontier Firms</a></div>
+</div>
+<p>The post <a href="https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/01/20/frontier-transformation-in-retail-how-agentic-ai-robots-are-redefining-store-experiences/">Frontier Transformation in retail: How agentic AI robots are redefining store experiences</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How Overcut builds secure, enterprise‑ready agentic workflows on Azure</title>
+		<link>https://www.microsoft.com/en-us/startups/blog/how-overcut-builds-secure-enterprise%e2%80%91ready-agentic-workflows-on-azure/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Tue, 20 Jan 2026 16:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>Modern enterprises rely on an increasingly complex software delivery stack, spanning ticketing and planning tools, Git platforms, CI systems, and cloud infrastructure.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/startups/blog/how-overcut-builds-secure-enterprise%e2%80%91ready-agentic-workflows-on-azure/">How Overcut builds secure, enterprise‑ready agentic workflows on Azure</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">Modern enterprises rely on an increasingly complex software delivery stack, spanning ticketing and planning tools, Git platforms, CI systems, and cloud infrastructure. While each tool is powerful on its own, the workflows connecting them are often fragmented, manual, and difficult to govern at scale.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.microsoft.com/en-us/startups?wt.mc_id=overcut_blog_blog_mfsmktg" target="_blank" rel="noreferrer noopener">Join thousands of startups innovating on Azure</a></div>
+</div>
+<p class="wp-block-paragraph">For startups building automation or AI-driven developer platforms, this fragmentation presents both a challenge and an opportunity. Enterprise teams want autonomy and speed, but only when it is delivered with security, observability, and control.</p>
+<p class="wp-block-paragraph"><a href="https://overcut.ai/">Overcut</a> was created to meet that need.
+</p>
+<p class="wp-block-paragraph">Overcut is an agentic workflow platform for the software development lifecycle that allows engineering organizations to define and run autonomous workflows directly inside the tools teams already use, including GitHub, <a href="https://azure.microsoft.com/en-us/products/devops/?msockid=1c424d43ffa569650cfd5b7afee668a6" target="_blank" rel="noreferrer noopener">Azure DevOps</a>, and Jira. Rather than optimizing individual developer productivity, Overcut focuses on automating repeatable SDLC processes at the organizational level in a way enterprises can trust.</p>
+<p class="wp-block-paragraph">The key takeaway for founders building in this space is simple: enterprise adoption of agentic automation is not driven by flashy demos. It is driven by controlled autonomy. Security, identity, observability, and governance are what separate pilots from production.</p>
+<h2 class="wp-block-heading" id="what-overcut-automates-in-real-enterprise-environments">What Overcut automates in real enterprise environments</h2>
+<p class="wp-block-paragraph"><a href="https://overcut.ai/use-cases/" target="_blank" rel="noreferrer noopener">Overcut supports workflows</a> like ticket triage and root cause analysis, test generation, remediation, migrations, documentation, and release preparation. Each workflow is executed by autonomous agents that understand code, tickets, and surrounding context, operating with guardrails defined by the organization. </p>
+<p class="wp-block-paragraph">From day one, Overcut was built for enterprise environments where security, compliance, and control are non-negotiable. <a href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account/search?ef_id=_k_c261cc1a84d412564e8da57d6a6dd32f_k_&amp;OCID=AIDcmm5edswduu_SEM__k_c261cc1a84d412564e8da57d6a6dd32f_k_&amp;msclkid=c261cc1a84d412564e8da57d6a6dd32f" target="_blank" rel="noreferrer noopener">Azure provides the foundation</a> that makes autonomy practical without sacrificing trust. <img decoding="async" loading="lazy" width="2042" height="1170" class="wp-image-4720" src="https://www.microsoft.com/en-us/startups/blog/wp-content/uploads/2026/01/word-image-4719-1.png" /></p>
+<h2 class="wp-block-heading" id="why-azure-was-the-natural-foundation">Why Azure was the natural foundation</h2>
+<p class="wp-block-paragraph">Overcut serves organizations with distributed engineering teams and mission-critical production systems. These teams require isolation between workloads, identity-driven access control, regional data residency, and predictable scalability.</p>
+<p class="wp-block-paragraph">Azure’s managed services, security model, and global footprint allowed Overcut to meet these requirements while staying focused on building the product. By building natively on Azure, Overcut delivers a platform that can scale from early pilots to high-volume execution with the same operational posture.</p>
+<p class="wp-block-paragraph">A founder’s perspective on building with Azure:</p>
+<blockquote class="wp-block-quote has-quote-default-font-size is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">From the beginning, we knew Overcut had to operate inside real enterprise environments, not just demos or developer sandboxes. Azure gave us the building blocks to design agentic workflows that are powerful but still controlled, observable, and secure. We can focus on how agents reason and collaborate, while Azure handles identity, isolation, and scale in a way enterprises already trust.</p>
+<p><cite><strong>Yuval Hazaz, Founder and CEO, Overcut</strong></cite></p></blockquote>
+<h2 class="wp-block-heading" id="an-architecture-designed-for-controlled-autonomy">An architecture designed for controlled autonomy</h2>
+<p class="wp-block-paragraph">Overcut’s platform is built around a simple principle: autonomous agents must be powerful, but never uncontrolled. Every agent runs in an isolated, observable, and policy-driven environment. Azure enables this architecture across every layer of the system.</p>
+<h2 class="wp-block-heading" id="azure-kubernetes-service-as-the-orchestration-backbone">Azure Kubernetes Service as the orchestration backbone</h2>
+<p class="wp-block-paragraph">Overcut’s execution engine and microservices <a href="https://learn.microsoft.com/en-us/azure/aks/what-is-aks" target="_blank" rel="noreferrer noopener">run on Azure Kubernetes Service</a> (AKS). AKS provides the elasticity and resilience required to orchestrate large volumes of autonomous agent workloads.</p>
+<p class="wp-block-paragraph">With AKS, Overcut can:</p>
+<ul class="wp-block-list">
+<li class="wp-block-list-item">Scale agent execution dynamically based on demand</li>
+<li class="wp-block-list-item">Run thousands of isolated agents in parallel </li>
+<li class="wp-block-list-item">Use Azure AD Workload Identity instead of static secrets </li>
+<li class="wp-block-list-item">Avoid operational overhead associated with VM management </li>
+</ul>
+<p class="wp-block-paragraph">This enables consistent performance during high-volume workflows such as incident response, backlog processing, or large-scale refactoring.</p>
+<h2 class="wp-block-heading" id="network-isolation-with-azure-virtual-network-and-nat-gateway">Network isolation with Azure Virtual Network and NAT Gateway</h2>
+<p class="wp-block-paragraph">All Overcut components run inside <a href="https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview" target="_blank" rel="noreferrer noopener">tightly segmented Azure Virtual Networks</a>, with subnets and Network Security Groups enforcing strict traffic boundaries.</p>
+<p class="wp-block-paragraph">A managed NAT Gateway standardizes outbound traffic, helping enterprises manage allowlists and meet security policies. This network-first design aligns with the expectations of regulated and security-sensitive environments.</p>
+<h2 class="wp-block-heading" id="trusted-agent-runtimes-with-azure-container-registry">Trusted agent runtimes with Azure Container Registry</h2>
+<p class="wp-block-paragraph">Overcut uses <a href="https://learn.microsoft.com/en-us/azure/container-registry/" target="_blank" rel="noreferrer noopener">Azure Container Registry</a> to build, store, and distribute verified agent runtime images. Federated AcrPull identities allow AKS and Argo Workflows to pull images securely without storing credentials.</p>
+<p class="wp-block-paragraph">This supports rapid iteration while maintaining a tamper-resistant execution environment.</p>
+<h2 class="wp-block-heading" id="durable-orchestration-state-with-azure-database-for-postgresql">Durable orchestration state with Azure Database for PostgreSQL</h2>
+<p class="wp-block-paragraph">Workflow metadata, agent state, and execution history are stored on <a href="https://learn.microsoft.com/en-us/azure/postgresql/overview" target="_blank" rel="noreferrer noopener">Azure Database for PostgreSQL Flexible Server</a>, providing automated maintenance, high availability, regional data residency, and private network access through private endpoints.</p>
+<h2 class="wp-block-heading" id="high-performance-shared-storage-with-azure-files-premium">High-performance shared storage with Azure Files Premium</h2>
+<p class="wp-block-paragraph">Agentic workflows often involve large repositories and short-lived execution environments. Overcut uses Premium Azure Files via the CSI driver to provide low-latency shared storage across containers.</p>
+<p class="wp-block-paragraph">This enables efficient data reuse, smoother collaboration between agents, and faster execution.</p>
+<h2 class="wp-block-heading" id="event-driven-workflows-with-azure-event-hubs">Event-driven workflows with Azure Event Hubs</h2>
+<p class="wp-block-paragraph">Overcut’s internal workflow bus runs on <a href="https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-features" target="_blank" rel="noreferrer noopener">Azure Event Hubs</a> using its Kafka-compatible interface, allowing reuse of Kafka-based producers and consumers while benefiting from Azure’s elastic scaling.</p>
+<h2 class="wp-block-heading" id="private-compliant-ai-with-azure-openai-service">Private, compliant AI with Azure OpenAI Service</h2>
+<p class="wp-block-paragraph">Each Overcut workspace is backed by a dedicated <a href="https://azure.microsoft.com/en-us/products/ai-foundry/models/openai/?ef_id=_k_60c86bd8a551189cc42602bf535f8897_k_&amp;OCID=AIDcmm5edswduu_SEM__k_60c86bd8a551189cc42602bf535f8897_k_&amp;msclkid=60c86bd8a551189cc42602bf535f8897" target="_blank" rel="noreferrer noopener">Azure OpenAI</a> deployment scoped to a specific region.</p>
+<p class="wp-block-paragraph">This helps keep customer data within regional boundaries, delivers predictable low-latency inference, and supports enterprise compliance requirements. Azure OpenAI provides the reasoning layer behind Overcut’s autonomous agents.</p>
+<h2 class="wp-block-heading" id="a-modern-front-end-delivered-through-azure-static-web-apps">A modern front-end delivered through Azure Static Web Apps</h2>
+<p class="wp-block-paragraph">Overcut’s client application runs on <a href="https://learn.microsoft.com/en-us/azure/static-web-apps/overview" target="_blank" rel="noreferrer noopener">Azure Static Web Apps</a> and Azure DNS, with CI pipelines powered by GitHub Actions, enabling fast global delivery, automatic SSL, and zero-downtime releases.</p>
+<h2 class="wp-block-heading" id="why-it-matters-for-enterprise-software-teams">Why it matters for enterprise software teams</h2>
+<p class="wp-block-paragraph">Agentic automation can drive meaningful gains in velocity and quality, but only when it can be governed and trusted. Overcut’s Azure-native architecture is designed to support enterprise adoption with:</p>
+<ul class="wp-block-list">
+<li class="wp-block-list-item">End-to-end SDLC workflows, not isolated AI features </li>
+<li class="wp-block-list-item">Isolated execution environments for every agent </li>
+<li class="wp-block-list-item">Scalable orchestration across thousands of parallel workflows </li>
+<li class="wp-block-list-item">Identity-led security and compliance by default </li>
+<li class="wp-block-list-item">Flexibility for cloud and hybrid environments </li>
+</ul>
+<h2 class="wp-block-heading" id="building-the-next-generation-of-sdlc-platforms-on-azure">Building the next generation of SDLC platforms on Azure</h2>
+<p class="wp-block-paragraph">Overcut represents a shift in how enterprises approach software delivery. Instead of stitching together scripts and point solutions, teams can define reusable, auditable workflows that move work from ticket to production with confidence.</p>
+<p class="wp-block-paragraph">By building on Azure, Overcut combines autonomous intelligence with enterprise-grade infrastructure, security, and global scale. The result is a platform that helps organizations move faster without losing control, and adopt AI in their SDLC in a way that is practical, compliant, and production-ready.</p>
+<p class="wp-block-paragraph">As part of Microsoft for Startups, Overcut is proud to build alongside a growing ecosystem of companies using Azure to redefine how work gets done.</p>
+<p class="wp-block-paragraph">For founders building AI-driven platforms or enterprise automation solutions, Microsoft for Startups offers the tools, infrastructure, and support needed to scale with confidence.</p>
+<p class="wp-block-paragraph"><strong>Get ready to <a href="https://www.microsoft.com/en-us/startups?wt.mc_id=overcut_blog_blog_mfsmktg">build fast, scale smart, and sell more with Microsoft for Startups</a></strong>.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/startups/blog/how-overcut-builds-secure-enterprise%e2%80%91ready-agentic-workflows-on-azure/">How Overcut builds secure, enterprise‑ready agentic workflows on Azure</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Chart your AI and agent strategy with Microsoft Marketplace</title>
+		<link>https://azure.microsoft.com/en-us/blog/design-your-ai-and-agent-strategy-with-microsoft-marketplace/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Thu, 15 Jan 2026 16:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>A new category of organization is emerging that embeds AI across every layer of their operations—accelerating delivery, scaling efficiently, and unlocking new business potential.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/design-your-ai-and-agent-strategy-with-microsoft-marketplace/">Chart your AI and agent strategy with Microsoft Marketplace</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph">A new category of organization is emerging that embeds AI across every layer of their operations—accelerating delivery, scaling efficiently, and unlocking new business potential. These companies are leading <a href="https://info.microsoft.com/ww-landing-becoming-frontier-ai-transformation-guide.html?lcid=EN-US" target="_blank" rel="noreferrer noopener">Frontier Firm transformation</a>, not simply adopting AI but rebuilding around it to set the pace for the next decade of innovation. Successfully adopting AI requires choosing the right strategy with tradeoffs between time-to-market and time-to-value. There is no one-size-fits-all approach—some organizations will build from scratch, buy off-the-shelf, or choose a hybrid option of custom components with ready-made tools.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://marketplace.microsoft.com/en-us/home" target="_blank" rel="noreferrer noopener">Find cloud solutions with Microsoft Marketplace</a></div>
+</div>
+<p class="wp-block-paragraph">Regardless of approach, <a href="https://marketplace.microsoft.com/en-us/home" target="_blank" rel="noreferrer noopener">Microsoft Marketplace</a>—with the largest catalog of AI apps and agents in the industry—is the primary destination for organizations adopting AI quickly and responsibly. Thousands of pre-vetted solutions are available from Microsoft partners that seamlessly integrate with your existing Microsoft stack for faster time-to-value.</p>
+<p class="wp-block-paragraph">Marketplace has a single catalog that meets you where you are. Solutions can be contextually surfaced within the products employees use every day—like <a href="https://support.microsoft.com/en-us/topic/get-started-with-agents-in-microsoft-365-copilot-943e563d-602d-40fa-bdd1-dbc83f582466" target="_blank" rel="noreferrer noopener">agents in Microsoft 365 Copilot</a> and <a href="https://azure.microsoft.com/en-us/products/ai-foundry/models/?msockid=1c424d43ffa569650cfd5b7afee668a6" target="_blank" rel="noreferrer noopener">models in Microsoft Foundry</a>. Additionally, with capabilities that help you balance agility and oversight, Marketplace is accelerating how organizations move from concept to production while prioritizing cloud cost and optimizing performance.</p>
+<h2 class="wp-block-heading" id="build-custom-ai-applications-with-models-and-apps-from-marketplace">Build custom&nbsp;AI applications&nbsp;with models&nbsp;and apps&nbsp;from Marketplace</h2>
+<p class="wp-block-paragraph">Microsoft Marketplace provides access to more than 11,000 prepackaged models, as well as over 4,000 AI apps and agents, to help you build a custom AI solution. Whether you&#8217;re doing pro-code work with programming languages, frameworks, and APIs or a low-code method with pre-built components and minimal coding, Marketplace and Microsoft products support your development.</p>
+<p class="wp-block-paragraph">Pro-code builds&nbsp;give you complete control with&nbsp;custom logic, custom data handling, and governance by design.&nbsp;You&nbsp;can&nbsp;also own your IP, which can be essential in industries like financial services or advanced manufacturing.</p>
+<p class="wp-block-paragraph">Marketplace provides access to thousands of models, including leading models from Anthropic, Cohere, Meta, OpenAI, and NVIDIA, that can ground custom agents with high-quality building blocks, dramatically reducing development time while preserving full ownership of logic and data. Prepackaged models available through Marketplace can accelerate building your solution with faster deployment because teams don&#8217;t have to build their stack. You can set up a specialized graphics processing unit (GPU) server, install drivers and AI runtimes, find and download the right models, and fine tune for compatibility and performance. Models are accessible in the Marketplace storefront as well as in the Azure portal and <a href="https://azure.microsoft.com/en-us/products/ai-foundry/" target="_blank" rel="noreferrer noopener">Microsoft Foundry</a>, so teams can do what they need in the flow of work and deploy models securely in their Azure environment.</p>
+<figure class="wp-block-msx-ump-embed wp-block-msx-ump-embed">
+<div class="wp-block-embed__wrapper">
+<p>			const currentTheme =<br />
+				localStorage.getItem(&#8216;msxcmCurrentTheme&#8217;) ||<br />
+				(window.matchMedia(&#8216;(prefers-color-scheme: dark)&#8217;).matches ? &#8216;dark&#8217; : &#8216;light&#8217;);</p>
+<p>			// Modify player theme based on localStorage value.<br />
+			let options = {&#8220;autoplay&#8221;:false,&#8221;hideControls&#8221;:null,&#8221;language&#8221;:&#8221;en-us&#8221;,&#8221;loop&#8221;:false,&#8221;partnerName&#8221;:&#8221;cloud-blogs&#8221;,&#8221;poster&#8221;:&#8221;https:\/\/azure.microsoft.com\/en-us\/blog\/wp-content\/uploads\/2026\/01\/Screenshot-2026-01-12-123116.png&#8221;,&#8221;title&#8221;:&#8221;&#8221;,&#8221;sources&#8221;:[{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/849800-HowtodeployamodelthroughMicrosoftFoundry-0x1080-6439k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;HQ&#8221;},{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/849800-HowtodeployamodelthroughMicrosoftFoundry-0x720-3266k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;HD&#8221;},{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/849800-HowtodeployamodelthroughMicrosoftFoundry-0x540-2160k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;SD&#8221;},{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/849800-HowtodeployamodelthroughMicrosoftFoundry-0x360-958k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;LO&#8221;}]};</p>
+<p>			if (currentTheme) {<br />
+				options.playButtonTheme = currentTheme;<br />
+			}</p>
+<p>			document.addEventListener(&#8216;DOMContentLoaded&#8217;, () =&gt; {<br />
+				ump(&#8220;ump-69690fc1e1c88&#8221;, options);<br />
+			});</p></div>
+</figure>
+<p class="wp-block-paragraph">Alternatively, low-code builds can be done quickly and benefit from tight platform integration and standardization. As your organization seeks to maximize impact with <a href="https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/?msockid=1c424d43ffa569650cfd5b7afee668a6&amp;form=MY02PK" target="_blank" rel="noreferrer noopener">Microsoft Copilot</a>, team members can use <a href="https://www.microsoft.com/en-us/microsoft-365-copilot/microsoft-copilot-studio/?msockid=3a06df49bfce66741dbfcd48be526714" target="_blank" rel="noreferrer noopener">Microsoft Copilot Studio</a> to design, extend, and govern custom AI copilots with responses securely grounded in your company&#8217;s data. With Copilot Studio, you can build with a low-code platform using models from <a href="https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/anthropic-joins-the-multi-model-lineup-in-microsoft-copilot-studio/?msockid=3a06df49bfce66741dbfcd48be526714" target="_blank" rel="noreferrer noopener">Anthropic and OpenAI</a> to create agents that support orchestration, chat, and deep reasoning.</p>
+<h2 class="wp-block-heading" id="buy-ready-made-solutions-through-marketplace">Buy ready-made solutions through Marketplace&nbsp;</h2>
+<p class="wp-block-paragraph">Buying your AI application or agent becomes the pragmatic choice when the solution you need already exists with proven value and capabilities. For many organizations, buying is the fastest path to production—especially if resourcing constraints make custom builds unrealistic.</p>
+<p class="wp-block-paragraph">Microsoft is helping organizations in the shift to agentic AI whether you&#8217;re looking for singular agents that integrate into Microsoft 365 Copilot or fully autonomous multi-agent systems. Marketplace, as an extension of the Microsoft Cloud, gives you confidence in selecting AI apps and agents from discovery through deployment.</p>
+<p class="wp-block-paragraph">Filter by product, category, or industry <a href="https://marketplace.microsoft.com/en-us/home" target="_blank" rel="noreferrer noopener">in the storefront</a> to find the right solution for your specific needs. Then, Marketplace supports try-before-you-buy with trials or proof-of-concepts within your Microsoft environment so you can ensure the solution is right for your business.</p>
+<p class="wp-block-paragraph">Once you&#8217;ve made your decision, Marketplace offerings align to your existing Microsoft investments, so there is seamless provisioning for administrators in a familiar and trusted experience, whether it&#8217;s a SaaS application in Azure or an agent in Microsoft 365 Copilot. In addition, if your organization has an <a href="https://go.microsoft.com/fwlink/?linkid=2313441&amp;clcid=0x409&amp;culture=en-us&amp;country=us" target="_blank" rel="noreferrer noopener">Azure consumption commitment</a>, eligible solutions count toward your contract—dollar-for-dollar, no limit.</p>
+<h2 class="wp-block-heading" id="customize-your-ai-strategy-a-blended-approach">Customize your&nbsp;AI strategy: a blended approach</h2>
+<p class="wp-block-paragraph">Many organizations will land somewhere in the middle of building from scratch and buying a finished AI application. A blended strategy allows you to extend partner solutions with your own IP, customize layers that drive differentiation, and leverage pre-built components to reduce engineering effort. </p>
+<p class="wp-block-paragraph">For example, a common scenario in the financial services industry is modernizing fraud and anti-money laundering detection systems that identify suspicious transactions or spot unusual customer behavior. Rebuilding these systems requires large rules engines and manual effort which can generate high false-positive rates and compliance fatigue.</p>
+<p class="wp-block-paragraph">With Marketplace, firms can deploy pre-built fraud and machine learning (ML) models and risk-scoring engines with compliant APIs in minutes—all running inside their Azure tenant using Managed Identity, so sensitive data stays secure. Once deployed, teams can immediately begin blending the models with their existing workflows, data pipelines, and case management systems. Instead of recertifying every new model or scenario, organizations can test, compare, and iterate rapidly without reopening full compliance reviews each time. This allows them to improve ML and fraud detection at a fraction of the cost and time required to rebuild systems internally, accelerating their journey to become Frontier.</p>
+<h2 class="wp-block-heading" id="start-discovering-with-microsoft-marketplace">Start discovering with Microsoft Marketplace</h2>
+<p class="wp-block-paragraph">As your organization moves through Frontier Firm transformation, Microsoft Marketplace provides a unified, governed, and trusted ecosystem to innovate, while streamlining discovery, purchase, and deployment. A growing catalog of AI apps, agents, and models is available in the storefront and contextually surfaced in the Microsoft products you use every day. Whether you are building bespoke agents, deploying proven partner solutions, or blending both approaches, Marketplace helps AI practitioners and technology leaders focus on delivering measurable business impact at scale.</p>
+<ul class="wp-block-list">
+<li class="wp-block-list-item"><a href="https://marketplace.microsoft.com/en-us/home" target="_blank" rel="noreferrer noopener">Start searching</a>&nbsp;the&nbsp;Marketplace&nbsp;catalog</li>
+<li class="wp-block-list-item"><a href="https://www.microsoft.com/en-us/marketplace" target="_blank" rel="noreferrer noopener">Explore Marketplace benefits</a> with access to demos, case studies, and guides</li>
+<li class="wp-block-list-item"><a href="https://techcommunity.microsoft.com/event/AzureEvents/chart-your-ai-app-and-agent-strategy-with-microsoft-marketplace/4473304" target="_blank" rel="noreferrer noopener">Watch the webinar</a>&nbsp;on “Charting your agent strategy with Marketplace”<a id="_msocom_1"></a></li>
+</ul>
+<aside class="cta-block cta-block--align-left cta-block--has-image wp-block-msx-cta" data-bi-an="CTA Block">
+<div class="cta-block__content">
+<div class="cta-block__image-container">
+				<img decoding="async" loading="lazy" width="1024" height="575" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2025/12/Azure_Blog_Abstract-05_1260x708-1024x575.jpg" class="cta-block__image" alt="Abstract shapes with blue, purple, and orange colors." />			</div>
+<div class="cta-block__body">
+<h2 class="cta-block__headline">Discover cloud-based solutions with Microsoft Marketplace</h2>
+<p class="cta-block__text">Your trusted source for cloud solutions, AI apps, and agents. Check out our featured solutions, featured industries, and customer stories.</p>
+<div class="cta-block__actions">
+					<a href="https://marketplace.microsoft.com/en-us/home" class="btn cta-block__link btn-link" target="_blank"><br />
+						See all products here					</a>
+				</div>
+</p></div>
+</p></div>
+</aside>
+<p class="wp-block-paragraph">
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/design-your-ai-and-agent-strategy-with-microsoft-marketplace/">Chart your AI and agent strategy with Microsoft Marketplace</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Introducing Microsoft innovations and programs to support AI-powered teaching and learning</title>
+		<link>https://www.microsoft.com/en-us/education/blog/2026/01/introducing-microsoft-innovations-and-programs-to-support-ai-powered-teaching-and-learning/</link>
+		
+		<dc:creator><![CDATA[ceprodblogsupp]]></dc:creator>
+		<pubDate>Thu, 15 Jan 2026 16:00:00 +0000</pubDate>
+				<guid isPermaLink="false"></guid>
+
+					<description><![CDATA[<p>Announcing Microsoft Elevate for Educators—helping connect educators with community, professional development, and AI tools to transform teaching.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/education/blog/2026/01/introducing-microsoft-innovations-and-programs-to-support-ai-powered-teaching-and-learning/">Introducing Microsoft innovations and programs to support AI-powered teaching and learning</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<aside id="accordion-713c64c6-5287-4f7e-841a-e8d3619761c3" class="table-of-contents-block accordion pb-0" data-bi-aN="table-of-contents">
+	<button class="btn btn-collapse mb-0 display-flex justify-content-between w-100" type="button" data-mount="collapse" data-target="#accordion-collapse-713c64c6-5287-4f7e-841a-e8d3619761c3" aria-expanded="true" aria-controls="accordion-collapse-713c64c6-5287-4f7e-841a-e8d3619761c3"><br />
+		<span class="table-of-contents-block__label subtitle">In this article</span><br />
+		<span class="table-of-contents-block__current mr-4 text-gray-600 font-weight-normal" aria-hidden="true"></span></p>
+<p>	</button></p>
+<div id="accordion-collapse-713c64c6-5287-4f7e-841a-e8d3619761c3" class="table-of-contents-block__collapse-wrapper collapse show" data-parent="#accordion-713c64c6-5287-4f7e-841a-e8d3619761c3">
+<div class="accordion-body p-0">
+<ol class="table-of-contents-block__list">
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#introducing-microsoft-elevate-for-educators">Introducing   Microsoft Elevate for Educators   </a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#ai-tools-designed-for-education">AI tools designed for education   </a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#trusted-resources-for-education-leaders">Trusted resources for education leaders   </a></li>
+<li class="table-of-contents-block__list-item"><a class="table-of-contents-block__list-item-link" href="#join-us-in-shaping-the-future-of-education-together">Join us in shaping the future of education together</a></li>
+</ol></div>
+</p></div>
+<p>	<span class="table-of-contents-block__progress-bar"></span><br />
+</aside>
+<p><em>Empowering education systems, educators, and   students to thrive in the   AI-era.</em></p>
+<p>Classrooms are places of possibility where curiosity meets knowledge, and potential becomes reality. At Microsoft, we’ve supported education systems, leaders, educators, and students for over 50 years, and remain dedicated to this mission as education is reimagined in the age of AI. Trustworthy AI, combined with practical skills for educators, can amplify teacher expertise making instruction more responsive, freeing time for human connection, and ensuring every learner can actively participate in the opportunities of this new era.</p>
+<p>Today we’re excited to advance <a href="https://news.microsoft.com/source/?p=23346" target="_blank" rel="noreferrer noopener">our offerings</a>, bringing together secure, education-specific technology, supported by skill‑building programs to empower every school, educator, and student to thrive with confidence in an AI‑powered future. We’re announcing <strong><a href="https://aka.ms/MicrosoftElevateforEducators" target="_blank" rel="noreferrer noopener">Microsoft Elevate for Educators</a></strong>, a program connecting educators with community, professional development, and AI tools to transform teaching. In addition, we’ve launched new AI-powered tools purpose-built for education, including <strong>Teach in the Microsoft 365 Copilot app</strong> to streamline lesson preparation. For educators that have Copilot+ PCs,<strong> Microsoft Learning Zone</strong> can provide rich, dynamic interactive experiences using on-device intelligence to engage students better.</p>
+<p>The new <strong>Study and Learn Agent</strong> provides students with an AI-powered learning companion to understand concepts and practice skills. We’re also <strong>offering</strong> <strong>higher education students free 12-month access to Microsoft 365 Premium and LinkedIn Premium Career</strong>, supporting them from classroom learning to career readiness. These offerings are designed specifically for schools to help build capacity, develop essential skills, and create more engaging teaching and learning experiences.</p>
+<aside class="cta-block cta-block--align-right cta-block--has-image wp-block-msx-cta" data-bi-an="CTA Block">
+<div class="cta-block__content">
+<div class="cta-block__image-container">
+				<img decoding="async" loading="lazy" width="600" height="600" src="https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2024/05/CLO22-HybridWork-054-crop-600.jpg" class="cta-block__image" alt="School leader in an office." />			</div>
+<div class="cta-block__body">
+<h2 class="cta-block__headline">AI insights for education</h2>
+<p class="cta-block__text">AI can help students, educators, and institutions succeed—academically, operationally, and innovatively. Get resources to help build your AI adoption strategy.</p>
+<div class="cta-block__actions">
+					<a href="https://info.microsoft.com/ww-landing-Education-Stay-Informed.html?lcid=en-us" class="btn cta-block__link btn-light" target="_blank"><br />
+						Sign up to stay informed					</a>
+				</div>
+</p></div>
+</p></div>
+</aside>
+<h2 class="wp-block-heading" id="introducing-microsoft-elevate-for-educators">Introducing   Microsoft Elevate for Educators   </h2>
+<p>The Microsoft Elevate for Educators   program   is part of the   <a href="https://blogs.microsoft.com/on-the-issues/2025/07/09/elevate/" target="_blank" rel="noreferrer noopener">company’s broader Microsoft Elevate commitment</a>   to   help   schools   and educators build skills,   expand   opportunities,   and ensure everyone   benefits   from   AI. Through Microsoft Elevate, Microsoft aims to help more than   20 million people   gain in-demand AI skilling credentials in the next two years and advance AI education and workforce readiness globally.      </p>
+<p>The Microsoft Elevate for Educators program equips educators and school leaders with access to one of the world’s largest and most connected peer educator networks, offers free professional development resources and access to in-demand credentials to confidently integrate AI into the classroom. Microsoft Elevate for Educators is available today and includes:</p>
+<ul class="wp-block-list">
+<li><strong>New global communities for K-12 educators and schools</strong>. Educators and schools worldwide face the challenge of integrating AI in ways that truly benefit every student. In response, Microsoft is launching significant updates to its global educator community to help educators strengthen skills, gain recognition, and collaborate globally on best practices in AI-powered teaching. The new Microsoft Elevate for Educators and Microsoft Elevate Schools communities build on our existing global community and now offer year-round membership, expanded training opportunities and resources, and a progressive achievement system for educators to advance as they learn. For the first time, school districts, systems, and ministries can gain special recognition for supporting educators’ professional growth and demonstrating measurable impact in classrooms and across education systems.</li>
+<li><strong>Professional development for educators globally</strong>. Free professional development and associated credentials help educators earn recognition for demonstrated skills that can qualify for salary increases or career advancement. The <a href="https://aka.ms/AISkillsNavigator_EDUBlog" target="_blank" rel="noreferrer noopener">AI Skills Navigator</a> helps educators learn new skills through a suite of new self-paced courses, live sessions, and AI-powered simulations available in more than 13 languages. Also launching during Bett UK 2026, Microsoft is providing educators with a new <a href="https://aka.ms/AIinSpecialEd" target="_blank" rel="noreferrer noopener">AI in Special Education</a> course to help enhance and customize student learning.</li>
+<li><strong>Industry-recognized credentials for educators</strong>. Available at no cost, the new Microsoft Elevate for Educators Credential, developed in partnership with ISTE+ASCD and aligned to the AI Literacy Framework, helps educators gain confidence and expertise in integrating AI into their teaching and learning. Educators worldwide will also have access to study materials for other Microsoft certifications, including a new Microsoft certification in Instructional Technology which will be made available to educators in the coming months.</li>
+</ul>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-width wp-block-button__width-50 is-style-chevron-right"><a class="wp-block-button__link wp-element-button" href="https://aka.ms/MicrosoftElevateforEducators" target="_blank" rel="noreferrer noopener">Discover the Microsoft Elevate for Educators program</a></div>
+</div>
+<p>In higher education, we continue to partner with colleges and universities to integrate AI into classrooms, empower faculty, and equip students with future-ready skills. Through AI Skills Navigator, we support the entire campus ecosystem. Microsoft Learn for Educators and AI Bootcamps support faculty with ready-to-use Microsoft Official Courseware, making it easier to teach, learn, and apply AI responsibly. And our Microsoft Student Ambassadors program nurtures a vibrant student body and accelerates learning through skilling events, AI adoption, and credentials. Explore more with <a href="https://aka.ms/SkillingHigherEdBlog" target="_blank" rel="noreferrer noopener">The Skills Hub Blog</a>.</p>
+<h2 class="wp-block-heading" id="ai-tools-designed-for-education">AI tools designed for education   </h2>
+<aside class="wp-block-msx-kicker-container">
+<div class="wp-block-msx-kicker wp-block-msx-kicker--align-right" data-bi-an="Kicker Right">
+<p class="wp-block-msx-kicker__title">Microsoft 365 copilot in education</p>
+<p>		<a class="wp-block-msx-kicker__cta btn btn-link" href="https://www.microsoft.com/en-us/education/products/copilot-in-education" target="_blank"><br />
+			<span>Explore more</span> <span class="glyph-append glyph-append-xsmall wp-block-msx-kicker__glyph glyph-append-go"></span><br />
+		</a>
+	</div>
+</aside>
+<p>AI can be a powerful complement to educator expertise. Many of our education tools are available at no cost for Microsoft 365 Education customers such as Teach and the Study and Learn Agent and can help educators save time, simplify planning, and engage students. Additionally, educators, staff, and students can advance their AI journey with a deeply integrated experience and the latest innovations through an <a href="https://www.microsoft.com/en-us/education/blog/2025/10/designing-microsoft-365-copilot-to-empower-educators-students-and-staff/" target="_blank" rel="noreferrer noopener">academic offering of Microsoft 365 Copilot</a>.</p>
+<p>To provide leaders with guidance on responsible and effective AI adoption, we’re sharing a new IDC White Paper, sponsored by Microsoft, <a href="https://aka.ms/IDCWhitepaper-AIinK12" target="_blank" rel="noreferrer noopener">A Blueprint for AI-Ready Schools: Strategies from the Front Lines of K-12 Education</a>.<sup>1</sup> It highlights lessons learned from early adopters, such as Brisbane Catholic Education in Australia, Broward County Schools in the United States, and Coquitlam School District in Canada, and outlines opportunities for integrating AI into schools.</p>
+<h3 class="wp-block-heading" id="teach-your-ai-assistant-for-instruction-and-more">Teach: Your AI assistant for   instruction   and more   </h3>
+<figure class="wp-block-msx-ump-embed wp-block-msx-ump-embed">
+<div class="wp-block-embed__wrapper">
+<p>			const currentTheme =<br />
+				localStorage.getItem(&#8216;msxcmCurrentTheme&#8217;) ||<br />
+				(window.matchMedia(&#8216;(prefers-color-scheme: dark)&#8217;).matches ? &#8216;dark&#8217; : &#8216;light&#8217;);</p>
+<p>			// Modify player theme based on localStorage value.<br />
+			let options = {&#8220;autoplay&#8221;:false,&#8221;hideControls&#8221;:null,&#8221;language&#8221;:&#8221;en-us&#8221;,&#8221;loop&#8221;:false,&#8221;partnerName&#8221;:&#8221;cloud-blogs&#8221;,&#8221;poster&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/image\/microsoftcorp\/TeachInM365CopilotApp_tbmnl_en-us?wid=1280&#8243;,&#8221;title&#8221;:&#8221;&#8221;,&#8221;sources&#8221;:[{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/TeachInM365CopilotApp-0x1080-6439k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;HQ&#8221;},{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/TeachInM365CopilotApp-0x720-3266k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;HD&#8221;},{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/TeachInM365CopilotApp-0x540-2160k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;SD&#8221;},{&#8220;src&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/TeachInM365CopilotApp-0x360-958k&#8221;,&#8221;type&#8221;:&#8221;video\/mp4&#8243;,&#8221;quality&#8221;:&#8221;LO&#8221;}],&#8221;ccFiles&#8221;:[{&#8220;url&#8221;:&#8221;https:\/\/www.microsoft.com\/en-us\/education\/blog\/wp-json\/msxcm\/v1\/get-captions?url=https%3A%2F%2Fwww.microsoft.com%2Fcontent%2Fdam%2Fmicrosoft%2Fbade%2Fvideos%2Fproducts-and-services%2Fen-us%2Findustry%2Fteachinm365copilotapp%2FTeachInM365CopilotApp_cc_en-us.ttml&#8221;,&#8221;locale&#8221;:&#8221;en-us&#8221;,&#8221;ccType&#8221;:&#8221;TTML&#8221;}],&#8221;downloadableFiles&#8221;:[{&#8220;url&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/TeachInM365CopilotApp_transcript_en-us&#8221;,&#8221;locale&#8221;:&#8221;en-us&#8221;,&#8221;mediaType&#8221;:&#8221;transcript&#8221;},{&#8220;url&#8221;:&#8221;https:\/\/cdn-dynmedia-1.microsoft.com\/is\/content\/microsoftcorp\/TeachInM365CopilotApp_audio_en-us&#8221;,&#8221;locale&#8221;:&#8221;en-us&#8221;,&#8221;mediaType&#8221;:&#8221;audio&#8221;}]};</p>
+<p>			if (currentTheme) {<br />
+				options.playButtonTheme = currentTheme;<br />
+			}</p>
+<p>			document.addEventListener(&#8216;DOMContentLoaded&#8217;, () =&gt; {<br />
+				ump(&#8220;ump-696918bddd588&#8221;, options);<br />
+			});</p></div>
+</figure>
+<p>Now available in the Microsoft 365 Copilot app, Teach helps streamline class preparation with intuitive, customizable features including lesson plan creation, quiz, rubric development, and adapting materials to different reading levels. With Teach, you can quickly generate lesson plans aligned to relevant standards, modify content for diverse learners, and adjust difficulty levels with simple prompts. Available at no additional cost for education customers, Teach helps you save time and stay focused on your students’ success.</p>
+<h3 class="wp-block-heading" id="microsoft-learning-zone-bringing-the-power-of-copilot-pcs-to-education">Microsoft Learning Zone: Bringing the power of Copilot+ PCs to education</h3>
+<figure data-wp-context="{&quot;imageId&quot;:&quot;696918bddebb3&quot;}" data-wp-interactive="core/image" class="wp-block-image size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on-async--click="actions.showLightbox" data-wp-on-async--load="callbacks.setButtonStyles" data-wp-on-async-window--resize="callbacks.setButtonStyles" src="https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/01/learning-zone-nobel-peace-center-lessons-1024x423.webp" alt="Screenshot of the Microsoft Learning Zone app&rsquo;s section with content from the&nbsp;Nobel Peace Center." class="wp-image-10139 webp-format" data-orig-src="https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/01/learning-zone-nobel-peace-center-lessons-1024x423.webp"><button class="lightbox-trigger" type="button" aria-label="Enlarge" data-wp-init="callbacks.initTriggerButton" data-wp-on-async--click="actions.showLightbox" data-wp-style--right="state.imageButtonRight" data-wp-style--top="state.imageButtonTop"></p>
+<p>		</button><figcaption class="wp-element-caption">Enhance global citizenship awareness    with    Microsoft Learning Zone.</figcaption></figure>
+<p>Copilot+ PCs are Microsoft’s most advanced laptops yet, combining the power of next-generation hardware with on-device AI and deep Windows integration. <a href="https://learningzone.microsoft.com/" target="_blank" rel="noreferrer noopener">Microsoft Learning Zone</a> is an AI-powered Windows app designed to use on-device intelligence on <a href="https://www.microsoft.com/en-us/windows/learning-center/copilot-plus-pcs-back-to-school-companions" target="_blank" rel="noreferrer noopener">Copilot+ PCs to deliver real educational value</a>. With this new Copilot+ PC app, educators can quickly create, share, and track personalized and interactive learning activities right from their device, instantly boosting student engagement. Students can engage with these activities on any Windows 11 PC to receive immediate feedback and personalized coaching. Microsoft Learning Zone has earned the <a href="https://learningzone.microsoft.com/" target="_blank" rel="noreferrer noopener">ISTE Seal of Alignment</a> for learning design, usability, and research-backed teaching practices.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-width wp-block-button__width-50 is-style-chevron-right"><a class="wp-block-button__link wp-element-button" href="https://learningzone.microsoft.com/" target="_blank" rel="noreferrer noopener">Design interactive lessons with Microsoft Learning Zone</a></div>
+</div>
+<p>The app draws on trusted content partners, including NASA, OpenStax, PBS NewsHour, the Nobel Peace Center, World Wildlife Fund, Figma, and <a href="https://education.minecraft.net/en-us">Minecraft Education</a>—to support high-quality learning experiences. New content additions include the Nobel Peace Center lesson collection, which explores peace, justice, and human rights through stories of laureates such as Malala Yousafzai and Wangari Maathai, alongside companion activities in Minecraft Education.</p>
+<p>Educators can share Learning Zone content anywhere through <a href="https://www.microsoft.com/en-us/education/products/teams" target="_blank" rel="noreferrer noopener">Microsoft Teams</a>, with learning management system (LMS) integration expected later in 2026. It currently supports English and Spanish, with Portuguese, French, German, and additional languages planned for 2026.</p>
+<h3 class="wp-block-heading" id="study-and-learn-agent-supporting-student-growth">Study and Learn Agent: Supporting student growth</h3>
+<figure data-wp-context="{&quot;imageId&quot;:&quot;696918bddf86a&quot;}" data-wp-interactive="core/image" class="wp-block-image size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on-async--click="actions.showLightbox" data-wp-on-async--load="callbacks.setButtonStyles" data-wp-on-async-window--resize="callbacks.setButtonStyles" src="https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/01/M365-Copilot-Study-and-Learn-1024x520.webp" alt="Screenshot of the Study and Learn agent in Microsoft 365 Copilot." class="wp-image-10145 webp-format" data-orig-src="https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/01/M365-Copilot-Study-and-Learn-1024x520.webp"><button class="lightbox-trigger" type="button" aria-label="Enlarge" data-wp-init="callbacks.initTriggerButton" data-wp-on-async--click="actions.showLightbox" data-wp-style--right="state.imageButtonRight" data-wp-style--top="state.imageButtonTop"></p>
+<p>		</button><figcaption class="wp-element-caption">The Study and Learn Agent is available in Microsoft 365 Copilot.</figcaption></figure>
+<p>The Study and Learn Agent, built on learning science principles, is designed to help students ages 13 and older engage more deeply with academic concepts to develop critical and reflective thinking skills. Students can work to understand concepts, practice with adaptive exercises, explore topics through guided study, or engage with built-in activities like flashcards, matching exercises, and quizzes. Study and Learn will provide students with an AI-powered learning companion that supports their growth and independence.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-width wp-block-button__width-50 is-style-chevron-right"><a class="wp-block-button__link wp-element-button" href="https://aka.ms/MicrosoftEDUJanuary2026TC" target="_blank" rel="noreferrer noopener">Learn more about AI innovations designed for education</a></div>
+</div>
+<h3 class="wp-block-heading" id="supporting-students-in-higher-education">Supporting   students   in   higher education   </h3>
+<p>Students are already using AI-powered tools for writing, research, creativity, and career planning. For a limited time, eligible higher education students can now get <a href="https://aka.ms/M365PremiumPlusLinkedInPremium-StudentOffer" target="_blank" rel="noreferrer noopener">12 months of Microsoft 365 Premium and LinkedIn Premium Career</a>—two powerful subscriptions working together to support academic success and jump start careers. The offer is an all-in-one AI-powered plan to help students excel in every aspect of campus life, from writing research papers and organizing class notes, to creating standout presentations and applying for internships and jobs, available at no extra cost for eligible students.<sup>2</sup></p>
+<figure class="wp-block-image size-large"><img decoding="async" loading="lazy" width="1024" height="683" src="https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/01/Microsoft-Education-FY25-Photo-Library-Image-07-1920px-1024x683.jpg" alt="Lifestyle image of two people looking at a computer and smiling" class="wp-image-10196" /></figure>
+<h2 class="wp-block-heading" id="trusted-resources-for-education-leaders">Trusted resources for education leaders   </h2>
+<p>Security, trust, and accessibility are foundational in education.   We&#8217;re   proud to introduce the   <a href="https://aka.ms/edusectoolkit" target="_blank" rel="noreferrer noopener">Microsoft Education Security Toolkit</a>,   a comprehensive resource designed to help education institutions simplify and strengthen their cybersecurity posture.   It   provides   practical guidance for education leaders on everything from strategic planning and compliance to implementation scenarios and real-world case studies.   </p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-width wp-block-button__width-50 is-style-chevron-right"><a class="wp-block-button__link wp-element-button" href="https://info.microsoft.com/ww-landing-microsoft-education-security-toolkit.html?lcid=EN-US" target="_blank" rel="noreferrer noopener">Read the Microsoft Education Security Toolkit</a></div>
+</div>
+<p>For organizations just getting started, the <a href="https://aka.ms/eduaitoolkit" target="_blank" rel="noreferrer noopener">Microosft Education AI Toolkit</a> offers a practical starting point. It includes real-world customer stories, guidance for responsible AI adoption, snapshots of AI usage, and a wealth of information to help you on your AI journey! <a href="https://www.microsoft.com/en/customers/search?filters=industry%3Aeducation" target="_blank" rel="noreferrer noopener">Read stories and best practices</a> from other education institutions.</p>
+<h2 class="wp-block-heading" id="join-us-in-shaping-the-future-of-education-together">Join us in shaping the future of education together</h2>
+<p>Microsoft is committed to supporting education systems, leaders, educators, and students as   learning   is reimagined in the age of AI. With tools, skilling, resources, and programs,   we aim to help you reclaim time for what matters most: inspiring students, fostering curiosity, and nurturing the next generation of thinkers, creators, and leaders.   </p>
+<p>Heading to Bett UK 2026 from January 21–23, 2026? Visit Microsoft at stand SM20 to explore our latest innovations. See our full program and <a href="https://aka.ms/MicrosoftatBett" target="_blank" rel="noreferrer noopener">explore the 2026 agenda</a>.</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-a89b3969 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-width wp-block-button__width-50 is-style-chevron-right"><a class="wp-block-button__link wp-element-button" href="https://info.microsoft.com/ww-landing-Education-Stay-Informed.html?lcid=en-us" target="_blank" rel="noreferrer noopener">Sign up for resources to build your AI adoption strategy</a></div>
+</div>
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<p class="has-medium-font-size"><sup>1 </sup>IDC White Paper, sponsored by Microsoft, A Blueprint for AI-Ready Campuses: Strategies from the Front Lines of K-12 Education, #US54034625, December 2025.</p>
+<p class="has-medium-font-size"><sup>2</sup> With select market restrictions, <a href="https://www.microsoft.com/microsoft-365/college-student-pricing?ocid=cmmnf3oysde" target="_blank" rel="noreferrer noopener">check here for availability and details</a>.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/education/blog/2026/01/introducing-microsoft-innovations-and-programs-to-support-ai-powered-teaching-and-learning/">Introducing Microsoft innovations and programs to support AI-powered teaching and learning</a> appeared first on <a href="https://www.microsoft.com/en-us/ai/blog">Microsoft AI Blogs</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

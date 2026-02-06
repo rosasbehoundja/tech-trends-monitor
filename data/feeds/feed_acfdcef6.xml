@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>IBM Research</title>
+        <link>https://research.ibm.com/</link>
+        <description>At IBM Research, we’re inventing what’s next in AI, quantum computing, and hybrid cloud to shape the world ahead.</description>
+        <lastBuildDate>Thu, 29 Jan 2026 05:01:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>IBM Research</generator>
+        <language>en-us</language>
+        <image>
+            <title>IBM Research</title>
+            <url>https://research.ibm.com/_next/static/media/IBM-8bar-logo--h23.bf31fb20.svg</url>
+            <link>https://research.ibm.com/</link>
+        </image>
+        <copyright>IBM Research</copyright>
+        <item>
+            <title><![CDATA[A glimpse at computing’s quantum-centric future]]></title>
+            <link>https://research.ibm.com/blog/accelerating-qpus-with-gpus?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/accelerating-qpus-with-gpus</guid>
+            <pubDate>Thu, 29 Jan 2026 05:01:00 GMT</pubDate>
+            <description><![CDATA[Researchers are already combining CPUs, GPUs, and QPUs into demonstrations of quantum-centric supercomputing]]></description>
+            <category>Explainer</category>
+            <category>Hybrid Cloud HPC</category>
+            <category>Quantum</category>
+            <category>Quantum Algorithms</category>
+            <category>Quantum Error Correction &amp; Mitigation</category>
+            <category>Quantum Research</category>
+        </item>
+        <item>
+            <title><![CDATA[Exploring time crystals with quantum-centric supercomputers]]></title>
+            <link>https://research.ibm.com/blog/basq-time-crystals?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/basq-time-crystals</guid>
+            <pubDate>Wed, 28 Jan 2026 10:00:00 GMT</pubDate>
+            <description><![CDATA[Scientists are employing the most advanced IBM quantum computers alongside classical compute to model time crystals in two dimensions.]]></description>
+            <category>Quantum Network</category>
+            <category>Quantum Research</category>
+            <category>Research</category>
+        </item>
+        <item>
+            <title><![CDATA[Ponder This Challenge - February 2026 - Blot-avoiding backgammon strategy]]></title>
+            <link>https://research.ibm.com/blog/ponder-this-february-2026?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/ponder-this-february-2026</guid>
+            <pubDate>Tue, 27 Jan 2026 22:00:00 GMT</pubDate>
+            <category>Ponder This</category>
+            <category>Puzzle</category>
+        </item>
+        <item>
+            <title><![CDATA[What’s new at IBM Quantum - Q4]]></title>
+            <link>https://research.ibm.com/blog/whats-new-q4-2025?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/whats-new-q4-2025</guid>
+            <pubDate>Mon, 26 Jan 2026 13:00:00 GMT</pubDate>
+            <description><![CDATA[Explore the latest updates, releases, and resources from IBM Quantum and Qiskit.]]></description>
+            <category>News</category>
+            <category>Quantum Enablement</category>
+        </item>
+        <item>
+            <title><![CDATA[Can quantum computers model nature’s most turbulent systems?]]></title>
+            <link>https://research.ibm.com/blog/differential-equations?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/differential-equations</guid>
+            <pubDate>Fri, 23 Jan 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[New work from IBM highlights potential quantum speedups for differential equations]]></description>
+            <category>Explainer</category>
+            <category>Mathematical Sciences</category>
+            <category>Quantum Algorithms</category>
+        </item>
+        <item>
+            <title><![CDATA[Release News: Qiskit v2.3 is here!]]></title>
+            <link>https://research.ibm.com/blog/qiskit-2-3-release-summary?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/qiskit-2-3-release-summary</guid>
+            <pubDate>Thu, 22 Jan 2026 15:15:00 GMT</pubDate>
+            <description><![CDATA[Qiskit SDK v2.3 is here! Read on for the latest updates and performance improvements.]]></description>
+            <category>Qiskit</category>
+            <category>Quantum Software Updates</category>
+            <category>Release</category>
+        </item>
+        <item>
+            <title><![CDATA[Meet the IBM researchers trying to make LLMs smarter]]></title>
+            <link>https://research.ibm.com/blog/interview-with-mellea-lead-engineers?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/interview-with-mellea-lead-engineers</guid>
+            <pubDate>Wed, 21 Jan 2026 13:00:00 GMT</pubDate>
+            <description><![CDATA[The tech leads behind IBM’s new software library, Mellea, explain how it works and why giving language models explicit requirements can improve reliability.]]></description>
+            <category>AI</category>
+            <category>Q &amp; A</category>
+        </item>
+        <item>
+            <title><![CDATA[Thermonat models heat with unprecedented accuracy]]></title>
+            <link>https://research.ibm.com/blog/from-atoms-to-chips-thermonat-models-heat-with-unprecedented-accuracy?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/from-atoms-to-chips-thermonat-models-heat-with-unprecedented-accuracy</guid>
+            <pubDate>Tue, 20 Jan 2026 16:15:52 GMT</pubDate>
+            <description><![CDATA[Heating is a major obstacle for the continued development of semiconductors, but a new machine learning tool can help.]]></description>
+            <category>Hardware Technology</category>
+            <category>News</category>
+            <category>Physical Sciences</category>
+            <category>Semiconductors</category>
+        </item>
+        <item>
+            <title><![CDATA[Multi-objective optimization & the path to quantum advantage]]></title>
+            <link>https://research.ibm.com/blog/multi-objective-optimization?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/multi-objective-optimization</guid>
+            <pubDate>Wed, 14 Jan 2026 13:30:00 GMT</pubDate>
+            <description><![CDATA[Can quantum computers help organizations make better decisions? A new study from the Quantum Optimization Working Group charts the way forward.]]></description>
+            <category>Quantum Algorithms</category>
+            <category>Quantum Community</category>
+            <category>Quantum Research</category>
+            <category>Research</category>
+        </item>
+        <item>
+            <title><![CDATA[A new advance in a two-century pursuit in physics]]></title>
+            <link>https://research.ibm.com/blog/a-new-advance-in-a-two-century-pursuit-in-physics?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/a-new-advance-in-a-two-century-pursuit-in-physics</guid>
+            <pubDate>Wed, 07 Jan 2026 11:00:00 GMT</pubDate>
+            <description><![CDATA[A powerful new method for characterizing semiconductor materials finds its roots in ancient mathematics.]]></description>
+            <category>Physical Sciences</category>
+            <category>Science</category>
+            <category>Semiconductors</category>
+            <category>Technical note</category>
+        </item>
+        <item>
+            <title><![CDATA[Ponder This Challenge - January 2026 - Number splitting ]]></title>
+            <link>https://research.ibm.com/blog/ponder-this-january-2026?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/ponder-this-january-2026</guid>
+            <pubDate>Mon, 29 Dec 2025 22:15:00 GMT</pubDate>
+            <category>Ponder This</category>
+            <category>Puzzle</category>
+        </item>
+        <item>
+            <title><![CDATA[How community shaped IBM Quantum Developer Conference 2025]]></title>
+            <link>https://research.ibm.com/blog/community-qdc-2025?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/community-qdc-2025</guid>
+            <pubDate>Wed, 17 Dec 2025 15:00:00 GMT</pubDate>
+            <description><![CDATA[Centering on the theme of "Quantum Advantage Together," QDC[25] was defined by a community working to build the future of quantum computing.]]></description>
+            <category>News</category>
+            <category>Quantum Community</category>
+        </item>
+        <item>
+            <title><![CDATA[Benchmark-to-benchmark comparisons made easier]]></title>
+            <link>https://research.ibm.com/blog/documentation-for-LLM-benchmarks?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/documentation-for-LLM-benchmarks</guid>
+            <pubDate>Tue, 16 Dec 2025 16:00:00 GMT</pubDate>
+            <description><![CDATA[IBM and University of Notre Dame are open-sourcing a template and automation tool for creating LLM benchmark cards at scale.]]></description>
+            <category>AI</category>
+            <category>Fairness, Accountability, Transparency</category>
+            <category>Generative AI</category>
+            <category>Release</category>
+            <category>Trustworthy AI</category>
+        </item>
+        <item>
+            <title><![CDATA[Boost your tools: Introducing ToolOps, the tool lifecycle extension in ALTK]]></title>
+            <link>https://research.ibm.com/blog/toolops-altk-agents-tools?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/toolops-altk-agents-tools</guid>
+            <pubDate>Thu, 11 Dec 2025 14:00:00 GMT</pubDate>
+            <category>AI</category>
+            <category>Technical note</category>
+        </item>
+        <item>
+            <title><![CDATA[IBM Granite is ranked world's most transparent model]]></title>
+            <link>https://research.ibm.com/blog/ibm-granite-tops-stanfords-list-as-the-worlds-most-transparent-model?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/ibm-granite-tops-stanfords-list-as-the-worlds-most-transparent-model</guid>
+            <pubDate>Tue, 09 Dec 2025 17:45:00 GMT</pubDate>
+            <description><![CDATA[The Stanford University Foundation Model Transparency Index has ranked IBM Granite number one this year — with the highest score in the history of the index.]]></description>
+            <category>AI</category>
+            <category>AI Transparency</category>
+            <category>Granite</category>
+            <category>News</category>
+            <category>Open Source</category>
+        </item>
+        <item>
+            <title><![CDATA[Teams of agents can take the headaches — and potential costs — out of finding IT bugs]]></title>
+            <link>https://research.ibm.com/blog/project-alice-software-bugs-agents?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/project-alice-software-bugs-agents</guid>
+            <pubDate>Mon, 08 Dec 2025 15:15:00 GMT</pubDate>
+            <description><![CDATA[IBM Research’s Project ALICE is a new experimental multi-agent system that can help engineers speed up the time it takes to locate and quash software bugs. ]]></description>
+            <category>AI</category>
+            <category>Release</category>
+        </item>
+        <item>
+            <title><![CDATA[IBM’s software engineering agent tops leaderboard for Java]]></title>
+            <link>https://research.ibm.com/blog/ibm-software-engineering-agent-tops-the-multi-swe-bench-leaderboard-for-java?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/ibm-software-engineering-agent-tops-the-multi-swe-bench-leaderboard-for-java</guid>
+            <pubDate>Mon, 08 Dec 2025 13:00:00 GMT</pubDate>
+            <description><![CDATA[iSWE-Agent entries, one using a single run with a frontier model and one using inference scaling with open models, earned the top spots on Multi-SWE-Bench.]]></description>
+            <category>AI</category>
+            <category>AI for Code</category>
+            <category>News</category>
+        </item>
+        <item>
+            <title><![CDATA[Teaching LLMs how to count]]></title>
+            <link>https://research.ibm.com/blog/state-tracking-for-state-space-models?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/state-tracking-for-state-space-models</guid>
+            <pubDate>Fri, 05 Dec 2025 12:30:00 GMT</pubDate>
+            <description><![CDATA[In a spotlight poster at NeurIPS 2025, IBM researchers propose changing a popular LLM architecture to improve their logical reasoning capabilities.]]></description>
+            <category>AI</category>
+            <category>Computer Science</category>
+            <category>Generative AI</category>
+            <category>Mathematical Sciences</category>
+            <category>Natural Language Processing</category>
+            <category>Research</category>
+        </item>
+        <item>
+            <title><![CDATA[How UTokyo & IBM developed new quantum simulation algorithm]]></title>
+            <link>https://research.ibm.com/blog/utokyo-kqd-algorithm?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/utokyo-kqd-algorithm</guid>
+            <pubDate>Thu, 04 Dec 2025 15:30:00 GMT</pubDate>
+            <description><![CDATA[University of Tokyo and IBM researchers extended the capabilities of quantum computers to simulate condensed matter with smart algorithm design.]]></description>
+            <category>Case study</category>
+            <category>Quantum Algorithms</category>
+            <category>Quantum Network</category>
+        </item>
+        <item>
+            <title><![CDATA[IBM and Kaggle launch new AI leaderboards for enterprise tasks]]></title>
+            <link>https://research.ibm.com/blog/ibm-kaggle-leaderboards-enterprise-ai?utm_medium=rss&amp;utm_source=rss</link>
+            <guid isPermaLink="false">/blog/ibm-kaggle-leaderboards-enterprise-ai</guid>
+            <pubDate>Tue, 02 Dec 2025 13:00:00 GMT</pubDate>
+            <description><![CDATA[The new leaderboards, built atop benchmarks initiated by IBM Research, are designed to accelerate progress building and evaluating AI models and agents that can solve real-world enterprise issues. ]]></description>
+            <category>AI</category>
+            <category>AI for Asset Management</category>
+            <category>AI for IT</category>
+            <category>News</category>
+        </item>
+    </channel>
+</rss>

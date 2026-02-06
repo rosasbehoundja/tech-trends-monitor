@@ -32,52 +32,155 @@ def strip_html(text: str) -> str:
 def format_email_html(items: list[dict]) -> str:
     """Format items as HTML email."""
     html = """
+    <!DOCTYPE html>
     <html>
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
         <style>
-            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
-            .header { background: #2563eb; color: white; padding: 20px; text-align: center; }
-            .item { border-bottom: 1px solid #eee; padding: 15px 0; }
-            .title { font-size: 16px; font-weight: bold; margin-bottom: 5px; }
-            .title a { color: #2563eb; text-decoration: none; }
-            .meta { font-size: 12px; color: #666; margin-bottom: 8px; }
-            .summary { font-size: 14px; color: #444; }
-            .footer { margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; font-size: 12px; color: #888; text-align: center; }
+            * { margin: 0; padding: 0; box-sizing: border-box; }
+            body { 
+                font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+                line-height: 1.6;
+                color: #1a1a1a;
+                background-color: #f8f9fa;
+            }
+            .container {
+                max-width: 640px;
+                margin: 0 auto;
+                background: #ffffff;
+            }
+            .header {
+                background: #0f172a;
+                color: #ffffff;
+                padding: 40px 32px;
+                text-align: center;
+            }
+            .header h1 {
+                font-size: 24px;
+                font-weight: 700;
+                letter-spacing: -0.5px;
+                margin-bottom: 8px;
+            }
+            .header p {
+                font-size: 14px;
+                color: #94a3b8;
+                font-weight: 400;
+            }
+            .content {
+                padding: 32px;
+            }
+            .summary-bar {
+                background: #f1f5f9;
+                border-radius: 8px;
+                padding: 16px 20px;
+                margin-bottom: 24px;
+                font-size: 14px;
+                color: #475569;
+            }
+            .summary-bar strong {
+                color: #0f172a;
+            }
+            .item {
+                border-bottom: 1px solid #e2e8f0;
+                padding: 20px 0;
+            }
+            .item:last-child {
+                border-bottom: none;
+            }
+            .title {
+                font-size: 16px;
+                font-weight: 600;
+                margin-bottom: 8px;
+                line-height: 1.4;
+            }
+            .title a {
+                color: #0f172a;
+                text-decoration: none;
+            }
+            .title a:hover {
+                color: #3b82f6;
+            }
+            .meta {
+                font-size: 12px;
+                color: #64748b;
+                margin-bottom: 10px;
+                display: flex;
+                gap: 16px;
+            }
+            .meta span {
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+            }
+            .summary-text {
+                font-size: 14px;
+                color: #475569;
+                line-height: 1.6;
+            }
+            .empty-state {
+                text-align: center;
+                padding: 48px 24px;
+                color: #64748b;
+            }
+            .footer {
+                background: #f8fafc;
+                padding: 24px 32px;
+                text-align: center;
+                border-top: 1px solid #e2e8f0;
+            }
+            .footer p {
+                font-size: 12px;
+                color: #94a3b8;
+                margin: 4px 0;
+            }
         </style>
     </head>
     <body>
-        <div class="header">
-            <h1>AI Coding Agents News</h1>
-            <p>Your daily digest of AI coding assistant news</p>
-        </div>
+        <div class="container">
+            <div class="header">
+                <h1>AI Coding Agents</h1>
+                <p>Technology Watch Newsletter</p>
+            </div>
+            <div class="content">
     """
 
     if not items:
-        html += "<p style='padding: 20px;'>No new articles matching AI Coding Agents keywords today.</p>"
+        html += """
+            <div class="empty-state">
+                <p>No new articles matching AI Coding Agents keywords in the last 3 days.</p>
+            </div>
+        """
     else:
-        html += f"<p style='padding: 10px 20px;'>Found <strong>{len(items)}</strong> relevant articles:</p>"
+        html += f'<div class="summary-bar"><strong>{len(items)}</strong> relevant article{"s" if len(items) > 1 else ""} found</div>'
         for item in items:
             title = item.get("title", "No title")
             url = item.get("url", "#")
             date = item.get("date", "Unknown date")
-            summary = strip_html(item.get("summary", ""))[:300]
+            summary = strip_html(item.get("summary", ""))[:250]
             source = item.get("source", "Unknown")
 
             if date and "T" in date:
                 date = date.split("T")[0]
 
             html += f"""
-            <div class="item">
-                <div class="title"><a href="{url}">{title}</a></div>
-                <div class="meta">📅 {date} | 📰 {source}</div>
-                <div class="summary">{summary}...</div>
-            </div>
+                <div class="item">
+                    <div class="title"><a href="{url}">{title}</a></div>
+                    <div class="meta">
+                        <span>{date}</span>
+                        <span>{source}</span>
+                    </div>
+                    <div class="summary-text">{summary}...</div>
+                </div>
             """
 
     html += f"""
-        <div class="footer">
-            <p>Generated on {datetime.now().strftime('%Y-%m-%d %H:%M UTC')}</p>
-            <p>Technology Monitoring System - AI Coding Agents</p>
+            </div>
+            <div class="footer">
+                <p>Generated on {datetime.now().strftime('%B %d, %Y at %H:%M UTC')}</p>
+                <p>AI Coding Agents Monitoring System</p>
+            </div>
         </div>
     </body>
     </html>

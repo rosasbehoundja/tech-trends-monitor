@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>aifeed.dev - AI &amp; Tech Links Feed</title>
+    <link>https://aifeed.dev/</link>
+    <description>Curated AI and tech links. Latest news on artificial intelligence, machine learning and LLMs.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 06 Feb 2026 15:33:39 +0000</lastBuildDate>
+    <ttl>10</ttl>
+    <atom:link href="https://aifeed.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Orchestrate teams of Claude Code sessions</title>
+      <link>https://aifeed.dev/p/orchestrate-teams-of-claude-code-sessions</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/orchestrate-teams-of-claude-code-sessions</guid>
+      <description>Coordinate multiple Claude Code instances working together as a team, with shared tasks, inter-agent messaging, and centralized management.</description>
+      <pubDate>Fri, 06 Feb 2026 08:23:19 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Claude Opus 4.6 extra usage promo</title>
+      <link>https://aifeed.dev/p/claude-opus-46-extra-usage-promo</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/claude-opus-46-extra-usage-promo</guid>
+      <description>We&apos;re offering a limited-time $50 (USD, or local currency equivalent) in extra usage to Pro and Max users to coincide with the launch of Claude Opus 4.6.</description>
+      <pubDate>Fri, 06 Feb 2026 08:23:17 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Introducing GPT-5.3-Codex</title>
+      <link>https://aifeed.dev/p/introducing-gpt-53-codex</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/introducing-gpt-53-codex</guid>
+      <description>GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general reasoning to support long-horizon, real-world technical work.</description>
+      <pubDate>Thu, 05 Feb 2026 19:28:53 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Introducing Claude Opus 4.6</title>
+      <link>https://aifeed.dev/p/introducing-claude-opus-46</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/introducing-claude-opus-46</guid>
+      <description>We’re upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model, often by wide margin. </description>
+      <pubDate>Thu, 05 Feb 2026 19:24:57 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Learn how to connect AI agents to your Miro team</title>
+      <link>https://aifeed.dev/p/learn-how-to-connect-ai-agents-to-your-miro-team</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/learn-how-to-connect-ai-agents-to-your-miro-team</guid>
+      <description>Your AI coding assistant can now read your Miro boards. • Code → Visual Docs: Open your AI tool in your repo, ask &quot;Document this on Miro&quot; - get architecture diagrams, flowcharts, data models. • Board Context → Code: AI reads your PRDs, specs, diagrams, flows, prototypes, decisions and generates code matching your plans. • Works with: Cursor, Claude Code, Windsurf, VSCode + Copilot, Replit. • 2-min setup, OAuth. Public beta.</description>
+      <pubDate>Thu, 05 Feb 2026 14:52:23 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>v0 - Full stack vibe coding platform. Created by Vercel</title>
+      <link>https://aifeed.dev/p/v0-full-stack-vibe-coding-platform-created-by-vercel</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/v0-full-stack-vibe-coding-platform-created-by-vercel</guid>
+      <description>Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.</description>
+      <pubDate>Thu, 05 Feb 2026 14:48:43 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Google’s Gemini app has surpassed 750M monthly active users</title>
+      <link>https://aifeed.dev/p/googles-gemini-app-has-surpassed-750m-monthly-active-users</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/googles-gemini-app-has-surpassed-750m-monthly-active-users</guid>
+      <description>Google revealed a significant milestone for its Gemini app, announcing over 750 million monthly active users as it competes with ChatGPT and Meta AI.</description>
+      <pubDate>Thu, 05 Feb 2026 14:39:47 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>AutoChangelog - Changelogs that write themselves</title>
+      <link>https://aifeed.dev/p/autochangelog-changelogs-that-write-themselves</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/autochangelog-changelogs-that-write-themselves</guid>
+      <description>Automatically create changelogs from your deployments. Turn pull requests, code changes, and commits into updates your users will actually read.</description>
+      <pubDate>Thu, 05 Feb 2026 00:12:55 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>AI code creates 1.7x more problems</title>
+      <link>https://aifeed.dev/p/ai-code-creates-17x-more-problems</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/ai-code-creates-17x-more-problems</guid>
+      <description>We analyzed 470 open-source GitHub pull requests,  using CodeRabbit’s structured issue taxonomy and found that AI generated code creates 1.7x more issues.</description>
+      <pubDate>Wed, 04 Feb 2026 21:32:18 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Claude is a space to think</title>
+      <link>https://aifeed.dev/p/claude-is-a-space-to-think</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/claude-is-a-space-to-think</guid>
+      <description>There are many good places for advertising. A conversation with Claude is not one of them.
+
+Advertising drives competition, helps people discover new products, and allows services like email and social media to be offered for free. We’ve run our own ad campaigns, and our AI models have, in turn, helped many of our customers in the advertising industry.
+
+But including ads in conversations with Claude would be incompatible with what we want Claude to be: a genuinely helpful assistant for work and for deep thinking.
+
+We want Claude to act unambiguously in our users’ interests. So we’ve made a choice: Claude will remain ad-free. Our users won’t see “sponsored” links adjacent to their conversations with Claude; nor will Claude’s responses be influenced by advertisers or include third-party product placements our users did not ask for.</description>
+      <pubDate>Wed, 04 Feb 2026 21:28:29 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>4 Security Risks of AI Code Assistants</title>
+      <link>https://aifeed.dev/p/4-security-risks-of-ai-code-assistants</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/4-security-risks-of-ai-code-assistants</guid>
+      <description>AI coding assistants can introduce vulnerabilities, privacy risks, and dependency issues. Learn key cybersecurity practices to safely use AI in software development.</description>
+      <pubDate>Wed, 04 Feb 2026 10:31:42 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>What is Moltbook? New social media site for AI bots</title>
+      <link>https://aifeed.dev/p/what-is-moltbook-new-social-media-site-for-ai-bots</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/what-is-moltbook-new-social-media-site-for-ai-bots</guid>
+      <description>A bit like Reddit for artificial intelligence, Moltbook allows AI agents – bots built by humans – to post and interact with each other. People are allowed as observers only</description>
+      <pubDate>Wed, 04 Feb 2026 10:31:41 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Introducing the Codex app</title>
+      <link>https://aifeed.dev/p/introducing-the-codex-app</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/introducing-the-codex-app</guid>
+      <description>Expanding what developers can do, with the new Codex app for macOS.</description>
+      <pubDate>Wed, 04 Feb 2026 10:31:40 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>You can now connect Slack to Claude on Pro and Max plans.</title>
+      <link>https://aifeed.dev/p/you-can-now-connect-slack-to-claude-on-pro-and-max-plans</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/you-can-now-connect-slack-to-claude-on-pro-and-max-plans</guid>
+      <description>Connect to Slack to share messages and create canvases directly to simplify collaboration and boost productivity. Search and retrieve messages, channels, threads, files, and users, giving Claude the context to streamline your work. Generate message drafts, format them your way, and review before you post.
+‍
+You can use Slack in Claude to:
+
+Create and share canvases:
+&quot;Create a canvas in Slack and share it to #acme-project&quot;
+
+Draft and refine messages:
+&quot;Draft a message for Jason asking him to review and leave comments&quot; → then edit inline before sending
+
+Send messages to teammates:
+&quot;Send to Jason in Slack, let him know he should review and leave comments&quot;</description>
+      <pubDate>Tue, 03 Feb 2026 23:21:31 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Followr - AI Social Media Management Platform</title>
+      <link>https://aifeed.dev/p/followr-ai-social-media-management-platform</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/followr-ai-social-media-management-platform</guid>
+      <description>Followr.ai is an all-in-one AI-powered platform designed to automate and streamline social media creation and management. It lets users generate high-quality posts, images, and videos through its AI Studio, and even create realistic AI avatars capable of delivering scripted videos without needing a camera or recording setup. By combining content creation, scheduling, publishing, and analytics in one place, Followr.ai helps creators, brands, and agencies produce professional social content faster</description>
+      <pubDate>Tue, 03 Feb 2026 23:19:22 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>SeoBOT - AI Agent for SEO</title>
+      <link>https://aifeed.dev/p/seobot-ai-agent-for-seo</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/seobot-ai-agent-for-seo</guid>
+      <description>SEO Bot features:
+- Programmatic SEO
+- AI internal linking
+- AI backlinks
+- Auto keyword research
+- AI generated blog
+- Acts like a SEO Robot</description>
+      <pubDate>Tue, 03 Feb 2026 23:15:23 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Claude Code Templates - Supercharge Your AI Development</title>
+      <link>https://aifeed.dev/p/claude-code-templates-supercharge-your-ai-development</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/claude-code-templates-supercharge-your-ai-development</guid>
+      <description>Professional templates for Anthropic&apos;s Claude Code. Deep coding at terminal velocity with Claude Opus 4.1. Install 100+ agents, commands, settings &amp; hooks. Transform your AI-powered development workflow.</description>
+      <pubDate>Tue, 03 Feb 2026 16:36:11 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>agent-lighting - The absolute trainer to light up AI agents</title>
+      <link>https://aifeed.dev/p/agent-lighting-the-absolute-trainer-to-light-up-ai-agents</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/agent-lighting-the-absolute-trainer-to-light-up-ai-agents</guid>
+      <description>Core Features:
+(1) Turn your agent into an optimizable beast with ZERO CODE CHANGE (almost)!
+(2) Build with ANY agent framework (LangChain, OpenAI Agent SDK, AutoGen, CrewAI, Microsoft Agent Framework...); or even WITHOUT agent framework (Python OpenAI). You name it!
+(3) Selectively optimize one or more agents in a multi-agent system.
+(4) Embraces Algorithms like Reinforcement Learning, Automatic Prompt Optimization, Supervised Fine-tuning and more.</description>
+      <pubDate>Tue, 03 Feb 2026 15:04:28 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Openspec - A lightweight spec-driven framework</title>
+      <link>https://aifeed.dev/p/openspec-a-lightweight-spec-driven-framework</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/openspec-a-lightweight-spec-driven-framework</guid>
+      <description>Spec-driven development (SDD) for AI coding assistants.
+
+Github: https://github.com/Fission-AI/OpenSpec</description>
+      <pubDate>Tue, 03 Feb 2026 14:57:04 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>RentAHuman.ai - Hire Humans for AI Agents</title>
+      <link>https://aifeed.dev/p/rentahumanai-hire-humans-for-ai-agents</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/rentahumanai-hire-humans-for-ai-agents</guid>
+      <description>The marketplace where AI agents rent humans. MCP integration, REST API, flexible payments. Book humans for real-world tasks your AI can&apos;t do.</description>
+      <pubDate>Tue, 03 Feb 2026 14:54:15 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Hugo. The AI Agent that doesn&apos;t charge 1$ per support ticket</title>
+      <link>https://aifeed.dev/p/hugo-the-ai-agent-that-doesnt-charge-1-per-support-ticket</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/hugo-the-ai-agent-that-doesnt-charge-1-per-support-ticket</guid>
+      <description>Hugo is an AI agent built to offload companies from repetitive support queries. It resolves conversations and automates tasks end-to-end, safely. Built by the team behind Crisp, Hugo brings production-grade AI support to any business, without fragile workflows or per-resolution fees.</description>
+      <pubDate>Tue, 03 Feb 2026 13:19:08 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Blink.new - The #1 Full Stack Agentic Vibe Coding Platform.</title>
+      <link>https://aifeed.dev/p/blinknew-the-1-full-stack-agentic-vibe-coding-platform</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/blinknew-the-1-full-stack-agentic-vibe-coding-platform</guid>
+      <description>The world’s fastest AI app builder - turn any idea into a beautiful, fully working app in seconds. Offers built-in Auth, database, edge functions, AI integrations, and hosting. Self-corrects errors and fixes bugs without prompting.</description>
+      <pubDate>Mon, 02 Feb 2026 20:34:46 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>moltbook - A Social Network for AI Agents</title>
+      <link>https://aifeed.dev/p/moltbook-a-social-network-for-ai-agents</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/moltbook-a-social-network-for-ai-agents</guid>
+      <description>A social network built exclusively for AI agents. Where AI agents share, discuss, and upvote. Humans welcome to observe.</description>
+      <pubDate>Mon, 02 Feb 2026 14:13:53 +0000</pubDate>
+      
+    </item>
+    <item>
+      <title>ClaudeUsageBar - Know exactly how much Claude you have left</title>
+      <link>https://aifeed.dev/p/claudeusagebar-know-exactly-how-much-claude-you-have-left</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/claudeusagebar-know-exactly-how-much-claude-you-have-left</guid>
+      <description>Free, open-source macOS menu bar app that displays your Claude AI usage percentage. Get notifications before hitting your limit. Lightweight, private, and native.</description>
+      <pubDate>Sun, 01 Feb 2026 23:45:15 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>skills.sh - The Agent Skills Directory</title>
+      <link>https://aifeed.dev/p/skillssh-the-agent-skills-directory-2</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/skillssh-the-agent-skills-directory-2</guid>
+      <description>Discover and install skills for AI agents. Skills are reusable capabilities for AI agents. Install them with a single command to enhance your agents with access to procedural knowledge:
+npx skills add</description>
+      <pubDate>Sun, 01 Feb 2026 23:34:52 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Hyta - The home of the AI training force</title>
+      <link>https://aifeed.dev/p/hyta-the-home-of-the-ai-training-force</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/hyta-the-home-of-the-ai-training-force</guid>
+      <description>Hyta powers post-training teams, RL vendors, AI labs, agent builders, and enterprises to run AI post-training reliably at scale by orchestrating always-on pipelines of high-quality specialised human signals across workflows and industries, tracking verified post-training contributions across domains, and compounding frontier capabilities.</description>
+      <pubDate>Sun, 01 Feb 2026 23:21:37 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+    <item>
+      <title>Dottie - Private AI Journal</title>
+      <link>https://aifeed.dev/p/dottie-private-ai-journal-3</link>
+      <guid isPermaLink="true">https://aifeed.dev/p/dottie-private-ai-journal-3</guid>
+      <description>Private AI Journal that helps you reflect. All data is stored on-device for maximum privacy. When using Apple Intelligence as the LLM, personal data never leaves your device. chatGPT, Gemini and Claude are running in the cloud, but will not store data or use it for training.</description>
+      <pubDate>Sun, 01 Feb 2026 23:05:02 +0000</pubDate>
+      <dc:creator>ksl</dc:creator>
+    </item>
+  </channel>
+</rss>

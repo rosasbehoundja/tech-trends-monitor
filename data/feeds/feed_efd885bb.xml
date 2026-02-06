@@ -4,7 +4,7 @@
         <description><![CDATA[The OpenAI blog]]></description>
         <link>https://openai.com/news</link>
         <generator>OpenAI</generator>
-        <lastBuildDate>Fri, 06 Feb 2026 14:22:08 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 06 Feb 2026 15:33:24 GMT</lastBuildDate>
         <atom:link href="https://openai.com/news/rss" rel="self" type="application/rss+xml"/>
         <item>
             <title><![CDATA[GPT-5 lowers the cost of cell-free protein synthesis]]></title>
@@ -103,19 +103,19 @@
             <pubDate>Thu, 29 Jan 2026 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT]]></title>
-            <description><![CDATA[On February 13, 2026, alongside the previously announced retirement⁠ of GPT‑5 (Instant, Thinking, and Pro), we will retire GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time.]]></description>
-            <link>https://openai.com/index/retiring-gpt-4o-and-older-models</link>
-            <guid isPermaLink="true">https://openai.com/index/retiring-gpt-4o-and-older-models</guid>
-            <category><![CDATA[Product]]></category>
-            <pubDate>Thu, 29 Jan 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Taisei Corporation shapes the next generation of talent with ChatGPT]]></title>
             <description><![CDATA[Taisei Corporation uses ChatGPT Enterprise to support HR-led talent development and scale generative AI across its global construction business.]]></description>
             <link>https://openai.com/index/taisei</link>
             <guid isPermaLink="true">https://openai.com/index/taisei</guid>
             <category><![CDATA[ChatGPT]]></category>
+            <pubDate>Thu, 29 Jan 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT]]></title>
+            <description><![CDATA[On February 13, 2026, alongside the previously announced retirement⁠ of GPT‑5 (Instant, Thinking, and Pro), we will retire GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time.]]></description>
+            <link>https://openai.com/index/retiring-gpt-4o-and-older-models</link>
+            <guid isPermaLink="true">https://openai.com/index/retiring-gpt-4o-and-older-models</guid>
+            <category><![CDATA[Product]]></category>
             <pubDate>Thu, 29 Jan 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -399,10 +399,10 @@
             <pubDate>Thu, 18 Dec 2025 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Deepening our collaboration with the U.S. Department of Energy]]></title>
-            <description><![CDATA[OpenAI and the U.S. Department of Energy have signed a memorandum of understanding to deepen collaboration on AI and advanced computing in support of scientific discovery. The agreement builds on ongoing work with national laboratories and helps establish a framework for applying AI to high-impact research across the DOE ecosystem.]]></description>
-            <link>https://openai.com/index/us-department-of-energy-collaboration</link>
-            <guid isPermaLink="true">https://openai.com/index/us-department-of-energy-collaboration</guid>
+            <title><![CDATA[AI literacy resources for teens and parents]]></title>
+            <description><![CDATA[OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens through emotional or sensitive topics.]]></description>
+            <link>https://openai.com/index/ai-literacy-resources-for-teens-and-parents</link>
+            <guid isPermaLink="true">https://openai.com/index/ai-literacy-resources-for-teens-and-parents</guid>
             <pubDate>Thu, 18 Dec 2025 11:00:00 GMT</pubDate>
         </item>
         <item>
@@ -413,18 +413,11 @@
             <pubDate>Thu, 18 Dec 2025 11:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[AI literacy resources for teens and parents]]></title>
-            <description><![CDATA[OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens through emotional or sensitive topics.]]></description>
-            <link>https://openai.com/index/ai-literacy-resources-for-teens-and-parents</link>
-            <guid isPermaLink="true">https://openai.com/index/ai-literacy-resources-for-teens-and-parents</guid>
+            <title><![CDATA[Deepening our collaboration with the U.S. Department of Energy]]></title>
+            <description><![CDATA[OpenAI and the U.S. Department of Energy have signed a memorandum of understanding to deepen collaboration on AI and advanced computing in support of scientific discovery. The agreement builds on ongoing work with national laboratories and helps establish a framework for applying AI to high-impact research across the DOE ecosystem.]]></description>
+            <link>https://openai.com/index/us-department-of-energy-collaboration</link>
+            <guid isPermaLink="true">https://openai.com/index/us-department-of-energy-collaboration</guid>
             <pubDate>Thu, 18 Dec 2025 11:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Introducing GPT-5.2-Codex]]></title>
-            <description><![CDATA[GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities.]]></description>
-            <link>https://openai.com/index/gpt-5-2-codex</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-2-codex</guid>
-            <pubDate>Thu, 18 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Introducing GPT-5.2-Codex]]></title>
@@ -439,6 +432,13 @@
             <description><![CDATA[This system card outlines the comprehensive safety measures implemented for GPT‑5.2-Codex. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations like agent sandboxing and configurable network access.]]></description>
             <link>https://openai.com/index/gpt-5-2-codex-system-card</link>
             <guid isPermaLink="true">https://openai.com/index/gpt-5-2-codex-system-card</guid>
+            <pubDate>Thu, 18 Dec 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Introducing GPT-5.2-Codex]]></title>
+            <description><![CDATA[GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities.]]></description>
+            <link>https://openai.com/index/gpt-5-2-codex</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-2-codex</guid>
             <pubDate>Thu, 18 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -478,13 +478,6 @@
             <pubDate>Tue, 16 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[BNY builds “AI for everyone, everywhere” with OpenAI]]></title>
-            <description><![CDATA[BNY is using OpenAI technology to expand AI adoption enterprise-wide. Through its Eliza platform, 20,000+ employees are building AI agents that enhance efficiency and improve client outcomes.]]></description>
-            <link>https://openai.com/index/bny</link>
-            <guid isPermaLink="true">https://openai.com/index/bny</guid>
-            <pubDate>Fri, 12 Dec 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[BBVA and OpenAI collaborate to transform global banking]]></title>
             <description><![CDATA[BBVA is expanding its work with OpenAI through a multi-year AI transformation program, rolling out ChatGPT Enterprise to all 120,000 employees. Together, the companies will develop AI solutions that enhance customer interactions, streamline operations, and help build an AI-native banking experience.]]></description>
             <link>https://openai.com/index/bbva-collaboration-expansion</link>
@@ -499,6 +492,13 @@
             <pubDate>Fri, 12 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[BNY builds “AI for everyone, everywhere” with OpenAI]]></title>
+            <description><![CDATA[BNY is using OpenAI technology to expand AI adoption enterprise-wide. Through its Eliza platform, 20,000+ employees are building AI agents that enhance efficiency and improve client outcomes.]]></description>
+            <link>https://openai.com/index/bny</link>
+            <guid isPermaLink="true">https://openai.com/index/bny</guid>
+            <pubDate>Fri, 12 Dec 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Advancing science and math with GPT-5.2]]></title>
             <description><![CDATA[GPT-5.2 is OpenAI’s strongest model yet for math and science, setting new state-of-the-art results on benchmarks like GPQA Diamond and FrontierMath. This post shows how those gains translate into real research progress, including solving an open theoretical problem and generating reliable mathematical proofs.]]></description>
             <link>https://openai.com/index/gpt-5-2-for-science-and-math</link>
@@ -506,17 +506,10 @@
             <pubDate>Thu, 11 Dec 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Ten years]]></title>
-            <description><![CDATA[OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI systems that reshaped what’s possible. We share lessons from the past decade and why we remain optimistic about building AGI that benefits all of humanity.]]></description>
-            <link>https://openai.com/index/ten-years</link>
-            <guid isPermaLink="true">https://openai.com/index/ten-years</guid>
-            <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora]]></title>
-            <description><![CDATA[Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos. The agreement emphasizes responsible AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI API.]]></description>
-            <link>https://openai.com/index/disney-sora-agreement</link>
-            <guid isPermaLink="true">https://openai.com/index/disney-sora-agreement</guid>
+            <title><![CDATA[Update to GPT-5 System Card: GPT-5.2]]></title>
+            <description><![CDATA[GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation approach for these models is largely the same as that described in the GPT-5 System Card and GPT-5.1 System Card. Like OpenAI’s other models, the GPT-5.2 models were trained on diverse datasets, including information that is publicly available on the internet, information that we partner with third parties to access, and information that our users or human trainers and researchers provide or generate.]]></description>
+            <link>https://openai.com/index/gpt-5-system-card-update-gpt-5-2</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-system-card-update-gpt-5-2</guid>
             <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -528,18 +521,25 @@
             <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Update to GPT-5 System Card: GPT-5.2]]></title>
-            <description><![CDATA[GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation approach for these models is largely the same as that described in the GPT-5 System Card and GPT-5.1 System Card. Like OpenAI’s other models, the GPT-5.2 models were trained on diverse datasets, including information that is publicly available on the internet, information that we partner with third parties to access, and information that our users or human trainers and researchers provide or generate.]]></description>
-            <link>https://openai.com/index/gpt-5-system-card-update-gpt-5-2</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-system-card-update-gpt-5-2</guid>
-            <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Increasing revenue 300% by bringing AI to SMBs]]></title>
             <description><![CDATA[Discover how Podium used OpenAI’s GPT-5 to build “Jerry,” an AI teammate driving 300% growth and transforming how Main Street businesses serve customers.]]></description>
             <link>https://openai.com/index/podium</link>
             <guid isPermaLink="true">https://openai.com/index/podium</guid>
             <category><![CDATA[ChatGPT]]></category>
+            <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora]]></title>
+            <description><![CDATA[Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos. The agreement emphasizes responsible AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI API.]]></description>
+            <link>https://openai.com/index/disney-sora-agreement</link>
+            <guid isPermaLink="true">https://openai.com/index/disney-sora-agreement</guid>
+            <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ten years]]></title>
+            <description><![CDATA[OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI systems that reshaped what’s possible. We share lessons from the past decade and why we remain optimistic about building AGI that benefits all of humanity.]]></description>
+            <link>https://openai.com/index/ten-years</link>
+            <guid isPermaLink="true">https://openai.com/index/ten-years</guid>
             <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -571,13 +571,6 @@
             <pubDate>Tue, 09 Dec 2025 06:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Bringing powerful AI to millions across Europe with Deutsche Telekom]]></title>
-            <description><![CDATA[OpenAI is collaborating with Deutsche Telekom to bring advanced, multilingual AI experiences to millions of people across Europe. ChatGPT Enterprise will also be deployed to help employees at Deutsche Telekom improve workflows and accelerate innovation.]]></description>
-            <link>https://openai.com/index/deutsche-telekom-collaboration</link>
-            <guid isPermaLink="true">https://openai.com/index/deutsche-telekom-collaboration</guid>
-            <pubDate>Tue, 09 Dec 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[OpenAI appoints Denise Dresser as Chief Revenue Officer]]></title>
             <description><![CDATA[Denise Dresser is joining as Chief Revenue Officer, overseeing OpenAI’s global revenue strategy across enterprise and customer success. She will help more businesses put AI to work in their day-to-day operations as OpenAI continues to scale.]]></description>
             <link>https://openai.com/index/openai-appoints-denise-dresser</link>
@@ -589,6 +582,13 @@
             <description><![CDATA[Commonwealth Bank of Australia partners with OpenAI to roll out ChatGPT Enterprise to 50,000 employees, building AI fluency at scale to improve customer service and fraud response.]]></description>
             <link>https://openai.com/index/commonwealth-bank-of-australia</link>
             <guid isPermaLink="true">https://openai.com/index/commonwealth-bank-of-australia</guid>
+            <pubDate>Tue, 09 Dec 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bringing powerful AI to millions across Europe with Deutsche Telekom]]></title>
+            <description><![CDATA[OpenAI is collaborating with Deutsche Telekom to bring advanced, multilingual AI experiences to millions of people across Europe. ChatGPT Enterprise will also be deployed to help employees at Deutsche Telekom improve workflows and accelerate innovation.]]></description>
+            <link>https://openai.com/index/deutsche-telekom-collaboration</link>
+            <guid isPermaLink="true">https://openai.com/index/deutsche-telekom-collaboration</guid>
             <pubDate>Tue, 09 Dec 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -621,17 +621,17 @@
             <pubDate>Thu, 04 Dec 2025 19:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How confessions can keep language models honest]]></title>
-            <description><![CDATA[OpenAI researchers are testing “confessions,” a method that trains models to admit when they make mistakes or act undesirably, helping improve AI honesty, transparency, and trust in model outputs.]]></description>
-            <link>https://openai.com/index/how-confessions-can-keep-language-models-honest</link>
-            <guid isPermaLink="true">https://openai.com/index/how-confessions-can-keep-language-models-honest</guid>
-            <pubDate>Wed, 03 Dec 2025 10:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[OpenAI to acquire Neptune]]></title>
             <description><![CDATA[OpenAI is acquiring Neptune to deepen visibility into model behavior and strengthen the tools researchers use to track experiments and monitor training.]]></description>
             <link>https://openai.com/index/openai-to-acquire-neptune</link>
             <guid isPermaLink="true">https://openai.com/index/openai-to-acquire-neptune</guid>
+            <pubDate>Wed, 03 Dec 2025 10:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How confessions can keep language models honest]]></title>
+            <description><![CDATA[OpenAI researchers are testing “confessions,” a method that trains models to admit when they make mistakes or act undesirably, helping improve AI honesty, transparency, and trust in model outputs.]]></description>
+            <link>https://openai.com/index/how-confessions-can-keep-language-models-honest</link>
+            <guid isPermaLink="true">https://openai.com/index/how-confessions-can-keep-language-models-honest</guid>
             <pubDate>Wed, 03 Dec 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
@@ -764,10 +764,10 @@
             <pubDate>Wed, 19 Nov 2025 06:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A free version of ChatGPT built for teachers]]></title>
-            <description><![CDATA[ChatGPT for Teachers is a secure workspace with education‑grade privacy and admin controls. Free for verified U.S. K–12 educators through June 2027.]]></description>
-            <link>https://openai.com/index/chatgpt-for-teachers</link>
-            <guid isPermaLink="true">https://openai.com/index/chatgpt-for-teachers</guid>
+            <title><![CDATA[How Scania is accelerating work with AI across its global workforce]]></title>
+            <description><![CDATA[Description: Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and strong guardrails, AI is boosting productivity, quality, and innovation.]]></description>
+            <link>https://openai.com/index/scania</link>
+            <guid isPermaLink="true">https://openai.com/index/scania</guid>
             <pubDate>Wed, 19 Nov 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -779,17 +779,17 @@
             <pubDate>Wed, 19 Nov 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[A free version of ChatGPT built for teachers]]></title>
+            <description><![CDATA[ChatGPT for Teachers is a secure workspace with education‑grade privacy and admin controls. Free for verified U.S. K–12 educators through June 2027.]]></description>
+            <link>https://openai.com/index/chatgpt-for-teachers</link>
+            <guid isPermaLink="true">https://openai.com/index/chatgpt-for-teachers</guid>
+            <pubDate>Wed, 19 Nov 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[GPT-5.1-Codex-Max System Card]]></title>
             <description><![CDATA[This system card outlines the comprehensive safety measures implemented for GPT‑5.1-CodexMax. It details both model-level mitigations, such as specialized safety training for harmful tasks and prompt injections, and product-level mitigations like agent sandboxing and configurable network access.]]></description>
             <link>https://openai.com/index/gpt-5-1-codex-max-system-card</link>
             <guid isPermaLink="true">https://openai.com/index/gpt-5-1-codex-max-system-card</guid>
-            <pubDate>Wed, 19 Nov 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Scania is accelerating work with AI across its global workforce]]></title>
-            <description><![CDATA[Description: Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and strong guardrails, AI is boosting productivity, quality, and innovation.]]></description>
-            <link>https://openai.com/index/scania</link>
-            <guid isPermaLink="true">https://openai.com/index/scania</guid>
             <pubDate>Wed, 19 Nov 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -821,6 +821,13 @@
             <pubDate>Thu, 13 Nov 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Introducing GPT-5.1 for developers]]></title>
+            <description><![CDATA[GPT-5.1 is now available in the API, bringing faster adaptive reasoning, extended prompt caching, improved coding performance, and new apply_patch and shell tools.]]></description>
+            <link>https://openai.com/index/gpt-5-1-for-developers</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-1-for-developers</guid>
+            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[How Philips is scaling AI literacy across 70,000 employees]]></title>
             <description><![CDATA[Philips is scaling AI literacy with ChatGPT Enterprise, training 70,000 employees to use AI responsibly and improve healthcare outcomes worldwide.]]></description>
             <link>https://openai.com/index/philips</link>
@@ -832,13 +839,6 @@
             <description><![CDATA[We’re piloting group chats in ChatGPT to make collaboration simple. Bring others—and ChatGPT—into one shared conversation to plan, brainstorm, and create together.]]></description>
             <link>https://openai.com/index/group-chats-in-chatgpt</link>
             <guid isPermaLink="true">https://openai.com/index/group-chats-in-chatgpt</guid>
-            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Introducing GPT-5.1 for developers]]></title>
-            <description><![CDATA[GPT-5.1 is now available in the API, bringing faster adaptive reasoning, extended prompt caching, improved coding performance, and new apply_patch and shell tools.]]></description>
-            <link>https://openai.com/index/gpt-5-1-for-developers</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-1-for-developers</guid>
             <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -898,17 +898,17 @@
             <pubDate>Thu, 06 Nov 2025 09:30:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[AI progress and recommendations]]></title>
-            <description><![CDATA[AI is advancing fast. We have the chance to shape its progress—toward discovery, safety, and a better future for everyone.]]></description>
-            <link>https://openai.com/index/ai-progress-and-recommendations</link>
-            <guid isPermaLink="true">https://openai.com/index/ai-progress-and-recommendations</guid>
-            <pubDate>Thu, 06 Nov 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Introducing the Teen Safety Blueprint]]></title>
             <description><![CDATA[Discover OpenAI’s Teen Safety Blueprint—a roadmap for building AI responsibly with safeguards, age-appropriate design, and collaboration to protect and empower young people online.]]></description>
             <link>https://openai.com/index/introducing-the-teen-safety-blueprint</link>
             <guid isPermaLink="true">https://openai.com/index/introducing-the-teen-safety-blueprint</guid>
+            <pubDate>Thu, 06 Nov 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI progress and recommendations]]></title>
+            <description><![CDATA[AI is advancing fast. We have the chance to shape its progress—toward discovery, safety, and a better future for everyone.]]></description>
+            <link>https://openai.com/index/ai-progress-and-recommendations</link>
+            <guid isPermaLink="true">https://openai.com/index/ai-progress-and-recommendations</guid>
             <pubDate>Thu, 06 Nov 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1003,17 +1003,17 @@
             <pubDate>Tue, 28 Oct 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The next chapter of the Microsoft–OpenAI partnership]]></title>
-            <description><![CDATA[Microsoft and OpenAI sign a new agreement that strengthens its long-term partnership, expands innovation, and ensures responsible AI progress.]]></description>
-            <link>https://openai.com/index/next-chapter-of-microsoft-openai-partnership</link>
-            <guid isPermaLink="true">https://openai.com/index/next-chapter-of-microsoft-openai-partnership</guid>
-            <pubDate>Tue, 28 Oct 2025 06:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Built to benefit everyone]]></title>
             <description><![CDATA[OpenAI’s recapitalization strengthens mission-focused governance, expanding resources to ensure AI benefits everyone while advancing innovation responsibly.]]></description>
             <link>https://openai.com/index/built-to-benefit-everyone</link>
             <guid isPermaLink="true">https://openai.com/index/built-to-benefit-everyone</guid>
+            <pubDate>Tue, 28 Oct 2025 06:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The next chapter of the Microsoft–OpenAI partnership]]></title>
+            <description><![CDATA[Microsoft and OpenAI sign a new agreement that strengthens its long-term partnership, expands innovation, and ensures responsible AI progress.]]></description>
+            <link>https://openai.com/index/next-chapter-of-microsoft-openai-partnership</link>
+            <guid isPermaLink="true">https://openai.com/index/next-chapter-of-microsoft-openai-partnership</guid>
             <pubDate>Tue, 28 Oct 2025 06:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1024,17 +1024,17 @@
             <pubDate>Mon, 27 Oct 2025 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Strengthening ChatGPT’s responses in sensitive conversations]]></title>
-            <description><![CDATA[OpenAI collaborated with 170+ mental health experts to improve ChatGPT’s ability to recognize distress, respond empathetically, and guide users toward real-world support—reducing unsafe responses by up to 80%. Learn how we’re making ChatGPT safer and more supportive in sensitive moments.]]></description>
-            <link>https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations</link>
-            <guid isPermaLink="true">https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations</guid>
-            <pubDate>Mon, 27 Oct 2025 10:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Addendum to GPT-5 System Card: Sensitive conversations]]></title>
             <description><![CDATA[This system card details GPT-5’s improvements in handling sensitive conversations, including new benchmarks for emotional reliance, mental health, and jailbreak resistance.]]></description>
             <link>https://openai.com/index/gpt-5-system-card-sensitive-conversations</link>
             <guid isPermaLink="true">https://openai.com/index/gpt-5-system-card-sensitive-conversations</guid>
+            <pubDate>Mon, 27 Oct 2025 10:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Strengthening ChatGPT’s responses in sensitive conversations]]></title>
+            <description><![CDATA[OpenAI collaborated with 170+ mental health experts to improve ChatGPT’s ability to recognize distress, respond empathetically, and guide users toward real-world support—reducing unsafe responses by up to 80%. Learn how we’re making ChatGPT safer and more supportive in sensitive moments.]]></description>
+            <link>https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations</link>
+            <guid isPermaLink="true">https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations</guid>
             <pubDate>Mon, 27 Oct 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1059,18 +1059,18 @@
             <pubDate>Thu, 23 Oct 2025 09:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Work smarter with your company knowledge in ChatGPT]]></title>
-            <description><![CDATA[Company knowledge brings context from your apps into ChatGPT for answers specific to your business, with clear citations, security, privacy, and admin controls. Available now for Business, Enterprise, and Edu users.]]></description>
-            <link>https://openai.com/index/introducing-company-knowledge</link>
-            <guid isPermaLink="true">https://openai.com/index/introducing-company-knowledge</guid>
-            <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[AI in South Korea—OpenAI’s Economic Blueprint]]></title>
             <description><![CDATA[OpenAI's Korea Economic Blueprint outlines how South Korea can scale trusted AI through sovereign capabilities and strategic partnerships to drive growth.]]></description>
             <link>https://openai.com/index/south-korea-economic-blueprint</link>
             <guid isPermaLink="true">https://openai.com/index/south-korea-economic-blueprint</guid>
             <category><![CDATA[Company]]></category>
+            <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Work smarter with your company knowledge in ChatGPT]]></title>
+            <description><![CDATA[Company knowledge brings context from your apps into ChatGPT for answers specific to your business, with clear citations, security, privacy, and admin controls. Available now for Business, Enterprise, and Edu users.]]></description>
+            <link>https://openai.com/index/introducing-company-knowledge</link>
+            <guid isPermaLink="true">https://openai.com/index/introducing-company-knowledge</guid>
             <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1218,17 +1218,17 @@
             <pubDate>Wed, 01 Oct 2025 03:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Sora 2 is here ]]></title>
-            <description><![CDATA[Our latest video generation model is more physically accurate, realistic, and controllable than prior systems. It also features synchronized dialogue and sound effects. Create with it in the new Sora app.]]></description>
-            <link>https://openai.com/index/sora-2</link>
-            <guid isPermaLink="true">https://openai.com/index/sora-2</guid>
-            <pubDate>Tue, 30 Sep 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Launching Sora responsibly]]></title>
             <description><![CDATA[To address the novel safety challenges posed by a state-of-the-art video model as well as a new social creation platform, we’ve built Sora 2 and the Sora app with safety at the foundation. Our approach is anchored in concrete protections.]]></description>
             <link>https://openai.com/index/launching-sora-responsibly</link>
             <guid isPermaLink="true">https://openai.com/index/launching-sora-responsibly</guid>
+            <pubDate>Tue, 30 Sep 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sora 2 is here ]]></title>
+            <description><![CDATA[Our latest video generation model is more physically accurate, realistic, and controllable than prior systems. It also features synchronized dialogue and sound effects. Create with it in the new Sora app.]]></description>
+            <link>https://openai.com/index/sora-2</link>
+            <guid isPermaLink="true">https://openai.com/index/sora-2</guid>
             <pubDate>Tue, 30 Sep 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1239,17 +1239,10 @@
             <pubDate>Tue, 30 Sep 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Turning contracts into searchable data at OpenAI]]></title>
-            <description><![CDATA[OpenAI built a system to extract contract data quickly, cutting turnaround times and making it easier for teams to access the details they need.]]></description>
-            <link>https://openai.com/index/openai-contract-data-agent</link>
-            <guid isPermaLink="true">https://openai.com/index/openai-contract-data-agent</guid>
-            <pubDate>Mon, 29 Sep 2025 13:30:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Improving support with every interaction at OpenAI]]></title>
-            <description><![CDATA[Learn how OpenAI uses AI to enhance support, cutting response times, improving quality, and scaling to meet hypergrowth.]]></description>
-            <link>https://openai.com/index/openai-support-model</link>
-            <guid isPermaLink="true">https://openai.com/index/openai-support-model</guid>
+            <title><![CDATA[Driving sales productivity and customer success at OpenAI]]></title>
+            <description><![CDATA[Learn how OpenAI boosts sales productivity by automating prep, centralizing knowledge, and scaling top-selling practices.]]></description>
+            <link>https://openai.com/index/openai-gtm-assistant</link>
+            <guid isPermaLink="true">https://openai.com/index/openai-gtm-assistant</guid>
             <pubDate>Mon, 29 Sep 2025 13:30:00 GMT</pubDate>
         </item>
         <item>
@@ -1275,10 +1268,17 @@
             <pubDate>Mon, 29 Sep 2025 13:30:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Driving sales productivity and customer success at OpenAI]]></title>
-            <description><![CDATA[Learn how OpenAI boosts sales productivity by automating prep, centralizing knowledge, and scaling top-selling practices.]]></description>
-            <link>https://openai.com/index/openai-gtm-assistant</link>
-            <guid isPermaLink="true">https://openai.com/index/openai-gtm-assistant</guid>
+            <title><![CDATA[Improving support with every interaction at OpenAI]]></title>
+            <description><![CDATA[Learn how OpenAI uses AI to enhance support, cutting response times, improving quality, and scaling to meet hypergrowth.]]></description>
+            <link>https://openai.com/index/openai-support-model</link>
+            <guid isPermaLink="true">https://openai.com/index/openai-support-model</guid>
+            <pubDate>Mon, 29 Sep 2025 13:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Turning contracts into searchable data at OpenAI]]></title>
+            <description><![CDATA[OpenAI built a system to extract contract data quickly, cutting turnaround times and making it easier for teams to access the details they need.]]></description>
+            <link>https://openai.com/index/openai-contract-data-agent</link>
+            <guid isPermaLink="true">https://openai.com/index/openai-contract-data-agent</guid>
             <pubDate>Mon, 29 Sep 2025 13:30:00 GMT</pubDate>
         </item>
         <item>
@@ -1402,17 +1402,17 @@
             <pubDate>Tue, 16 Sep 2025 14:30:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Teen safety, freedom, and privacy]]></title>
-            <description><![CDATA[Explore OpenAI’s approach to balancing teen safety, freedom, and privacy in AI use.]]></description>
-            <link>https://openai.com/index/teen-safety-freedom-and-privacy</link>
-            <guid isPermaLink="true">https://openai.com/index/teen-safety-freedom-and-privacy</guid>
-            <pubDate>Tue, 16 Sep 2025 06:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Building towards age prediction]]></title>
             <description><![CDATA[Learn how OpenAI is building age prediction and parental controls in ChatGPT to create safer, age-appropriate experiences for teens while supporting families with new tools.]]></description>
             <link>https://openai.com/index/building-towards-age-prediction</link>
             <guid isPermaLink="true">https://openai.com/index/building-towards-age-prediction</guid>
+            <pubDate>Tue, 16 Sep 2025 06:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Teen safety, freedom, and privacy]]></title>
+            <description><![CDATA[Explore OpenAI’s approach to balancing teen safety, freedom, and privacy in AI use.]]></description>
+            <link>https://openai.com/index/teen-safety-freedom-and-privacy</link>
+            <guid isPermaLink="true">https://openai.com/index/teen-safety-freedom-and-privacy</guid>
             <pubDate>Tue, 16 Sep 2025 06:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1447,17 +1447,17 @@
             <pubDate>Fri, 12 Sep 2025 12:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A joint statement from OpenAI and Microsoft]]></title>
-            <description><![CDATA[OpenAI and Microsoft sign a new MOU, reinforcing their partnership and shared commitment to AI safety and innovation.]]></description>
-            <link>https://openai.com/index/joint-statement-from-openai-and-microsoft</link>
-            <guid isPermaLink="true">https://openai.com/index/joint-statement-from-openai-and-microsoft</guid>
-            <pubDate>Thu, 11 Sep 2025 14:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Statement on OpenAI’s Nonprofit and PBC]]></title>
             <description><![CDATA[OpenAI reaffirms its nonprofit leadership with a new structure granting equity in its PBC, enabling over $100B in resources to advance safe, beneficial AI for humanity.]]></description>
             <link>https://openai.com/index/statement-on-openai-nonprofit-and-pbc</link>
             <guid isPermaLink="true">https://openai.com/index/statement-on-openai-nonprofit-and-pbc</guid>
+            <pubDate>Thu, 11 Sep 2025 14:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A joint statement from OpenAI and Microsoft]]></title>
+            <description><![CDATA[OpenAI and Microsoft sign a new MOU, reinforcing their partnership and shared commitment to AI safety and innovation.]]></description>
+            <link>https://openai.com/index/joint-statement-from-openai-and-microsoft</link>
+            <guid isPermaLink="true">https://openai.com/index/joint-statement-from-openai-and-microsoft</guid>
             <pubDate>Thu, 11 Sep 2025 14:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1639,31 +1639,10 @@
             <pubDate>Thu, 07 Aug 2025 00:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How Amgen uses GPT-5]]></title>
-            <description><![CDATA[Learn how Amgen uses GPT-5.]]></description>
-            <link>https://openai.com/index/gpt-5-amgen</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-amgen</guid>
-            <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[GPT-5 System Card]]></title>
-            <description><![CDATA[This GPT-5 system card explains how a unified model routing system powers fast and smart responses using gpt-5-main, gpt-5-thinking, and lightweight versions like gpt-5-thinking-nano, optimized for different tasks and developer use.]]></description>
-            <link>https://openai.com/index/gpt-5-system-card</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-system-card</guid>
-            <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[From hard refusals to safe-completions: toward output-centric safety training]]></title>
-            <description><![CDATA[Discover how OpenAI's new safe-completions approach in GPT-5 improves both safety and helpfulness in AI responses—moving beyond hard refusals to nuanced, output-centric safety training for handling dual-use prompts.]]></description>
-            <link>https://openai.com/index/gpt-5-safe-completions</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-safe-completions</guid>
-            <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Cursor uses GPT-5]]></title>
-            <description><![CDATA[Learn how Cursor uses GPT-5.]]></description>
-            <link>https://openai.com/index/gpt-5-cursor</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-cursor</guid>
+            <title><![CDATA[First look at GPT-5]]></title>
+            <description><![CDATA[See how a group of leading developers use GPT-5 for the first time.]]></description>
+            <link>https://openai.com/index/gpt-5-first-look</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-first-look</guid>
             <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1675,10 +1654,31 @@
             <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[First look at GPT-5]]></title>
-            <description><![CDATA[See how a group of leading developers use GPT-5 for the first time.]]></description>
-            <link>https://openai.com/index/gpt-5-first-look</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-5-first-look</guid>
+            <title><![CDATA[How Cursor uses GPT-5]]></title>
+            <description><![CDATA[Learn how Cursor uses GPT-5.]]></description>
+            <link>https://openai.com/index/gpt-5-cursor</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-cursor</guid>
+            <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GPT-5 System Card]]></title>
+            <description><![CDATA[This GPT-5 system card explains how a unified model routing system powers fast and smart responses using gpt-5-main, gpt-5-thinking, and lightweight versions like gpt-5-thinking-nano, optimized for different tasks and developer use.]]></description>
+            <link>https://openai.com/index/gpt-5-system-card</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-system-card</guid>
+            <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How Amgen uses GPT-5]]></title>
+            <description><![CDATA[Learn how Amgen uses GPT-5.]]></description>
+            <link>https://openai.com/index/gpt-5-amgen</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-amgen</guid>
+            <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[From hard refusals to safe-completions: toward output-centric safety training]]></title>
+            <description><![CDATA[Discover how OpenAI's new safe-completions approach in GPT-5 improves both safety and helpfulness in AI responses—moving beyond hard refusals to nuanced, output-centric safety training for handling dual-use prompts.]]></description>
+            <link>https://openai.com/index/gpt-5-safe-completions</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-5-safe-completions</guid>
             <pubDate>Thu, 07 Aug 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1696,6 +1696,13 @@
             <pubDate>Tue, 05 Aug 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Introducing gpt-oss]]></title>
+            <description><![CDATA[We’re releasing gpt-oss-120b and gpt-oss-20b—two state-of-the-art open-weight language models that deliver strong real-world performance at low cost. Available under the flexible Apache 2.0 license, these models outperform similarly sized open models on reasoning tasks, demonstrate strong tool use capabilities, and are optimized for efficient deployment on consumer hardware. ]]></description>
+            <link>https://openai.com/index/introducing-gpt-oss</link>
+            <guid isPermaLink="true">https://openai.com/index/introducing-gpt-oss</guid>
+            <pubDate>Tue, 05 Aug 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[gpt-oss-120b & gpt-oss-20b Model Card]]></title>
             <description><![CDATA[We introduce gpt-oss-120b and gpt-oss-20b, two open-weight reasoning models available under the Apache 2.0 license and our gpt-oss usage policy.]]></description>
             <link>https://openai.com/index/gpt-oss-model-card</link>
@@ -1707,13 +1714,6 @@
             <description><![CDATA[AI’s next frontier isn’t just about capability—it’s about who gets to use it. Our mission to put AI in the hands of as many people as possible is what drives us. Today’s release of our most capable  open-weights models is a major step forward that makes advanced AI more open, flexible, and accessible worldwide.]]></description>
             <link>https://openai.com/global-affairs/open-weights-and-ai-for-all</link>
             <guid isPermaLink="true">https://openai.com/global-affairs/open-weights-and-ai-for-all</guid>
-            <pubDate>Tue, 05 Aug 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Introducing gpt-oss]]></title>
-            <description><![CDATA[We’re releasing gpt-oss-120b and gpt-oss-20b—two state-of-the-art open-weight language models that deliver strong real-world performance at low cost. Available under the flexible Apache 2.0 license, these models outperform similarly sized open models on reasoning tasks, demonstrate strong tool use capabilities, and are optimized for efficient deployment on consumer hardware. ]]></description>
-            <link>https://openai.com/index/introducing-gpt-oss</link>
-            <guid isPermaLink="true">https://openai.com/index/introducing-gpt-oss</guid>
             <pubDate>Tue, 05 Aug 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1780,17 +1780,17 @@
             <pubDate>Tue, 22 Jul 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Stargate advances with 4.5 GW partnership with Oracle]]></title>
-            <description><![CDATA[Oracle and OpenAI have entered an agreement to develop 4.5 gigawatts of additional Stargate data center capacity in the U.S. This investment will create new jobs, accelerate America’s reindustrialization, and help advance U.S. AI leadership. It also marks a major milestone for Stargate, OpenAI’s AI infrastructure platform and long-term vision to deliver the benefits of AI to everyone.]]></description>
-            <link>https://openai.com/index/stargate-advances-with-partnership-with-oracle</link>
-            <guid isPermaLink="true">https://openai.com/index/stargate-advances-with-partnership-with-oracle</guid>
-            <pubDate>Tue, 22 Jul 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[OpenAI’s new economic analysis ]]></title>
             <description><![CDATA[Analysis provides insights into ChatGPT’s impact on the economy. OpenAI also launches new research collaboration to study AI’s broader effects on the labor market and productivity.]]></description>
             <link>https://openai.com/global-affairs/new-economic-analysis</link>
             <guid isPermaLink="true">https://openai.com/global-affairs/new-economic-analysis</guid>
+            <pubDate>Tue, 22 Jul 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Stargate advances with 4.5 GW partnership with Oracle]]></title>
+            <description><![CDATA[Oracle and OpenAI have entered an agreement to develop 4.5 gigawatts of additional Stargate data center capacity in the U.S. This investment will create new jobs, accelerate America’s reindustrialization, and help advance U.S. AI leadership. It also marks a major milestone for Stargate, OpenAI’s AI infrastructure platform and long-term vision to deliver the benefits of AI to everyone.]]></description>
+            <link>https://openai.com/index/stargate-advances-with-partnership-with-oracle</link>
+            <guid isPermaLink="true">https://openai.com/index/stargate-advances-with-partnership-with-oracle</guid>
             <pubDate>Tue, 22 Jul 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1815,13 +1815,6 @@
             <pubDate>Fri, 18 Jul 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Introducing ChatGPT agent]]></title>
-            <description><![CDATA[Introducing ChatGPT agent: it thinks and acts, using tools to complete tasks like research, bookings, and slideshows—all with your guidance.]]></description>
-            <link>https://openai.com/index/introducing-chatgpt-agent</link>
-            <guid isPermaLink="true">https://openai.com/index/introducing-chatgpt-agent</guid>
-            <pubDate>Thu, 17 Jul 2025 10:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[ChatGPT agent System Card]]></title>
             <description><![CDATA[ChatGPT agent System Card: OpenAI’s agentic model unites research, browser automation, and code tools with safeguards under the Preparedness Framework.]]></description>
             <link>https://openai.com/index/chatgpt-agent-system-card</link>
@@ -1829,17 +1822,24 @@
             <pubDate>Thu, 17 Jul 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Introducing ChatGPT agent]]></title>
+            <description><![CDATA[Introducing ChatGPT agent: it thinks and acts, using tools to complete tasks like research, bookings, and slideshows—all with your guidance.]]></description>
+            <link>https://openai.com/index/introducing-chatgpt-agent</link>
+            <guid isPermaLink="true">https://openai.com/index/introducing-chatgpt-agent</guid>
+            <pubDate>Thu, 17 Jul 2025 10:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Statement from the OpenAI Board of Directors on the Nonprofit Commission Report]]></title>
+            <description><![CDATA[The Board of Directors thanks the members of the independent OpenAI Nonprofit Commission for their extensive work and engagement.]]></description>
+            <link>https://openai.com/index/nonprofit-commission-report</link>
+            <guid isPermaLink="true">https://openai.com/index/nonprofit-commission-report</guid>
+            <pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Agent bio bug bounty call]]></title>
             <description><![CDATA[OpenAI invites researchers to its Bio Bug Bounty. Test the ChatGPT agent’s safety with a universal jailbreak prompt and win up to $25,000.]]></description>
             <link>https://openai.com/bio-bug-bounty</link>
             <guid isPermaLink="true">https://openai.com/bio-bug-bounty</guid>
-            <pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Invideo AI uses OpenAI models to create videos 10x faster]]></title>
-            <description><![CDATA[Invideo AI uses OpenAI’s GPT-4.1, gpt-image-1, and text-to-speech models to transform creative ideas into professional videos in minutes.]]></description>
-            <link>https://openai.com/index/invideo-ai</link>
-            <guid isPermaLink="true">https://openai.com/index/invideo-ai</guid>
             <pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -1850,10 +1850,10 @@
             <pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Statement from the OpenAI Board of Directors on the Nonprofit Commission Report]]></title>
-            <description><![CDATA[The Board of Directors thanks the members of the independent OpenAI Nonprofit Commission for their extensive work and engagement.]]></description>
-            <link>https://openai.com/index/nonprofit-commission-report</link>
-            <guid isPermaLink="true">https://openai.com/index/nonprofit-commission-report</guid>
+            <title><![CDATA[Invideo AI uses OpenAI models to create videos 10x faster]]></title>
+            <description><![CDATA[Invideo AI uses OpenAI’s GPT-4.1, gpt-image-1, and text-to-speech models to transform creative ideas into professional videos in minutes.]]></description>
+            <link>https://openai.com/index/invideo-ai</link>
+            <guid isPermaLink="true">https://openai.com/index/invideo-ai</guid>
             <pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -2009,18 +2009,18 @@
             <pubDate>Wed, 21 May 2025 08:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Addendum to o3 and o4-mini system card: Codex]]></title>
-            <description><![CDATA[Codex is a cloud-based coding agent. Codex is powered by codex-1, a version of OpenAI o3 optimized for software engineering. codex-1 was trained using reinforcement learning on real-world coding tasks in a variety of environments to generate code that closely mirrors human style and PR preferences, adheres precisely to instructions, and iteratively runs tests until passing results are achieved.]]></description>
-            <link>https://openai.com/index/o3-o4-mini-codex-system-card-addendum</link>
-            <guid isPermaLink="true">https://openai.com/index/o3-o4-mini-codex-system-card-addendum</guid>
-            <pubDate>Fri, 16 May 2025 08:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Introducing Codex]]></title>
             <description><![CDATA[Introducing Codex: a cloud-based software engineering agent that can work on many tasks in parallel, powered by codex-1. With Codex, developers can simultaneously deploy multiple agents to independently handle coding tasks such as writing features, answering questions about your codebase, fixing bugs, and proposing pull requests for review.]]></description>
             <link>https://openai.com/index/introducing-codex</link>
             <guid isPermaLink="true">https://openai.com/index/introducing-codex</guid>
             <category><![CDATA[Release]]></category>
+            <pubDate>Fri, 16 May 2025 08:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Addendum to o3 and o4-mini system card: Codex]]></title>
+            <description><![CDATA[Codex is a cloud-based coding agent. Codex is powered by codex-1, a version of OpenAI o3 optimized for software engineering. codex-1 was trained using reinforcement learning on real-world coding tasks in a variety of environments to generate code that closely mirrors human style and PR preferences, adheres precisely to instructions, and iteratively runs tests until passing results are achieved.]]></description>
+            <link>https://openai.com/index/o3-o4-mini-codex-system-card-addendum</link>
+            <guid isPermaLink="true">https://openai.com/index/o3-o4-mini-codex-system-card-addendum</guid>
             <pubDate>Fri, 16 May 2025 08:00:00 GMT</pubDate>
         </item>
         <item>
@@ -2218,19 +2218,19 @@
             <pubDate>Wed, 09 Apr 2025 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[OpenAI’s EU Economic Blueprint]]></title>
-            <description><![CDATA[Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the promise of artificial intelligence, drive sustainable economic growth across the region, and ensure that AI is developed and deployed by Europe, in Europe, for Europe.]]></description>
-            <link>https://openai.com/global-affairs/openais-eu-economic-blueprint</link>
-            <guid isPermaLink="true">https://openai.com/global-affairs/openais-eu-economic-blueprint</guid>
-            <category><![CDATA[Company]]></category>
-            <pubDate>Mon, 07 Apr 2025 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Canva enables creativity with AI]]></title>
             <description><![CDATA[A conversation with Cameron Adams, Chief Product Officer and Co-founder of Canva.]]></description>
             <link>https://openai.com/index/canva-cam-adams</link>
             <guid isPermaLink="true">https://openai.com/index/canva-cam-adams</guid>
             <category><![CDATA[API]]></category>
+            <pubDate>Mon, 07 Apr 2025 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[OpenAI’s EU Economic Blueprint]]></title>
+            <description><![CDATA[Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the promise of artificial intelligence, drive sustainable economic growth across the region, and ensure that AI is developed and deployed by Europe, in Europe, for Europe.]]></description>
+            <link>https://openai.com/global-affairs/openais-eu-economic-blueprint</link>
+            <guid isPermaLink="true">https://openai.com/global-affairs/openais-eu-economic-blueprint</guid>
+            <category><![CDATA[Company]]></category>
             <pubDate>Mon, 07 Apr 2025 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3208,13 +3208,6 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
             <pubDate>Thu, 12 Sep 2024 10:01:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[OpenAI o1 Contributions]]></title>
-            <description><![CDATA[OpenAI o1 Contributions]]></description>
-            <link>https://openai.com/openai-o1-contributions</link>
-            <guid isPermaLink="true">https://openai.com/openai-o1-contributions</guid>
-            <pubDate>Thu, 12 Sep 2024 10:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[OpenAI o1 System Card External Testers Acknowledgements]]></title>
             <description><![CDATA[OpenAI o1 system card external testers acknowledgements]]></description>
             <link>https://openai.com/index/openai-o1-system-card/external-testers-acknowledgements</link>
@@ -3223,18 +3216,25 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
             <pubDate>Thu, 12 Sep 2024 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Economics and reasoning with OpenAI o1]]></title>
-            <description><![CDATA[Economist Tyler Cowen explains how OpenAI o1 tackles complex economic questions.]]></description>
-            <link>https://openai.com/index/o1-economics</link>
-            <guid isPermaLink="true">https://openai.com/index/o1-economics</guid>
-            <category><![CDATA[Story]]></category>
-            <pubDate>Thu, 12 Sep 2024 00:00:00 GMT</pubDate>
+            <title><![CDATA[OpenAI o1 Contributions]]></title>
+            <description><![CDATA[OpenAI o1 Contributions]]></description>
+            <link>https://openai.com/openai-o1-contributions</link>
+            <guid isPermaLink="true">https://openai.com/openai-o1-contributions</guid>
+            <pubDate>Thu, 12 Sep 2024 10:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Coding with OpenAI o1]]></title>
             <description><![CDATA[Scott Wu, CEO and Co-Founder of Cognition, explains how OpenAI o1 makes coding decisions in a more human-like way.]]></description>
             <link>https://openai.com/index/o1-coding</link>
             <guid isPermaLink="true">https://openai.com/index/o1-coding</guid>
+            <category><![CDATA[Story]]></category>
+            <pubDate>Thu, 12 Sep 2024 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Economics and reasoning with OpenAI o1]]></title>
+            <description><![CDATA[Economist Tyler Cowen explains how OpenAI o1 tackles complex economic questions.]]></description>
+            <link>https://openai.com/index/o1-economics</link>
+            <guid isPermaLink="true">https://openai.com/index/o1-economics</guid>
             <category><![CDATA[Story]]></category>
             <pubDate>Thu, 12 Sep 2024 00:00:00 GMT</pubDate>
         </item>
@@ -3360,19 +3360,19 @@ We’re strengthening our governance with expertise in AI safety and alignment. 
             <pubDate>Thu, 08 Aug 2024 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[GPT-4o System Card]]></title>
-            <description><![CDATA[This report outlines the safety work carried out prior to releasing GPT-4o including external red teaming, frontier risk evaluations according to our Preparedness Framework, and an overview of the mitigations we built in to address key risk areas.]]></description>
-            <link>https://openai.com/index/gpt-4o-system-card</link>
-            <guid isPermaLink="true">https://openai.com/index/gpt-4o-system-card</guid>
-            <category><![CDATA[Safety & Alignment]]></category>
-            <pubDate>Thu, 08 Aug 2024 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Enabling a data-driven workforce]]></title>
             <description><![CDATA[In this video, we share practical examples of how employees can use ChatGPT Enterprise to efficiently analyze data and uncover insights.]]></description>
             <link>https://openai.com/business/enabling-a-data-driven-workforce-webinar</link>
             <guid isPermaLink="true">https://openai.com/business/enabling-a-data-driven-workforce-webinar</guid>
             <category><![CDATA[Webinar]]></category>
+            <pubDate>Thu, 08 Aug 2024 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GPT-4o System Card]]></title>
+            <description><![CDATA[This report outlines the safety work carried out prior to releasing GPT-4o including external red teaming, frontier risk evaluations according to our Preparedness Framework, and an overview of the mitigations we built in to address key risk areas.]]></description>
+            <link>https://openai.com/index/gpt-4o-system-card</link>
+            <guid isPermaLink="true">https://openai.com/index/gpt-4o-system-card</guid>
+            <category><![CDATA[Safety & Alignment]]></category>
             <pubDate>Thu, 08 Aug 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3482,6 +3482,14 @@ We’re strengthening our governance with expertise in AI safety and alignment. 
             <pubDate>Thu, 20 Jun 2024 10:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Improved Techniques for Training Consistency Models]]></title>
+            <description><![CDATA[Consistency models are a nascent family of generative models that can sample high quality data in one step without the need for adversarial training. ]]></description>
+            <link>https://openai.com/index/improved-techniques-for-training-consistency-models</link>
+            <guid isPermaLink="true">https://openai.com/index/improved-techniques-for-training-consistency-models</guid>
+            <category><![CDATA[Research]]></category>
+            <pubDate>Thu, 20 Jun 2024 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[A Holistic Approach to Undesired Content Detection in the Real World]]></title>
             <description><![CDATA[We present a holistic approach to building a robust and useful natural language classification system for real-world content moderation.]]></description>
             <link>https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world</link>
@@ -3494,14 +3502,6 @@ We’re strengthening our governance with expertise in AI safety and alignment. 
             <description><![CDATA[Diffusion models have significantly advanced the fields of image, audio, and video generation, but they depend on an iterative sampling process that causes slow generation.]]></description>
             <link>https://openai.com/index/consistency-models</link>
             <guid isPermaLink="true">https://openai.com/index/consistency-models</guid>
-            <category><![CDATA[Research]]></category>
-            <pubDate>Thu, 20 Jun 2024 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Improved Techniques for Training Consistency Models]]></title>
-            <description><![CDATA[Consistency models are a nascent family of generative models that can sample high quality data in one step without the need for adversarial training. ]]></description>
-            <link>https://openai.com/index/improved-techniques-for-training-consistency-models</link>
-            <guid isPermaLink="true">https://openai.com/index/improved-techniques-for-training-consistency-models</guid>
             <category><![CDATA[Research]]></category>
             <pubDate>Thu, 20 Jun 2024 00:00:00 GMT</pubDate>
         </item>
@@ -3585,18 +3585,18 @@ We’re strengthening our governance with expertise in AI safety and alignment. 
             <pubDate>Thu, 30 May 2024 10:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Introducing OpenAI for Nonprofits]]></title>
-            <description><![CDATA[We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.]]></description>
-            <link>https://openai.com/index/introducing-openai-for-nonprofits</link>
-            <guid isPermaLink="true">https://openai.com/index/introducing-openai-for-nonprofits</guid>
-            <category><![CDATA[Product]]></category>
-            <pubDate>Thu, 30 May 2024 07:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[OpenAI for Education]]></title>
             <description><![CDATA[An affordable offering for universities to responsibly bring AI to campus.]]></description>
             <link>https://openai.com/index/introducing-chatgpt-edu</link>
             <guid isPermaLink="true">https://openai.com/index/introducing-chatgpt-edu</guid>
+            <category><![CDATA[Product]]></category>
+            <pubDate>Thu, 30 May 2024 07:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Introducing OpenAI for Nonprofits]]></title>
+            <description><![CDATA[We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.]]></description>
+            <link>https://openai.com/index/introducing-openai-for-nonprofits</link>
+            <guid isPermaLink="true">https://openai.com/index/introducing-openai-for-nonprofits</guid>
             <category><![CDATA[Product]]></category>
             <pubDate>Thu, 30 May 2024 07:00:00 GMT</pubDate>
         </item>
@@ -3715,19 +3715,19 @@ We’re bringing Reddit’s unique content to ChatGPT and our products. ]]></des
             <pubDate>Mon, 13 May 2024 10:05:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Spring Update]]></title>
+            <description><![CDATA[Introducing GPT-4o and making more capabilities available for free in ChatGPT.]]></description>
+            <link>https://openai.com/index/spring-update</link>
+            <guid isPermaLink="true">https://openai.com/index/spring-update</guid>
+            <pubDate>Mon, 13 May 2024 10:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Introducing GPT-4o and more tools to ChatGPT free users]]></title>
             <description><![CDATA[Introducing GPT-4o and more tools to ChatGPT free users
 We are launching our newest flagship model and making more capabilities available for free in ChatGPT. ]]></description>
             <link>https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free</link>
             <guid isPermaLink="true">https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free</guid>
             <category><![CDATA[Product]]></category>
-            <pubDate>Mon, 13 May 2024 10:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Spring Update]]></title>
-            <description><![CDATA[Introducing GPT-4o and making more capabilities available for free in ChatGPT.]]></description>
-            <link>https://openai.com/index/spring-update</link>
-            <guid isPermaLink="true">https://openai.com/index/spring-update</guid>
             <pubDate>Mon, 13 May 2024 10:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3738,19 +3738,19 @@ We are launching our newest flagship model and making more capabilities availabl
             <pubDate>Wed, 08 May 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Understanding the source of what we see and hear online]]></title>
-            <description><![CDATA[Today we’re introducing new technology to help researchers identify content created by our tools and joining the Coalition for Content Provenance and Authenticity Steering Committee to promote industry standards. ]]></description>
-            <link>https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online</link>
-            <guid isPermaLink="true">https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online</guid>
-            <category><![CDATA[Research]]></category>
-            <pubDate>Tue, 07 May 2024 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Our approach to data and AI]]></title>
             <description><![CDATA[Just over a year after launching ChatGPT, AI is changing how we live, work and learn. It’s also raised important conversations about data in the age of AI. More on our approach, a new Media Manager for creators and content owners, and where we’re headed.]]></description>
             <link>https://openai.com/index/approach-to-data-and-ai</link>
             <guid isPermaLink="true">https://openai.com/index/approach-to-data-and-ai</guid>
             <category><![CDATA[Safety]]></category>
+            <pubDate>Tue, 07 May 2024 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Understanding the source of what we see and hear online]]></title>
+            <description><![CDATA[Today we’re introducing new technology to help researchers identify content created by our tools and joining the Coalition for Content Provenance and Authenticity Steering Committee to promote industry standards. ]]></description>
+            <link>https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online</link>
+            <guid isPermaLink="true">https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online</guid>
+            <category><![CDATA[Research]]></category>
             <pubDate>Tue, 07 May 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3917,14 +3917,6 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Mon, 18 Mar 2024 07:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Enterprise-ready trust and safety]]></title>
-            <description><![CDATA[Salesforce integrates OpenAI’s enterprise-ready LLMs to transform customer applications.]]></description>
-            <link>https://openai.com/index/salesforce</link>
-            <guid isPermaLink="true">https://openai.com/index/salesforce</guid>
-            <category><![CDATA[Story]]></category>
-            <pubDate>Mon, 18 Mar 2024 07:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Reimagining the email experience with AI]]></title>
             <description><![CDATA[Superhuman introduces a new era of email with OpenAI.]]></description>
             <link>https://openai.com/index/superhuman</link>
@@ -3933,12 +3925,12 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Mon, 18 Mar 2024 07:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Global news partnerships: Le Monde and Prisa Media]]></title>
-            <description><![CDATA[We have partnered with international news organizations Le Monde and Prisa Media to bring French and Spanish news content to ChatGPT.]]></description>
-            <link>https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media</link>
-            <guid isPermaLink="true">https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media</guid>
-            <category><![CDATA[Company]]></category>
-            <pubDate>Wed, 13 Mar 2024 07:00:00 GMT</pubDate>
+            <title><![CDATA[Enterprise-ready trust and safety]]></title>
+            <description><![CDATA[Salesforce integrates OpenAI’s enterprise-ready LLMs to transform customer applications.]]></description>
+            <link>https://openai.com/index/salesforce</link>
+            <guid isPermaLink="true">https://openai.com/index/salesforce</guid>
+            <category><![CDATA[Story]]></category>
+            <pubDate>Mon, 18 Mar 2024 07:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Saving lives with AI health coaching]]></title>
@@ -3946,6 +3938,14 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <link>https://openai.com/index/healthify</link>
             <guid isPermaLink="true">https://openai.com/index/healthify</guid>
             <category><![CDATA[Story]]></category>
+            <pubDate>Wed, 13 Mar 2024 07:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Global news partnerships: Le Monde and Prisa Media]]></title>
+            <description><![CDATA[We have partnered with international news organizations Le Monde and Prisa Media to bring French and Spanish news content to ChatGPT.]]></description>
+            <link>https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media</link>
+            <guid isPermaLink="true">https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media</guid>
+            <category><![CDATA[Company]]></category>
             <pubDate>Wed, 13 Mar 2024 07:00:00 GMT</pubDate>
         </item>
         <item>
@@ -3973,18 +3973,18 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Wed, 06 Mar 2024 08:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Using AI to improve patient access to clinical trials]]></title>
-            <description><![CDATA[Paradigm uses OpenAI’s API to improve patient access to clinical trials.]]></description>
-            <link>https://openai.com/index/paradigm</link>
-            <guid isPermaLink="true">https://openai.com/index/paradigm</guid>
-            <category><![CDATA[Story]]></category>
-            <pubDate>Wed, 06 Mar 2024 08:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Sparking a more productive company with ChatGPT Enterprise]]></title>
             <description><![CDATA[Match Group uses ChatGPT Enterprise to spark creativity and impact.]]></description>
             <link>https://openai.com/index/match-group</link>
             <guid isPermaLink="true">https://openai.com/index/match-group</guid>
+            <category><![CDATA[Story]]></category>
+            <pubDate>Wed, 06 Mar 2024 08:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Using AI to improve patient access to clinical trials]]></title>
+            <description><![CDATA[Paradigm uses OpenAI’s API to improve patient access to clinical trials.]]></description>
+            <link>https://openai.com/index/paradigm</link>
+            <guid isPermaLink="true">https://openai.com/index/paradigm</guid>
             <category><![CDATA[Story]]></category>
             <pubDate>Wed, 06 Mar 2024 08:00:00 GMT</pubDate>
         </item>
@@ -4069,18 +4069,18 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Fri, 12 Jan 2024 08:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Introducing the GPT Store]]></title>
-            <description><![CDATA[We’re launching the GPT Store to help you find useful and popular custom versions of ChatGPT.]]></description>
-            <link>https://openai.com/index/introducing-the-gpt-store</link>
-            <guid isPermaLink="true">https://openai.com/index/introducing-the-gpt-store</guid>
-            <category><![CDATA[Product]]></category>
-            <pubDate>Wed, 10 Jan 2024 08:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Introducing ChatGPT Team]]></title>
             <description><![CDATA[We’re launching a new ChatGPT plan for teams of all sizes, which provides a secure, collaborative workspace to get the most out of ChatGPT at work.]]></description>
             <link>https://openai.com/index/introducing-chatgpt-team</link>
             <guid isPermaLink="true">https://openai.com/index/introducing-chatgpt-team</guid>
+            <category><![CDATA[Product]]></category>
+            <pubDate>Wed, 10 Jan 2024 08:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Introducing the GPT Store]]></title>
+            <description><![CDATA[We’re launching the GPT Store to help you find useful and popular custom versions of ChatGPT.]]></description>
+            <link>https://openai.com/index/introducing-the-gpt-store</link>
+            <guid isPermaLink="true">https://openai.com/index/introducing-the-gpt-store</guid>
             <category><![CDATA[Product]]></category>
             <pubDate>Wed, 10 Jan 2024 08:00:00 GMT</pubDate>
         </item>
@@ -4211,14 +4211,6 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Thu, 19 Oct 2023 07:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Evolving online forms into dynamic data]]></title>
-            <description><![CDATA[Typeform evolves online forms into dynamic and conversational data collection experiences with GPT-3.5 and GPT-4.]]></description>
-            <link>https://openai.com/index/typeform</link>
-            <guid isPermaLink="true">https://openai.com/index/typeform</guid>
-            <category><![CDATA[Story]]></category>
-            <pubDate>Wed, 11 Oct 2023 07:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[OpenAI’s technology explained]]></title>
             <link>https://openai.com/global-affairs/openai-technology-explained</link>
             <guid isPermaLink="true">https://openai.com/global-affairs/openai-technology-explained</guid>
@@ -4238,6 +4230,14 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <description><![CDATA[Ironclad uses GPT-4 to simplify the contract review process.]]></description>
             <link>https://openai.com/index/ironclad</link>
             <guid isPermaLink="true">https://openai.com/index/ironclad</guid>
+            <category><![CDATA[Story]]></category>
+            <pubDate>Wed, 11 Oct 2023 07:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Evolving online forms into dynamic data]]></title>
+            <description><![CDATA[Typeform evolves online forms into dynamic and conversational data collection experiences with GPT-3.5 and GPT-4.]]></description>
+            <link>https://openai.com/index/typeform</link>
+            <guid isPermaLink="true">https://openai.com/index/typeform</guid>
             <category><![CDATA[Story]]></category>
             <pubDate>Wed, 11 Oct 2023 07:00:00 GMT</pubDate>
         </item>
@@ -4406,18 +4406,18 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Wed, 28 Jun 2023 07:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Testimony before the U.S. Senate]]></title>
-            <description><![CDATA[The following is the written testimony of Sam Altman, Chief Executive Officer of OpenAI, before the U.S. Senate Committee on the Judiciary (Subcommittee on Privacy, Technology, & the Law).]]></description>
-            <link>https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate</link>
-            <guid isPermaLink="true">https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate</guid>
-            <category><![CDATA[Global Affairs]]></category>
-            <pubDate>Thu, 22 Jun 2023 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Questions for the Record]]></title>
             <description><![CDATA[The following are the Questions for the Record following Sam Altman's testimony before the U.S. Senate Committee on the Judiciary (Subcommittee on Privacy, Technology, & the Law).]]></description>
             <link>https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record</link>
             <guid isPermaLink="true">https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record</guid>
+            <category><![CDATA[Global Affairs]]></category>
+            <pubDate>Thu, 22 Jun 2023 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Testimony before the U.S. Senate]]></title>
+            <description><![CDATA[The following is the written testimony of Sam Altman, Chief Executive Officer of OpenAI, before the U.S. Senate Committee on the Judiciary (Subcommittee on Privacy, Technology, & the Law).]]></description>
+            <link>https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate</link>
+            <guid isPermaLink="true">https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate</guid>
             <category><![CDATA[Global Affairs]]></category>
             <pubDate>Thu, 22 Jun 2023 00:00:00 GMT</pubDate>
         </item>
@@ -4533,10 +4533,10 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Fri, 17 Mar 2023 07:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Filling crucial language learning gaps]]></title>
-            <description><![CDATA[GPT-4 deepens the conversation on Duolingo.]]></description>
-            <link>https://openai.com/index/duolingo</link>
-            <guid isPermaLink="true">https://openai.com/index/duolingo</guid>
+            <title><![CDATA[Transforming visual accessibility]]></title>
+            <description><![CDATA[Be My Eyes uses GPT-4 to transform visual accessibility.]]></description>
+            <link>https://openai.com/index/be-my-eyes</link>
+            <guid isPermaLink="true">https://openai.com/index/be-my-eyes</guid>
             <category><![CDATA[Story]]></category>
             <pubDate>Tue, 14 Mar 2023 07:00:00 GMT</pubDate>
         </item>
@@ -4545,6 +4545,22 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <description><![CDATA[How Iceland is using GPT-4 to preserve its language.]]></description>
             <link>https://openai.com/index/government-of-iceland</link>
             <guid isPermaLink="true">https://openai.com/index/government-of-iceland</guid>
+            <category><![CDATA[Story]]></category>
+            <pubDate>Tue, 14 Mar 2023 07:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Streamlining financial solutions for safety and growth]]></title>
+            <description><![CDATA[Stripe leverages GPT-4 to streamline user experience and combat fraud.]]></description>
+            <link>https://openai.com/index/stripe</link>
+            <guid isPermaLink="true">https://openai.com/index/stripe</guid>
+            <category><![CDATA[Story]]></category>
+            <pubDate>Tue, 14 Mar 2023 07:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Filling crucial language learning gaps]]></title>
+            <description><![CDATA[GPT-4 deepens the conversation on Duolingo.]]></description>
+            <link>https://openai.com/index/duolingo</link>
+            <guid isPermaLink="true">https://openai.com/index/duolingo</guid>
             <category><![CDATA[Story]]></category>
             <pubDate>Tue, 14 Mar 2023 07:00:00 GMT</pubDate>
         </item>
@@ -4561,22 +4577,6 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <description><![CDATA[Khan Academy explores the potential for GPT-4 in a limited pilot program.]]></description>
             <link>https://openai.com/index/khan-academy</link>
             <guid isPermaLink="true">https://openai.com/index/khan-academy</guid>
-            <category><![CDATA[Story]]></category>
-            <pubDate>Tue, 14 Mar 2023 07:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Streamlining financial solutions for safety and growth]]></title>
-            <description><![CDATA[Stripe leverages GPT-4 to streamline user experience and combat fraud.]]></description>
-            <link>https://openai.com/index/stripe</link>
-            <guid isPermaLink="true">https://openai.com/index/stripe</guid>
-            <category><![CDATA[Story]]></category>
-            <pubDate>Tue, 14 Mar 2023 07:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Transforming visual accessibility]]></title>
-            <description><![CDATA[Be My Eyes uses GPT-4 to transform visual accessibility.]]></description>
-            <link>https://openai.com/index/be-my-eyes</link>
-            <guid isPermaLink="true">https://openai.com/index/be-my-eyes</guid>
             <category><![CDATA[Story]]></category>
             <pubDate>Tue, 14 Mar 2023 07:00:00 GMT</pubDate>
         </item>
@@ -5237,17 +5237,17 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Tue, 03 Dec 2019 08:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Safety Gym]]></title>
-            <description><![CDATA[We’re releasing Safety Gym, a suite of environments and tools for measuring progress towards reinforcement learning agents that respect safety constraints while training.]]></description>
-            <link>https://openai.com/index/safety-gym</link>
-            <guid isPermaLink="true">https://openai.com/index/safety-gym</guid>
+            <title><![CDATA[Benchmarking safe exploration in deep reinforcement learning]]></title>
+            <link>https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning</link>
+            <guid isPermaLink="true">https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning</guid>
             <category><![CDATA[Safety & Alignment]]></category>
             <pubDate>Thu, 21 Nov 2019 08:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Benchmarking safe exploration in deep reinforcement learning]]></title>
-            <link>https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning</link>
-            <guid isPermaLink="true">https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning</guid>
+            <title><![CDATA[Safety Gym]]></title>
+            <description><![CDATA[We’re releasing Safety Gym, a suite of environments and tools for measuring progress towards reinforcement learning agents that respect safety constraints while training.]]></description>
+            <link>https://openai.com/index/safety-gym</link>
+            <guid isPermaLink="true">https://openai.com/index/safety-gym</guid>
             <category><![CDATA[Safety & Alignment]]></category>
             <pubDate>Thu, 21 Nov 2019 08:00:00 GMT</pubDate>
         </item>
@@ -5730,18 +5730,18 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Tue, 20 Mar 2018 07:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Improving GANs using optimal transport]]></title>
-            <link>https://openai.com/index/improving-gans-using-optimal-transport</link>
-            <guid isPermaLink="true">https://openai.com/index/improving-gans-using-optimal-transport</guid>
-            <category><![CDATA[Research]]></category>
-            <pubDate>Thu, 15 Mar 2018 07:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Report from the OpenAI hackathon]]></title>
             <description><![CDATA[On March 3rd, we hosted our first hackathon with 100 members of the artificial intelligence community.]]></description>
             <link>https://openai.com/index/hackathon-follow-up</link>
             <guid isPermaLink="true">https://openai.com/index/hackathon-follow-up</guid>
             <category><![CDATA[Company]]></category>
+            <pubDate>Thu, 15 Mar 2018 07:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Improving GANs using optimal transport]]></title>
+            <link>https://openai.com/index/improving-gans-using-optimal-transport</link>
+            <guid isPermaLink="true">https://openai.com/index/improving-gans-using-optimal-transport</guid>
+            <category><![CDATA[Research]]></category>
             <pubDate>Thu, 15 Mar 2018 07:00:00 GMT</pubDate>
         </item>
         <item>
@@ -5775,17 +5775,17 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Sat, 03 Mar 2018 08:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Ingredients for robotics research]]></title>
-            <description><![CDATA[We’re releasing eight simulated robotics environments and a Baselines implementation of Hindsight Experience Replay, all developed for our research over the past year. We’ve used these environments to train models which work on physical robots. We’re also releasing a set of requests for robotics research.]]></description>
-            <link>https://openai.com/index/ingredients-for-robotics-research</link>
-            <guid isPermaLink="true">https://openai.com/index/ingredients-for-robotics-research</guid>
+            <title><![CDATA[Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research]]></title>
+            <link>https://openai.com/index/multi-goal-reinforcement-learning</link>
+            <guid isPermaLink="true">https://openai.com/index/multi-goal-reinforcement-learning</guid>
             <category><![CDATA[Research]]></category>
             <pubDate>Mon, 26 Feb 2018 08:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research]]></title>
-            <link>https://openai.com/index/multi-goal-reinforcement-learning</link>
-            <guid isPermaLink="true">https://openai.com/index/multi-goal-reinforcement-learning</guid>
+            <title><![CDATA[Ingredients for robotics research]]></title>
+            <description><![CDATA[We’re releasing eight simulated robotics environments and a Baselines implementation of Hindsight Experience Replay, all developed for our research over the past year. We’ve used these environments to train models which work on physical robots. We’re also releasing a set of requests for robotics research.]]></description>
+            <link>https://openai.com/index/ingredients-for-robotics-research</link>
+            <guid isPermaLink="true">https://openai.com/index/ingredients-for-robotics-research</guid>
             <category><![CDATA[Research]]></category>
             <pubDate>Mon, 26 Feb 2018 08:00:00 GMT</pubDate>
         </item>
@@ -5904,18 +5904,18 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Tue, 17 Oct 2017 07:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Competitive self-play]]></title>
-            <description><![CDATA[We’ve found that self-play allows simulated AIs to discover physical skills like tackling, ducking, faking, kicking, catching, and diving for the ball, without explicitly designing an environment with these skills in mind. Self-play ensures that the environment is always the right difficulty for an AI to improve. Taken alongside our Dota 2 self-play results, we have increasing confidence that self-play will be a core part of powerful AI systems in the future.]]></description>
-            <link>https://openai.com/index/competitive-self-play</link>
-            <guid isPermaLink="true">https://openai.com/index/competitive-self-play</guid>
-            <category><![CDATA[Research]]></category>
-            <pubDate>Wed, 11 Oct 2017 07:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Meta-learning for wrestling]]></title>
             <description><![CDATA[We show that for the task of simulated robot wrestling, a meta-learning agent can learn to quickly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent can adapt to physical malfunction.]]></description>
             <link>https://openai.com/index/meta-learning-for-wrestling</link>
             <guid isPermaLink="true">https://openai.com/index/meta-learning-for-wrestling</guid>
+            <category><![CDATA[Research]]></category>
+            <pubDate>Wed, 11 Oct 2017 07:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Competitive self-play]]></title>
+            <description><![CDATA[We’ve found that self-play allows simulated AIs to discover physical skills like tackling, ducking, faking, kicking, catching, and diving for the ball, without explicitly designing an environment with these skills in mind. Self-play ensures that the environment is always the right difficulty for an AI to improve. Taken alongside our Dota 2 self-play results, we have increasing confidence that self-play will be a core part of powerful AI systems in the future.]]></description>
+            <link>https://openai.com/index/competitive-self-play</link>
+            <guid isPermaLink="true">https://openai.com/index/competitive-self-play</guid>
             <category><![CDATA[Research]]></category>
             <pubDate>Wed, 11 Oct 2017 07:00:00 GMT</pubDate>
         </item>
@@ -6323,18 +6323,18 @@ This comment was submitted by OpenAI in response to NTIA’s March 2024 Request 
             <pubDate>Thu, 16 Jun 2016 07:00:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Adversarial training methods for semi-supervised text classification]]></title>
+            <link>https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification</link>
+            <guid isPermaLink="true">https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification</guid>
+            <category><![CDATA[Safety & Alignment]]></category>
+            <pubDate>Wed, 25 May 2016 07:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Team update]]></title>
             <description><![CDATA[We’d like to welcome the latest set of team members to OpenAI (and we’re still hiring!)]]></description>
             <link>https://openai.com/index/team-update</link>
             <guid isPermaLink="true">https://openai.com/index/team-update</guid>
             <category><![CDATA[Company]]></category>
-            <pubDate>Wed, 25 May 2016 07:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Adversarial training methods for semi-supervised text classification]]></title>
-            <link>https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification</link>
-            <guid isPermaLink="true">https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification</guid>
-            <category><![CDATA[Safety & Alignment]]></category>
             <pubDate>Wed, 25 May 2016 07:00:00 GMT</pubDate>
         </item>
         <item>

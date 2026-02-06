@@ -2,12 +2,17 @@
 """
 Step 3: Filter news items by AI Coding Agents keywords.
 Reads items.json and outputs filtered_items.json
+Only keeps items from the last 3 days.
 """
 
 import json
 import re
 from pathlib import Path
 from html import unescape
+from datetime import datetime, timedelta
+
+# Maximum age of news items (in days)
+MAX_AGE_DAYS = 3
 
 # Keywords related to AI Coding Agents
 KEYWORDS = [
@@ -38,6 +43,8 @@ KEYWORDS = [
     "tabnine",
     "amazon codewhisperer",
     "codewhisperer",
+    "amazon q developer",
+    "replit agent",
     "replit ghostwriter",
     "ghostwriter",
     "sourcegraph cody",
@@ -51,6 +58,14 @@ KEYWORDS = [
     "supermaven",
     "windsurf",
     "augment code",
+    "google antigravity",
+    "antigravity ai",
+    "cline ai",
+    "roo code",
+    "zed ai",
+    "codegpt",
+    "gemini code assist",
+    "gemini coding",
     # Related terms
     "llm coding",
     "llm programming",
@@ -60,6 +75,7 @@ KEYWORDS = [
     "ai code review",
     "ai code generation",
 ]
+
 
 
 def strip_html(text: str) -> str:
@@ -81,6 +97,25 @@ def matches_keywords(item: dict) -> bool:
     return False
 
 
+def is_recent(item: dict, max_age_days: int = MAX_AGE_DAYS) -> bool:
+    """Check if item is within the specified age limit."""
+    date_str = item.get("date")
+    if not date_str:
+        return False
+
+    try:
+        # Parse ISO format date
+        item_date = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+        # Remove timezone info for comparison
+        if item_date.tzinfo:
+            item_date = item_date.replace(tzinfo=None)
+
+        cutoff_date = datetime.now() - timedelta(days=max_age_days)
+        return item_date >= cutoff_date
+    except (ValueError, TypeError):
+        return False
+
+
 def main():
     # Paths
     project_root = Path(__file__).parent.parent
@@ -97,14 +132,14 @@ def main():
 
     print(f"Loaded {len(items)} items\n")
 
-    # Filter items
-    filtered = [item for item in items if matches_keywords(item)]
+    # Filter items by keywords AND date (must be recent)
+    filtered = [item for item in items if matches_keywords(item) and is_recent(item)]
 
     # Save filtered items
     with open(output_file, "w", encoding="utf-8") as f:
         json.dump(filtered, f, indent=2, ensure_ascii=False)
 
-    print(f"Filtered: {len(filtered)}/{len(items)} items match AI Coding Agents keywords")
+    print(f"Filtered: {len(filtered)}/{len(items)} items match AI Coding Agents keywords (last {MAX_AGE_DAYS} days)")
     print(f"Output saved to: {output_file}")
 
     # Print matched items

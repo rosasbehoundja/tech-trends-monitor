@@ -2,8 +2,8 @@ name: AI Coding Agents Monitoring
 
 on:
   schedule:
-    # Run daily at 8:00 AM UTC
-    - cron: '0 8 * * *'
+    # Run every 3 days at 8:00 AM UTC
+    - cron: '0 8 */3 * *'
   workflow_dispatch:  # Allow manual trigger
 
 jobs:
