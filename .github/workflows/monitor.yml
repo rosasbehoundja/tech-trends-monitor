@@ -40,19 +40,6 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
         run: uv run python scripts/send_email.py
-
-      - name: Step 5 - Commit and push data
-        run: |
-          git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-
-          # Add data files (feeds and JSON)
-          git add data/
-
-          # Check if there are any changes to commit
-          if git diff --staged --quiet; then
-            echo "No changes to commit"
-          else
             git commit -m 'Update RSS feeds and data'
             git push
           fi
